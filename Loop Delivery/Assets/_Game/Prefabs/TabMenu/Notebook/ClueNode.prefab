@@ -226,5 +226,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c10eb54cd80caec4abefad44416dd57d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClueNode
-  clue: {fileID: 0}
+  clue: {fileID: 11400000, guid: 1e3b9874a1a5e7e4b90852ebf2adfa19, type: 2}
   titleText: {fileID: 3695908514193432023}

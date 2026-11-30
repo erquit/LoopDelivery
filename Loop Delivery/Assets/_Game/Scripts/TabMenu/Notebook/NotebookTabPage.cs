@@ -77,18 +77,28 @@ public class NotebookTabPage : MonoBehaviour
             }
         }
     }
+    
+    private Vector2 GetPinPoint(RectTransform node)
+    {
+
+        float pinInsetFromTop = 10f;
+
+        Rect r = node.rect;
+        Vector3 localPin = new Vector3(r.center.x, r.yMax - pinInsetFromTop, 0f);
+        return linesParent.InverseTransformPoint(node.TransformPoint(localPin));
+    }
 
     private void DrawLine(RectTransform from, RectTransform to)
     {
         if (linePrefab == null)
         {
-            // Debug.LogWarning("Line prefab is not assigned.");
+            Debug.LogWarning("Line prefab is not assigned.");
             return;
         }
 
         // Convert both node positions into the lines container's space
-        Vector2 start = linesParent.InverseTransformPoint(from.position);
-        Vector2 end = linesParent.InverseTransformPoint(to.position);
+        Vector2 start = GetPinPoint(from);
+        Vector2 end = GetPinPoint(to);
         Vector2 dir = end - start;
 
         RectTransform line = Instantiate(linePrefab, linesParent);
