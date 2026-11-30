@@ -7,13 +7,6 @@ public class GameManager : MonoBehaviour
     public static GameManager Instance;
 
     private bool isGamePaused = false; // Track the game's pause state
-
-    private readonly HashSet<NotebookEntryDataSO> discovered = new HashSet<NotebookEntryDataSO>();
-    public bool IsDiscovered(NotebookEntryDataSO entry) => entry != null && discovered.Contains(entry);
-
-    // Returns false if the clue was already known (handy for "New clue!" popups)
-    public bool Discover(NotebookEntryDataSO clue) => discovered.Add(clue);
-
     
     void Awake()
     {

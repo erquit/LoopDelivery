@@ -20,7 +20,8 @@ public class PlayerInteractor : MonoBehaviour
 
     private void OnInteract()
     {
-        FindInteractable()?.Interact(gameObject);
+        foreach (var interactable in FindInteractables())
+            interactable.Interact(gameObject);
     }
 
     private Vector2 GetProbeCenter(Vector2 facing)
@@ -28,15 +29,15 @@ public class PlayerInteractor : MonoBehaviour
         return (Vector2)transform.position + facing * probeDistance;
     }
 
-    private IInteractable FindInteractable()
+    private IInteractable[] FindInteractables()
     {
         Vector2 probeCenter = GetProbeCenter(player.Facing);
         Collider2D hit = Physics2D.OverlapCircle(probeCenter, probeRadius, interactableLayer);
 
-        if (hit != null && hit.TryGetComponent(out IInteractable interactable))
-            return interactable;
-        
-        return null;
+        if (hit == null)
+            return System.Array.Empty<IInteractable>();
+
+        return hit.GetComponents<IInteractable>();
     }
 
     private void OnDrawGizmosSelected()
