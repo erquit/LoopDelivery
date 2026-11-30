@@ -7,9 +7,9 @@ public class ClueNode : MonoBehaviour
     public TextMeshProUGUI titleText;
 
     public RectTransform Rect => (RectTransform)transform;
-    public void Refresh()
+    public void Refresh(ClueInventory clueInventory)
     {
-        bool known = GameManager.Instance.IsDiscovered(clue);
+        bool known = clueInventory.IsDiscovered(clue);
         gameObject.SetActive(known);
         if (known) titleText.text = clue.entryTitle;
     }
