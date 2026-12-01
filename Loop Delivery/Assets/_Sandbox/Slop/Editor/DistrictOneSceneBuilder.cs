@@ -15,7 +15,7 @@ namespace LoopDelivery.Giulio
 {
     public sealed class DistrictOneSceneBuilder
     {
-        private const string Sandbox = "Assets/_Sandbox/Giulio/";
+        private const string Sandbox = "Assets/_Sandbox/Slop/";
         private const string Art = Sandbox + "Art/";
         private const string Common = "Assets/_Game/";
         private const string Figma = Common + "Sprites/FigmaImports/";
@@ -34,7 +34,7 @@ namespace LoopDelivery.Giulio
         private DistrictOneSchedule schedule;
         private BoxCollider2D marketBarrier;
 
-        [MenuItem("Tools/Loop Delivery/Rebuild District One Route Lab")]
+        [MenuItem("Tools/Loop Delivery/Archived Slop/Rebuild District One Route Lab")]
         public static void Build()
         {
             Scene previous = SceneManager.GetActiveScene();
