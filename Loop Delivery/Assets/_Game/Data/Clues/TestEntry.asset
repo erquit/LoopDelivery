@@ -22,3 +22,5 @@ MonoBehaviour:
     clueDescription: This is the second clue
   - clueID: 2
     clueDescription: This is the third clue
+  leadsTo:
+  - {fileID: 11400000, guid: 1e3b9874a1a5e7e4b90852ebf2adfa19, type: 2}
