@@ -1,0 +1,369 @@
+using System;
+using System.IO;
+using System.Linq;
+using TMPro;
+using UnityEditor;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// HISTORICAL SOURCE ONLY: predates sandbox isolation; do not run against _Game.
+// Retained as text for provenance, not compiled or used by the current demo.
+// One-time, incremental art pass over the existing prefabs. Does not rebuild the UI,
+// replace components, or touch gameplay listeners. The resulting assets are the source of truth.
+// Run deliberately, not as a startup/build step: rerunning reapplies these theme defaults.
+public static class StyleDialogueAndMinimap
+{
+    private static readonly Color Ink = new Color32(49, 67, 55, 255);
+    private static readonly Color Paper = new Color32(247, 235, 207, 255);
+    private static readonly Color Gold = new Color32(179, 146, 83, 255);
+    private const string DataRoot = "Assets/_Game/Data/Dialogue";
+    private const string ArtRoot = "Assets/_Game/Sprites/UI";
+    private const string DialoguePrefab = "Assets/_Game/Prefabs/Dialogue/DialogueCanvas.prefab";
+    private const string MapPrefab = "Assets/_Game/Prefabs/Minimap/MinimapCanvas.prefab";
+
+    public static object Run()
+    {
+        Scene scene = SceneManager.GetActiveScene();
+        if (EditorApplication.isPlaying || scene.path != "Assets/_Game/Scenes/Main.unity" || scene.isDirty)
+            throw new InvalidOperationException("Open a clean Main in Edit mode. No unsaved changes are discarded.");
+        Folder(ArtRoot);
+        Folder(DataRoot + "/Speakers");
+        Sprite paper = PaperSprite();
+        Sprite portrait = PortraitSprite();
+        DialogueSpeakerSO beppe = Speaker("Beppe", "Beppe", portrait);
+        DialogueSpeakerSO worker = Speaker("CanalWorker", "Canal worker", null);
+        DialogueSpeakerSO resident = Speaker("Resident", "Resident", null);
+
+        // Explicit demo list, not a bulk classifier: future authored conversations must never
+        // be moved or reassigned just because somebody reruns this original styling pass.
+        var conversations = new[] {
+            ("BossDispatch", "District01/Beppe/Delivery", beppe),
+            ("BossPending", "District01/Beppe/Delivery", beppe),
+            ("BossComplete", "District01/Beppe/Delivery", beppe),
+            ("ClueDemo", "District01/CanalWorker/Clues", worker),
+            ("DeliveryAccepted", "Shared/Delivery", resident),
+            ("WrongAddress", "Shared/Delivery", resident)
+        };
+        foreach (var conversation in conversations)
+        {
+            string path = DataRoot + "/" + conversation.Item1 + ".asset";
+            string folder = DataRoot + "/" + conversation.Item2;
+            Folder(folder);
+            string destination = folder + "/" + Path.GetFileName(path);
+            DialogueDataSO data = AssetDatabase.LoadAssetAtPath<DialogueDataSO>(path);
+            if (data != null)
+            {
+                string error = AssetDatabase.MoveAsset(path, destination);
+                if (!string.IsNullOrEmpty(error)) throw new InvalidOperationException(error);
+            }
+            else data = AssetDatabase.LoadAssetAtPath<DialogueDataSO>(destination);
+            if (data == null) throw new InvalidOperationException("Missing demo dialogue: " + conversation.Item1);
+            if (data.defaultSpeaker == null)
+            {
+                data.defaultSpeaker = conversation.Item3;
+                EditorUtility.SetDirty(data);
+            }
+        }
+
+        EditPrefab(DialoguePrefab, root => StyleDialogue(root, paper, portrait));
+        EditPrefab(MapPrefab, root => StyleMap(root, paper));
+        MinimapDataSO map = AssetDatabase.LoadAssetAtPath<MinimapDataSO>("Assets/_Game/Data/Minimap/MainMap.asset");
+        for (int i = 0; i < map.paths.Length; i++) map.paths[i].color = new Color32(235, 214, 168, 255);
+        EditorUtility.SetDirty(map);
+        foreach (MinimapLandmark landmark in UnityEngine.Object.FindObjectsByType<MinimapLandmark>(FindObjectsSortMode.None))
+        {
+            // Leave custom author colors alone; only replace the previous demo's default mint.
+            if (landmark.markerColor != (Color)new Color32(164, 219, 192, 255)) continue;
+            Undo.RecordObject(landmark, "Restyle demo landmark");
+            landmark.markerColor = new Color32(80, 110, 82, 255);
+        }
+        AssetDatabase.SaveAssets();
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene);
+        return new { styled = new[] { DialoguePrefab, MapPrefab }, portrait = ArtRoot + "/DefaultCourierPortrait.png",
+            speakers = 3, organization = "District / Character / Story thread + Shared" };
+    }
+
+    private static void StyleDialogue(GameObject root, Sprite paper, Sprite portrait)
+    {
+        GameObject panel = root.transform.Find("DialoguePanel").gameObject;
+        Anchors(panel, new Vector2(.04f, .04f), new Vector2(.96f, .44f));
+        PaperImage(panel, paper);
+        Border(panel, Ink, 2);
+        Shadow(panel);
+        Box("TopBinding", panel.transform, Ink, new Vector2(0, .97f), Vector2.one);
+        Box("FooterRule", panel.transform, Gold, new Vector2(.025f, .235f), new Vector2(.975f, .24f));
+        GameObject frame = Box("PortraitFrame", panel.transform, Ink, new Vector2(.025f, .28f), new Vector2(.205f, .92f));
+        Border(frame, Gold, 2);
+        GameObject inset = Box("PortraitPaper", frame.transform, new Color32(213, 203, 165, 255), new Vector2(.035f, .035f), new Vector2(.965f, .965f));
+        GameObject face = Box("Portrait", inset.transform, Color.white, new Vector2(.05f, .05f), new Vector2(.95f, .95f));
+        var image = face.GetComponent<UnityEngine.UI.Image>();
+        image.sprite = portrait;
+        image.preserveAspect = true;
+        image.raycastTarget = false;
+        Set(root.GetComponent<DialogueController>(), "portraitImage", image);
+        Set(root.GetComponent<DialogueController>(), "defaultPortrait", portrait);
+        Anchors(panel.transform.Find("Speaker").gameObject, new Vector2(.24f, .78f), new Vector2(.97f, .94f));
+        TMP_Text speaker = panel.transform.Find("Speaker").GetComponent<TMP_Text>();
+        speaker.fontSize = 22;
+        speaker.fontStyle = FontStyles.Bold;
+        speaker.color = Ink;
+        Anchors(panel.transform.Find("Body").gameObject, new Vector2(.24f, .28f), new Vector2(.96f, .76f));
+        TMP_Text body = panel.transform.Find("Body").GetComponent<TMP_Text>();
+        body.fontSize = 18;
+        body.color = Ink;
+        foreach (var button in panel.GetComponentsInChildren<UnityEngine.UI.Button>(true)) StyleButton(button);
+    }
+
+    private static void StyleMap(GameObject root, Sprite paper)
+    {
+        Transform small = root.transform.Find("Minimap");
+        small.GetComponent<UnityEngine.UI.Image>().color = Ink;
+        Border(small.gameObject, Gold, 2);
+        Shadow(small.gameObject);
+        GameObject inset = Box("MapPaper", small, Paper, new Vector2(.045f, .23f), new Vector2(.955f, .83f));
+        PaperImage(inset, paper);
+        Transform smallMap = small.Find("Map") ?? inset.transform.Find("Map");
+        smallMap.SetParent(inset.transform, false);
+        Anchors(smallMap.gameObject, new Vector2(.025f, .025f), new Vector2(.975f, .975f));
+        Text("Heading", small, "OAKHAVEN", 12, Paper, new Vector2(.07f, .855f), new Vector2(.93f, .975f)).characterSpacing = 2;
+        TMP_Text pin = small.Find("PinAndBearing").GetComponent<TMP_Text>();
+        Anchors(pin.gameObject, new Vector2(.07f, .035f), new Vector2(.93f, .205f));
+        pin.color = Paper;
+        pin.enableAutoSizing = true;
+        pin.fontSizeMin = 9;
+        pin.fontSizeMax = 12;
+
+        Transform expanded = root.transform.Find("ExpandedMap");
+        expanded.GetComponent<UnityEngine.UI.Image>().color = Ink;
+        Border(expanded.gameObject, Gold, 2);
+        Shadow(expanded.gameObject);
+        GameObject sheet = Box("PaperSheet", expanded, Paper, new Vector2(.014f, .02f), new Vector2(.986f, .98f));
+        PaperImage(sheet, paper);
+        sheet.transform.SetAsFirstSibling();
+        TMP_Text title = expanded.Find("Title").GetComponent<TMP_Text>();
+        title.text = "OAKHAVEN";
+        title.fontSize = 26;
+        title.fontStyle = FontStyles.Bold;
+        title.characterSpacing = 4;
+        title.color = Ink;
+        Anchors(title.gameObject, new Vector2(.045f, .88f), new Vector2(.70f, .97f));
+        Text("Subtitle", expanded, "DISTRICT 01  /  COURIER'S FIELD MAP", 11, Ink,
+            new Vector2(.045f, .825f), new Vector2(.76f, .875f)).characterSpacing = 1;
+        Text("Folio", expanded, "OAKHAVEN\nEXPRESS / 01", 10, Ink, new Vector2(.78f, .86f), new Vector2(.96f, .96f));
+        Box("HeaderRule", expanded, Gold, new Vector2(.045f, .805f), new Vector2(.955f, .809f));
+        Transform background = expanded.Find("MapBackground");
+        Anchors(background.gameObject, new Vector2(.045f, .205f), new Vector2(.61f, .775f));
+        PaperImage(background.gameObject, paper);
+        Border(background.gameObject, Gold, 1);
+        TMP_Text north = background.Find("North").GetComponent<TMP_Text>();
+        north.color = Ink;
+        north.fontSize = 14;
+        Anchors(north.gameObject, new Vector2(.03f, .88f), new Vector2(.25f, .99f));
+        TMP_Text legend = expanded.Find("Legend").GetComponent<TMP_Text>();
+        Anchors(legend.gameObject, new Vector2(.65f, .35f), new Vector2(.96f, .77f));
+        legend.fontSize = 16;
+        legend.lineSpacing = 6;
+        legend.color = Ink;
+        Text("SymbolKey", expanded, "House icons: delivery stops\nRed seal: pinned destination\nDiamond: your position", 11, Ink,
+            new Vector2(.65f, .235f), new Vector2(.96f, .345f));
+        TMP_Text help = expanded.Find("Help").GetComponent<TMP_Text>();
+        help.text = "↑ / ↓ Select    Enter Pin / unpin    M / Esc Close\nSchematic test routes - not a street survey.";
+        help.fontSize = 12;
+        help.color = Ink;
+        Anchors(help.gameObject, new Vector2(.045f, .035f), new Vector2(.96f, .125f));
+        Anchors(expanded.Find("Pin").gameObject, new Vector2(.65f, .16f), new Vector2(.80f, .225f));
+        Anchors(expanded.Find("Close").gameObject, new Vector2(.82f, .16f), new Vector2(.96f, .225f));
+        foreach (var button in expanded.GetComponentsInChildren<UnityEngine.UI.Button>(true)) StyleButton(button);
+        foreach (MinimapView view in root.GetComponentsInChildren<MinimapView>(true))
+        {
+            var serialized = new SerializedObject(view);
+            serialized.FindProperty("pinColor").colorValue = new Color32(170, 68, 51, 255);
+            serialized.ApplyModifiedPropertiesWithoutUndo();
+        }
+    }
+
+    private static Sprite PortraitSprite()
+    {
+        string path = ArtRoot + "/DefaultCourierPortrait.png";
+        if (File.Exists(path)) return AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        var texture = new Texture2D(32, 32, TextureFormat.RGBA32, false);
+        texture.SetPixels(new Color[32 * 32]);
+        Color outline = new Color32(42, 59, 52, 255);
+        Color skin = new Color32(230, 177, 128, 255);
+        Color shade = new Color32(195, 130, 94, 255);
+        Color coat = new Color32(66, 111, 95, 255);
+        // A deliberately modest pixel-art placeholder, not a final character design.
+        Fill(texture, 4, 0, 25, 7, outline);
+        Fill(texture, 6, 0, 21, 7, coat);
+        Fill(texture, 10, 5, 13, 5, outline);
+        Fill(texture, 12, 6, 9, 6, shade);
+        Fill(texture, 6, 12, 21, 8, outline);
+        Fill(texture, 7, 13, 19, 6, skin);
+        Fill(texture, 8, 10, 17, 16, outline);
+        Fill(texture, 9, 11, 15, 14, skin);
+        Fill(texture, 21, 12, 3, 10, shade);
+        Fill(texture, 9, 22, 15, 3, new Color32(97, 72, 53, 255));
+        Fill(texture, 12, 18, 2, 2, outline);
+        Fill(texture, 19, 18, 2, 2, outline);
+        Fill(texture, 16, 15, 2, 2, shade);
+        Fill(texture, 13, 12, 7, 1, outline);
+        Fill(texture, 14, 13, 5, 1, Paper);
+        Fill(texture, 6, 24, 23, 3, outline);
+        Fill(texture, 9, 26, 16, 5, outline);
+        Fill(texture, 10, 27, 14, 3, coat);
+        Fill(texture, 7, 25, 21, 1, new Color32(115, 156, 121, 255));
+        Fill(texture, 16, 28, 4, 2, Gold);
+        Fill(texture, 10, 5, 4, 3, Paper);
+        Fill(texture, 19, 5, 4, 3, Paper);
+        Fill(texture, 23, 3, 3, 2, Gold);
+        return SaveSprite(texture, path);
+    }
+
+    private static Sprite PaperSprite()
+    {
+        string path = ArtRoot + "/CourierPaper.png";
+        if (File.Exists(path)) return AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        var texture = new Texture2D(64, 64, TextureFormat.RGBA32, false);
+        for (int y = 0; y < 64; y++)
+            for (int x = 0; x < 64; x++)
+            {
+                float grain = ((x * 13 + y * 7 + x * y % 19) % 7 - 3) / 255f;
+                texture.SetPixel(x, y, new Color(Paper.r + grain, Paper.g + grain, Paper.b + grain, 1));
+            }
+        return SaveSprite(texture, path);
+    }
+
+    private static void Fill(Texture2D texture, int x, int y, int width, int height, Color color)
+    {
+        for (int row = y; row < y + height; row++)
+            for (int column = x; column < x + width; column++) texture.SetPixel(column, row, color);
+    }
+
+    private static Sprite SaveSprite(Texture2D texture, string path)
+    {
+        File.WriteAllBytes(path, texture.EncodeToPNG());
+        UnityEngine.Object.DestroyImmediate(texture);
+        AssetDatabase.ImportAsset(path);
+        var importer = (TextureImporter)AssetImporter.GetAtPath(path);
+        importer.textureType = TextureImporterType.Sprite;
+        importer.spriteImportMode = SpriteImportMode.Single;
+        importer.filterMode = FilterMode.Point;
+        importer.mipmapEnabled = false;
+        importer.textureCompression = TextureImporterCompression.Uncompressed;
+        importer.alphaIsTransparency = true;
+        importer.spritePixelsPerUnit = 32;
+        importer.wrapMode = TextureWrapMode.Repeat;
+        importer.SaveAndReimport();
+        return AssetDatabase.LoadAssetAtPath<Sprite>(path);
+    }
+
+    private static DialogueSpeakerSO Speaker(string fileName, string displayName, Sprite portrait)
+    {
+        string path = DataRoot + "/Speakers/" + fileName + ".asset";
+        DialogueSpeakerSO speaker = AssetDatabase.LoadAssetAtPath<DialogueSpeakerSO>(path);
+        if (speaker != null) return speaker;
+        speaker = ScriptableObject.CreateInstance<DialogueSpeakerSO>();
+        speaker.displayName = displayName;
+        speaker.portrait = portrait;
+        AssetDatabase.CreateAsset(speaker, path);
+        return speaker;
+    }
+
+    private static void EditPrefab(string path, Action<GameObject> edit)
+    {
+        GameObject root = PrefabUtility.LoadPrefabContents(path);
+        try
+        {
+            edit(root);
+            // The bundled font does not guarantee an ellipsis glyph at first render.
+            // Authored pages must fit; the integration check reports overflow explicitly.
+            foreach (TMP_Text text in root.GetComponentsInChildren<TMP_Text>(true))
+                text.overflowMode = TextOverflowModes.Truncate;
+            PrefabUtility.SaveAsPrefabAsset(root, path);
+        }
+        finally { PrefabUtility.UnloadPrefabContents(root); }
+    }
+
+    private static void PaperImage(GameObject go, Sprite paper)
+    {
+        var image = go.GetComponent<UnityEngine.UI.Image>();
+        image.sprite = paper;
+        image.type = UnityEngine.UI.Image.Type.Tiled;
+        image.color = Color.white;
+    }
+
+    private static void StyleButton(UnityEngine.UI.Button button)
+    {
+        button.GetComponent<UnityEngine.UI.Image>().color = Ink;
+        Border(button.gameObject, Gold, 1);
+        TMP_Text text = button.GetComponentInChildren<TMP_Text>(true);
+        text.fontSize = 13;
+        text.color = Paper;
+    }
+
+    private static void Border(GameObject go, Color tint, float width)
+    {
+        var outline = go.GetComponent<UnityEngine.UI.Outline>() ?? go.AddComponent<UnityEngine.UI.Outline>();
+        outline.effectColor = tint;
+        outline.effectDistance = new Vector2(width, -width);
+    }
+
+    private static void Shadow(GameObject go)
+    {
+        var shadow = go.GetComponents<UnityEngine.UI.Shadow>().FirstOrDefault(s => !(s is UnityEngine.UI.Outline))
+            ?? go.AddComponent<UnityEngine.UI.Shadow>();
+        shadow.effectColor = new Color32(21, 32, 24, 100);
+        shadow.effectDistance = new Vector2(4, -5);
+    }
+
+    private static GameObject Box(string name, Transform parent, Color tint, Vector2 min, Vector2 max)
+    {
+        GameObject go = parent.Find(name)?.gameObject ?? new GameObject(name, typeof(RectTransform));
+        go.transform.SetParent(parent, false);
+        Anchors(go, min, max);
+        var image = go.GetComponent<UnityEngine.UI.Image>() ?? go.AddComponent<UnityEngine.UI.Image>();
+        image.color = tint;
+        image.raycastTarget = false;
+        return go;
+    }
+
+    private static TMP_Text Text(string name, Transform parent, string value, float size, Color tint, Vector2 min, Vector2 max)
+    {
+        GameObject go = parent.Find(name)?.gameObject ?? new GameObject(name, typeof(RectTransform));
+        go.transform.SetParent(parent, false);
+        Anchors(go, min, max);
+        var text = go.GetComponent<TextMeshProUGUI>() ?? go.AddComponent<TextMeshProUGUI>();
+        text.font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset");
+        text.text = value;
+        text.fontSize = size;
+        text.color = tint;
+        text.raycastTarget = false;
+        text.overflowMode = TextOverflowModes.Truncate;
+        return text;
+    }
+
+    private static void Anchors(GameObject go, Vector2 min, Vector2 max)
+    {
+        var rect = (RectTransform)go.transform;
+        rect.anchorMin = min;
+        rect.anchorMax = max;
+        rect.offsetMin = rect.offsetMax = Vector2.zero;
+    }
+
+    private static void Set(UnityEngine.Object target, string field, UnityEngine.Object value)
+    {
+        var serialized = new SerializedObject(target);
+        serialized.FindProperty(field).objectReferenceValue = value;
+        serialized.ApplyModifiedPropertiesWithoutUndo();
+    }
+
+    private static void Folder(string path)
+    {
+        if (AssetDatabase.IsValidFolder(path)) return;
+        string parent = Path.GetDirectoryName(path).Replace('\\', '/');
+        Folder(parent);
+        AssetDatabase.CreateFolder(parent, Path.GetFileName(path));
+    }
+}

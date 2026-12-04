@@ -1,0 +1,274 @@
+using System;
+using System.Linq;
+using TMPro;
+using UnityEditor;
+using UnityEditor.Events;
+using UnityEditor.SceneManagement;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+// HISTORICAL SOURCE ONLY: predates sandbox isolation; do not run against _Game.
+// Retained as text for provenance, not compiled or used by the current demo.
+// Original command from the project directory:
+// unity command script run --file AgentScripts/SetupDialogueAndMinimap.cs --entry SetupDialogueAndMinimap.Run
+// First-time setup only. Edit the resulting assets/prefabs normally afterwards.
+public static class SetupDialogueAndMinimap
+{
+    private static readonly Color Ink = new Color32(28, 43, 48, 255);
+    private static readonly Color Cream = new Color32(249, 239, 214, 255);
+    private static readonly Color Dark = new Color32(27, 47, 51, 255);
+    private static readonly Color Green = new Color32(49, 93, 77, 255);
+    private const string DialogueFolder = "Assets/_Game/Data/Dialogue";
+    private const string MapPath = "Assets/_Game/Data/Minimap/MainMap.asset";
+    private const string DialoguePrefab = "Assets/_Game/Prefabs/Dialogue/DialogueCanvas.prefab";
+    private const string MapPrefab = "Assets/_Game/Prefabs/Minimap/MinimapCanvas.prefab";
+
+    public static object Run()
+    {
+        Scene scene = SceneManager.GetActiveScene();
+        if (EditorApplication.isPlaying || scene.path != "Assets/_Game/Scenes/Main.unity" || scene.isDirty)
+            throw new InvalidOperationException("Open a clean Main scene in Edit mode first. No user changes are discarded.");
+        if (AssetDatabase.LoadAssetAtPath<GameObject>(DialoguePrefab) != null ||
+            AssetDatabase.LoadAssetAtPath<GameObject>(MapPrefab) != null)
+            throw new InvalidOperationException("Setup already exists. Edit the prefabs/assets instead of regenerating them.");
+
+        Folder(DialogueFolder);
+        Folder("Assets/_Game/Data/Minimap");
+        Folder("Assets/_Game/Prefabs/Dialogue");
+        Folder("Assets/_Game/Prefabs/Minimap");
+
+        DialogueDataSO dispatch = Dialogue("BossDispatch", "Beppe · dispatch",
+            "Here are three parcels to deliver! Good luck!",
+            "Take them to the Bakery, Bookshop and Town Hall. Press M to open the map and pin a destination.");
+        DialogueDataSO pending = Dialogue("BossPending", "Beppe", "I already gave you the parcels. Collect the remaining signatures, then come back to me.");
+        DialogueDataSO complete = Dialogue("BossComplete", "Beppe · timecard stamped",
+            "Congratulations! Your shift is over, no other deliveries for today.");
+        DialogueDataSO accepted = Dialogue("DeliveryAccepted", "Delivery receipt", "Your parcel is signed for. Thank you, courier!");
+        DialogueDataSO wrong = Dialogue("WrongAddress", "Delivery counter", "There are no parcels for this address in your bag.");
+        DialogueDataSO clue = Dialogue("ClueDemo", "Canal lead",
+            "Most of the address label has faded. All you can read is ‘… House’ and a small canal dispatch mark.",
+            "This is editable demo dialogue. The clue component beside me still handles your notebook. Try the optional button to pin the Bakery on your map.");
+        clue.optionalActionLabel = "Pin Bakery";
+        EditorUtility.SetDirty(clue);
+
+        DialogueController dialogue = CreateDialoguePrefab();
+        BossNPC boss = UnityEngine.Object.FindFirstObjectByType<BossNPC>();
+        BuildingDoor[] doors = UnityEngine.Object.FindObjectsByType<BuildingDoor>(FindObjectsSortMode.None)
+            .OrderBy(d => d.name).ToArray();
+        MinimapLandmark[] landmarks = new[] { AddLandmark(boss.gameObject, "Depot · Beppe") }
+            .Concat(doors.Select(d => AddLandmark(d.gameObject,
+                new SerializedObject(d).FindProperty("building").objectReferenceValue is BuildingDataSO building
+                    ? building.displayName : d.name))).ToArray();
+
+        var mapData = ScriptableObject.CreateInstance<MinimapDataSO>();
+        // Main is a compact test scene, not the sandbox's large generated town.
+        // Paths are deliberately schematic and editable; they are not pathfinding.
+        mapData.worldBounds = new Rect(-9, -7, 16, 14);
+        mapData.paths = doors.Select(d => new MinimapDataSO.Path {
+            name = "Demo route to " + d.name,
+            points = new[] { (Vector2)boss.transform.position,
+                new Vector2(d.transform.position.x, boss.transform.position.y), (Vector2)d.transform.position },
+            color = new Color32(156, 175, 159, 255), dashed = false
+        }).ToArray();
+        AssetDatabase.CreateAsset(mapData, MapPath);
+        MinimapController minimap = CreateMinimapPrefab(mapData);
+        Set(minimap, "player", UnityEngine.Object.FindFirstObjectByType<PlayerController>().transform);
+        var mapSerialized = new SerializedObject(minimap);
+        SerializedProperty landmarkArray = mapSerialized.FindProperty("landmarks");
+        landmarkArray.arraySize = landmarks.Length;
+        for (int i = 0; i < landmarks.Length; i++) landmarkArray.GetArrayElementAtIndex(i).objectReferenceValue = landmarks[i];
+        mapSerialized.ApplyModifiedPropertiesWithoutUndo();
+        PrefabUtility.RecordPrefabInstancePropertyModifications(minimap);
+
+        DeliveryDialogue bossResponse = Undo.AddComponent<DeliveryDialogue>(boss.gameObject);
+        Set(bossResponse, "controller", dialogue);
+        Set(bossResponse, "parcelsGiven", dispatch);
+        Set(bossResponse, "deliveriesPending", pending);
+        Set(bossResponse, "shiftCompleted", complete);
+        foreach (BuildingDoor door in doors)
+        {
+            DeliveryDialogue response = Undo.AddComponent<DeliveryDialogue>(door.gameObject);
+            Set(response, "controller", dialogue);
+            Set(response, "deliveryAccepted", accepted);
+            Set(response, "wrongAddress", wrong);
+        }
+
+        ClueGiverInteractible clueGiver = UnityEngine.Object.FindObjectsByType<ClueGiverInteractible>(FindObjectsSortMode.None)
+            .First(g => g.GetComponent<BossNPC>() == null);
+        DialogueInteractable interaction = Undo.AddComponent<DialogueInteractable>(clueGiver.gameObject);
+        Set(interaction, "controller", dialogue);
+        Set(interaction, "dialogue", clue);
+        MinimapLandmark bakery = landmarks.First(l => l.GetComponent<BuildingDoor>() != null && l.name == "TheBackery");
+        // Use the ordinary serialized UnityEvent, so the team can change this in the Inspector.
+        var field = typeof(DialogueInteractable).GetField("onOptionalAction",
+            System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);
+        var action = (UnityEngine.Events.UnityEvent<GameObject>)field.GetValue(interaction);
+        UnityEventTools.AddObjectPersistentListener<MinimapLandmark>(action, minimap.PinLandmark, bakery);
+        EditorUtility.SetDirty(interaction);
+
+        AssetDatabase.SaveAssets();
+        EditorSceneManager.MarkSceneDirty(scene);
+        EditorSceneManager.SaveScene(scene);
+        return new { scene = scene.path, landmarks = landmarks.Length, dialogueAssets = 6,
+            prefabs = new[] { DialoguePrefab, MapPrefab } };
+    }
+
+    private static DialogueController CreateDialoguePrefab()
+    {
+        GameObject root = CanvasRoot("DialogueCanvas", 30);
+        DialogueController controller = root.AddComponent<DialogueController>();
+        GameObject panel = Box("DialoguePanel", root.transform, Cream, new Vector2(0.06f, 0.05f), new Vector2(0.94f, 0.40f));
+        Text("Speaker", panel.transform, "Speaker", 23, Ink, new Vector2(.04f, .76f), new Vector2(.96f, .96f), out TMP_Text speaker);
+        Text("Body", panel.transform, "Dialogue text", 19, Ink, new Vector2(.04f, .25f), new Vector2(.96f, .75f), out TMP_Text body);
+        UnityEngine.UI.Button next = Button("Continue", panel.transform, "E  Continue", new Vector2(.04f, .04f), new Vector2(.30f, .21f), out TMP_Text nextText);
+        UnityEngine.UI.Button optional = Button("OptionalAction", panel.transform, "Enter  Action", new Vector2(.37f, .04f), new Vector2(.77f, .21f), out TMP_Text optionalText);
+        UnityEngine.UI.Button cancel = Button("Cancel", panel.transform, "Esc  Cancel", new Vector2(.79f, .04f), new Vector2(.96f, .21f), out _);
+        UnityEventTools.AddPersistentListener(cancel.onClick, controller.Cancel);
+        Set(controller, "panel", panel);
+        Set(controller, "speakerText", speaker);
+        Set(controller, "bodyText", body);
+        Set(controller, "continueText", nextText);
+        Set(controller, "continueButton", next);
+        Set(controller, "optionalButton", optional);
+        Set(controller, "optionalText", optionalText);
+        panel.SetActive(false);
+        PrefabUtility.SaveAsPrefabAsset(root, DialoguePrefab);
+        UnityEngine.Object.DestroyImmediate(root);
+        return ((GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(DialoguePrefab))).GetComponent<DialogueController>();
+    }
+
+    private static MinimapController CreateMinimapPrefab(MinimapDataSO data)
+    {
+        GameObject root = CanvasRoot("MinimapCanvas", 20);
+        MinimapController controller = root.AddComponent<MinimapController>();
+        GameObject small = Box("Minimap", root.transform, Dark, new Vector2(.76f, .035f), new Vector2(.98f, .37f));
+        Text("PinAndBearing", small.transform, "Oakhaven | M Map", 13, Cream, new Vector2(.05f, .01f), new Vector2(.95f, .17f), out TMP_Text pin);
+        MinimapView smallView = MapView("Map", small.transform, controller, 5f, new Vector2(.06f, .18f), new Vector2(.94f, .96f));
+        GameObject expanded = Box("ExpandedMap", root.transform, Cream, new Vector2(.06f, .09f), new Vector2(.94f, .91f));
+        Text("Title", expanded.transform, "Oakhaven · Courier map", 25, Ink, new Vector2(.04f, .88f), new Vector2(.96f, .98f), out _);
+        GameObject mapArea = Box("MapBackground", expanded.transform, Dark, new Vector2(.04f, .17f), new Vector2(.62f, .86f));
+        MinimapView expandedView = MapView("Map", mapArea.transform, controller, 9f, new Vector2(.02f, .02f), new Vector2(.98f, .98f));
+        Text("North", mapArea.transform, "N ↑", 17, Cream, new Vector2(.03f, .89f), new Vector2(.22f, .99f), out _);
+        Text("Legend", expanded.transform, "LANDMARKS", 17, Ink, new Vector2(.65f, .25f), new Vector2(.97f, .85f), out TMP_Text legend);
+        Text("Help", expanded.transform, "↑ / ↓ Select    Enter Pin / unpin    M / Esc Close\nWhite: you   Gold: pin   Lines: schematic demo routes", 14, Ink, new Vector2(.04f, .02f), new Vector2(.97f, .14f), out _);
+        UnityEngine.UI.Button close = Button("Close", expanded.transform, "Close", new Vector2(.80f, .16f), new Vector2(.96f, .24f), out _);
+        UnityEngine.UI.Button pinButton = Button("Pin", expanded.transform, "Pin / unpin", new Vector2(.65f, .16f), new Vector2(.79f, .24f), out _);
+        Set(controller, "data", data);
+        Set(controller, "smallView", smallView);
+        Set(controller, "expandedView", expandedView);
+        Set(controller, "expandedPanel", expanded);
+        Set(controller, "pinText", pin);
+        Set(controller, "legendText", legend);
+        Set(controller, "closeButton", close);
+        Set(controller, "pinButton", pinButton);
+        expanded.SetActive(false);
+        PrefabUtility.SaveAsPrefabAsset(root, MapPrefab);
+        UnityEngine.Object.DestroyImmediate(root);
+        return ((GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>(MapPrefab))).GetComponent<MinimapController>();
+    }
+
+    private static GameObject CanvasRoot(string name, int order)
+    {
+        GameObject root = new GameObject(name, typeof(RectTransform), typeof(Canvas),
+            typeof(UnityEngine.UI.CanvasScaler), typeof(UnityEngine.UI.GraphicRaycaster));
+        Canvas canvas = root.GetComponent<Canvas>();
+        canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+        canvas.sortingOrder = order;
+        var scaler = root.GetComponent<UnityEngine.UI.CanvasScaler>();
+        scaler.uiScaleMode = UnityEngine.UI.CanvasScaler.ScaleMode.ScaleWithScreenSize;
+        scaler.referenceResolution = new Vector2(800, 600);
+        scaler.matchWidthOrHeight = .5f;
+        Undo.RegisterCreatedObjectUndo(root, "Add dialogue/minimap UI");
+        return root;
+    }
+
+    private static GameObject Box(string name, Transform parent, Color color, Vector2 min, Vector2 max)
+    {
+        GameObject box = Rect(name, parent, min, max);
+        var image = box.AddComponent<UnityEngine.UI.Image>();
+        image.color = color;
+        image.raycastTarget = false;
+        return box;
+    }
+
+    private static GameObject Rect(string name, Transform parent, Vector2 min, Vector2 max)
+    {
+        GameObject go = new GameObject(name, typeof(RectTransform));
+        go.transform.SetParent(parent, false);
+        RectTransform rect = (RectTransform)go.transform;
+        rect.anchorMin = min;
+        rect.anchorMax = max;
+        rect.offsetMin = rect.offsetMax = Vector2.zero;
+        return go;
+    }
+
+    private static void Text(string name, Transform parent, string value, float size, Color tint,
+        Vector2 min, Vector2 max, out TMP_Text text)
+    {
+        text = Rect(name, parent, min, max).AddComponent<TextMeshProUGUI>();
+        text.font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset");
+        text.text = value;
+        text.fontSize = size;
+        text.color = tint;
+        text.raycastTarget = false;
+        text.overflowMode = TextOverflowModes.Truncate;
+    }
+
+    private static UnityEngine.UI.Button Button(string name, Transform parent, string label,
+        Vector2 min, Vector2 max, out TMP_Text text)
+    {
+        GameObject go = Box(name, parent, Green, min, max);
+        go.GetComponent<UnityEngine.UI.Image>().raycastTarget = true;
+        var button = go.AddComponent<UnityEngine.UI.Button>();
+        button.targetGraphic = go.GetComponent<UnityEngine.UI.Image>();
+        // Keyboard navigation is explicit; don't let UI Submit also consume Enter.
+        button.navigation = new UnityEngine.UI.Navigation { mode = UnityEngine.UI.Navigation.Mode.None };
+        Text("Label", go.transform, label, 14, Cream, Vector2.zero, Vector2.one, out text);
+        text.alignment = TextAlignmentOptions.Center;
+        return button;
+    }
+
+    private static MinimapView MapView(string name, Transform parent, MinimapController controller,
+        float size, Vector2 min, Vector2 max)
+    {
+        MinimapView view = Rect(name, parent, min, max).AddComponent<MinimapView>();
+        view.raycastTarget = false;
+        Set(view, "controller", controller);
+        var serialized = new SerializedObject(view);
+        serialized.FindProperty("markerSize").floatValue = size;
+        serialized.ApplyModifiedPropertiesWithoutUndo();
+        return view;
+    }
+
+    private static MinimapLandmark AddLandmark(GameObject target, string name)
+    {
+        MinimapLandmark landmark = Undo.AddComponent<MinimapLandmark>(target);
+        landmark.displayName = name;
+        EditorUtility.SetDirty(landmark);
+        return landmark;
+    }
+
+    private static DialogueDataSO Dialogue(string name, string speaker, params string[] pages)
+    {
+        var data = ScriptableObject.CreateInstance<DialogueDataSO>();
+        data.lines = pages.Select(text => new DialogueDataSO.Line { speaker = speaker, text = text }).ToArray();
+        AssetDatabase.CreateAsset(data, DialogueFolder + "/" + name + ".asset");
+        return data;
+    }
+
+    private static void Set(UnityEngine.Object target, string field, UnityEngine.Object value)
+    {
+        var serialized = new SerializedObject(target);
+        serialized.FindProperty(field).objectReferenceValue = value;
+        serialized.ApplyModifiedPropertiesWithoutUndo();
+        if (PrefabUtility.IsPartOfPrefabInstance(target)) PrefabUtility.RecordPrefabInstancePropertyModifications(target);
+    }
+
+    private static void Folder(string path)
+    {
+        if (AssetDatabase.IsValidFolder(path)) return;
+        string parent = System.IO.Path.GetDirectoryName(path).Replace('\\', '/');
+        Folder(parent);
+        AssetDatabase.CreateFolder(parent, System.IO.Path.GetFileName(path));
+    }
+}
