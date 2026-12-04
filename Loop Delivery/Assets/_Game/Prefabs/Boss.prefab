@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 6013700992466277910}
   - component: {fileID: 2348998057027857175}
   - component: {fileID: 8868663767207073447}
+  - component: {fileID: -6843862784531048242}
+  - component: {fileID: -4769643277196232829}
   m_Layer: 3
   m_Name: Boss
   m_TagString: Untagged
@@ -146,3 +148,36 @@ CapsuleCollider2D:
   m_Offset: {x: 0.020953417, y: 0.21133333}
   m_Size: {x: 1.0419068, y: 1.0419068}
   m_Direction: 0
+--- !u!114 &-6843862784531048242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6732877355926016714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5961dbac39d46ca4f9f914f6d403ff2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeliveryDialogue
+  controller: {fileID: 0}
+  parcelsGiven: {fileID: 11400000, guid: 77298b21600d31d4c962c3751d7b7426, type: 2}
+  deliveriesPending: {fileID: 11400000, guid: a50a6cf64fe081240ae642247e5dd43d, type: 2}
+  shiftCompleted: {fileID: 11400000, guid: 5e7104c21998101488bf1c5b59e09d16, type: 2}
+  deliveryAccepted: {fileID: 0}
+  wrongAddress: {fileID: 0}
+--- !u!114 &-4769643277196232829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6732877355926016714}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94c090d286d576c4593324d8f1566f1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapLandmark
+  displayName: Depot - Boss
+  markerColor: {r: 1, g: 1, b: 1, a: 1}
+  requiredClue: {fileID: 0}

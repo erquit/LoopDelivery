@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 6835748928399103280}
   - component: {fileID: 2225327771006382742}
   - component: {fileID: 8531728137804535712}
+  - component: {fileID: 7771309589856548297}
+  - component: {fileID: 6736041616599779790}
   m_Layer: 3
   m_Name: TownHall
   m_TagString: Untagged
@@ -152,3 +154,36 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &7771309589856548297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8424468361992590859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5961dbac39d46ca4f9f914f6d403ff2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeliveryDialogue
+  controller: {fileID: 0}
+  parcelsGiven: {fileID: 0}
+  deliveriesPending: {fileID: 0}
+  shiftCompleted: {fileID: 0}
+  deliveryAccepted: {fileID: 11400000, guid: 14159b3023f9b594cb5497c4c7f8f02b, type: 2}
+  wrongAddress: {fileID: 11400000, guid: 6578369e8b8e7c440984a4335f2b4d5e, type: 2}
+--- !u!114 &6736041616599779790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8424468361992590859}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94c090d286d576c4593324d8f1566f1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapLandmark
+  displayName: Town Hall
+  markerColor: {r: 0.14117648, g: 0.6627451, b: 0.8352941, a: 1}
+  requiredClue: {fileID: 0}

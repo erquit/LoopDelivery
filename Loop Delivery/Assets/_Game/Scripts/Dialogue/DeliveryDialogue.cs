@@ -13,13 +13,13 @@ public class DeliveryDialogue : MonoBehaviour
     [SerializeField] private DialogueDataSO deliveryAccepted;
     [SerializeField] private DialogueDataSO wrongAddress;
 
-    private DemoBossNPC boss;
-    private DemoBuildingDoor door;
+    private BossNPC boss;
+    private BuildingDoor door;
 
     private void Awake()
     {
-        boss = GetComponent<DemoBossNPC>();
-        door = GetComponent<DemoBuildingDoor>();
+        boss = GetComponent<BossNPC>();
+        door = GetComponent<BuildingDoor>();
         if (controller == null) controller = FindFirstObjectByType<DialogueController>();
     }
 

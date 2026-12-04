@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 5703179474536593691}
   - component: {fileID: 1937883964091064852}
   - component: {fileID: 5641345392429398221}
+  - component: {fileID: -5494116884882365179}
+  - component: {fileID: -3243042278156048395}
   m_Layer: 3
   m_Name: TheBackery
   m_TagString: Untagged
@@ -152,3 +154,36 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BuildingDoor
   building: {fileID: 11400000, guid: 1a6b9d55dc740fd429082ffde8b1b098, type: 2}
+--- !u!114 &-5494116884882365179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1721803202361236182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5961dbac39d46ca4f9f914f6d403ff2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeliveryDialogue
+  controller: {fileID: 0}
+  parcelsGiven: {fileID: 0}
+  deliveriesPending: {fileID: 0}
+  shiftCompleted: {fileID: 0}
+  deliveryAccepted: {fileID: 11400000, guid: 14159b3023f9b594cb5497c4c7f8f02b, type: 2}
+  wrongAddress: {fileID: 11400000, guid: 6578369e8b8e7c440984a4335f2b4d5e, type: 2}
+--- !u!114 &-3243042278156048395
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1721803202361236182}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94c090d286d576c4593324d8f1566f1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapLandmark
+  displayName: The Backery
+  markerColor: {r: 0.7647059, g: 0.47843137, b: 0.16078432, a: 1}
+  requiredClue: {fileID: 0}
