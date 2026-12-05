@@ -17,9 +17,31 @@ public class DemoPauseInput : MonoBehaviour
 
     private void Start()
     {
-        interact = new BlockedAction(gameplayInput.actions.FindAction("Interact", true));
-        bike = new BlockedAction(gameplayInput.actions.FindAction("ToggleBike", true));
-        notebook = new BlockedAction(notebookInput.actions.FindAction("ToggleNotebook", true));
+        if (dialogue == null) dialogue = FindFirstObjectByType<DialogueController>();
+        if (minimap == null) minimap = FindFirstObjectByType<MinimapController>();
+        if (gameplayInput == null)
+        {
+            var player = FindFirstObjectByType<PlayerController>();
+            if (player != null) gameplayInput = player.GetComponent<PlayerInput>();
+        }
+        if (notebookInput == null)
+        {
+            var tabMenu = FindFirstObjectByType<TabMenu>();
+            if (tabMenu != null) notebookInput = tabMenu.GetComponent<PlayerInput>();
+        }
+
+        if (gameplayInput != null && gameplayInput.actions != null)
+        {
+            var interactAction = gameplayInput.actions.FindAction("Interact", false);
+            var bikeAction = gameplayInput.actions.FindAction("ToggleBike", false);
+            if (interactAction != null) interact = new BlockedAction(interactAction);
+            if (bikeAction != null) bike = new BlockedAction(bikeAction);
+        }
+        if (notebookInput != null && notebookInput.actions != null)
+        {
+            var notebookAction = notebookInput.actions.FindAction("ToggleNotebook", false);
+            if (notebookAction != null) notebook = new BlockedAction(notebookAction);
+        }
     }
 
     private void Update()
@@ -27,7 +49,8 @@ public class DemoPauseInput : MonoBehaviour
         bool paused = Time.timeScale <= 0f;
         interact?.SetBlocked(paused);
         bike?.SetBlocked(paused);
-        notebook?.SetBlocked(dialogue.IsOpen || minimap.IsExpanded);
+        bool modalOpen = (dialogue != null && dialogue.IsOpen) || (minimap != null && minimap.IsExpanded);
+        notebook?.SetBlocked(modalOpen);
     }
 
     private void OnDisable()

@@ -30,9 +30,9 @@ public static class District1MapBuilder
 
     private const int GroundOrder = -30;
     private const int BridgeOrder = -25;
-    private const int BuildingOrder = -12;
-    private const int ArtOrder = -10;
     private const int DecalOrder = -15;
+    private const int InteriorBuildingOrder = -12;
+    private const int ArtOrder = 0;
     private const float CameraSize = 8f;
 
     [MenuItem("Tools/Loop Delivery/Build District 1 Map")]
@@ -408,8 +408,8 @@ public static class District1MapBuilder
             }
             var instance = (GameObject)PrefabUtility.InstantiatePrefab(art, buildings);
             PlaceBottomLeft(instance, cell, scale);
-            // Buildings sit one layer behind props, so lamps, bins and mailboxes show in front of walls.
-            instance.GetComponentInChildren<SpriteRenderer>().sortingOrder = BuildingOrder;
+            if (name == "CourierDepot")
+                instance.GetComponentInChildren<SpriteRenderer>().sortingOrder = InteriorBuildingOrder;
         }
 
         Transform props = Child(root, "Props");
@@ -489,6 +489,7 @@ public static class District1MapBuilder
         if (renderer != null && renderer.sprite != null)
         {
             renderer.sortingOrder = ArtOrder;
+            renderer.spriteSortPoint = SpriteSortPoint.Pivot;
             Bounds b = renderer.sprite.bounds;
             offset = (-b.min + (go.transform.position - renderer.transform.position)) * scale;
         }

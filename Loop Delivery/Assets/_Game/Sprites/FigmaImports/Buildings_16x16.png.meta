@@ -130,8 +130,8 @@ TextureImporter:
         y: 448
         width: 240
         height: 272
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData:
       outline: []
@@ -152,8 +152,8 @@ TextureImporter:
         y: 416
         width: 144
         height: 304
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData:
       outline: []
@@ -174,8 +174,8 @@ TextureImporter:
         y: 0
         width: 96
         height: 176
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData:
       outline: []
@@ -196,8 +196,8 @@ TextureImporter:
         y: 32
         width: 112
         height: 144
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData:
       outline: []
@@ -218,8 +218,8 @@ TextureImporter:
         y: 0
         width: 128
         height: 176
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData:
       outline: []
@@ -254,6 +254,28 @@ TextureImporter:
       indices:
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: CourierDepot_FrontWall
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 194
+        width: 352
+        height: 60
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4b9c2d1e8f743219a0b1c2d3e4f5a6b
+      internalID: 1000000006
+      vertices: []
+      indices:
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -273,6 +295,7 @@ TextureImporter:
       ShoppingCenter_2: 1000000003
       ShoppingCenter_3: 1000000004
       CourierDepot: 1000000005
+      CourierDepot_FrontWall: 1000000006
   mipmapLimitGroupName:
   pSDRemoveMatte: 0
   userData:
