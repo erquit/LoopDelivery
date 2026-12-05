@@ -1181,6 +1181,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6013700992466277910, guid: 66b04a380b02d444192b1bfebae2b2fa, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1000000000, guid: 8f9b2c3d4e5f60718293a4b5c6d7e8f9, type: 3}
     - target: {fileID: 6732877355926016714, guid: 66b04a380b02d444192b1bfebae2b2fa, type: 3}
       propertyPath: m_Name
       value: Test Clue 2

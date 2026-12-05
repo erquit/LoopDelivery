@@ -276,6 +276,28 @@ TextureImporter:
       indices:
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: CourierDepot_TopWall
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 352
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5c8d3e2f9a054328b1c2d3e4f5a6b7c
+      internalID: 1000000007
+      vertices: []
+      indices:
+      edges: []
+      weights: []
     outline: []
     physicsShape: []
     bones: []
@@ -296,6 +318,7 @@ TextureImporter:
       ShoppingCenter_3: 1000000004
       CourierDepot: 1000000005
       CourierDepot_FrontWall: 1000000006
+      CourierDepot_TopWall: 1000000007
   mipmapLimitGroupName:
   pSDRemoveMatte: 0
   userData:
