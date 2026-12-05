@@ -31,9 +31,8 @@ public class BossNPC : MonoBehaviour, IInteractable
         }
 
         foreach (ParcelDataSO parcel in parcelsToGive)
-        {
             inventory.Add(parcel);
-        }
+
         alreadyGave = true;
         Debug.Log($"Boss: Here are {parcelsToGive.Length} parcels to deliver! Good luck!");
         OnParcelsGiven?.Invoke(interactor);

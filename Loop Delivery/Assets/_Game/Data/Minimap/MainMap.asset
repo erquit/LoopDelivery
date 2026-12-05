@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
   worldBounds:
     serializedVersion: 2
-    x: -9
-    y: -7
-    width: 16
-    height: 14
+    x: -35
+    y: -29
+    width: 71
+    height: 58
   paths:
   - name: Demo route to House
     points:

@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 // Scene-local integration, not a fork of the team's player/notebook controllers.
 // Dialogue/map read their own keyboard input, so world actions can be disabled while
 // they are open. Notebook's Tab stays available when the notebook itself owns the pause.
-public class DemoPauseInput : MonoBehaviour
+public class PauseInput : MonoBehaviour
 {
     [SerializeField] private PlayerInput gameplayInput;
     [SerializeField] private PlayerInput notebookInput;
