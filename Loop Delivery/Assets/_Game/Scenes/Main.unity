@@ -1618,6 +1618,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 881671096286943476, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 129
+      objectReference: {fileID: 0}
+    - target: {fileID: 881671096286943476, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -243
+      objectReference: {fileID: 0}
+    - target: {fileID: 976520503829783707, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -138
+      objectReference: {fileID: 0}
+    - target: {fileID: 976520503829783707, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 233
+      objectReference: {fileID: 0}
     - target: {fileID: 1554888984802562250, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 0
@@ -22066,6 +22082,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Global Clock Manager
       objectReference: {fileID: 0}
+    - target: {fileID: 2046996125990050298, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
+      propertyPath: m_fontSize
+      value: 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 2046996125990050298, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4280966276
+      objectReference: {fileID: 0}
     - target: {fileID: 4551867807566461437, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.14489
@@ -22105,6 +22129,10 @@ PrefabInstance:
     - target: {fileID: 4551867807566461437, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5871162059129487881, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4281811761
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
