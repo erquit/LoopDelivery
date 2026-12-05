@@ -2,7 +2,9 @@ using System;
 using System.Linq;
 using TMPro;
 using UnityEditor;
+using UnityEditor.SceneManagement;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public static class StyleTabMenu
@@ -21,8 +23,9 @@ public static class StyleTabMenu
     private const string PackageItemPath = "Assets/_Game/Prefabs/TabMenu/Packages/PackageItem.prefab";
     private const string ClueNodePath = "Assets/_Game/Prefabs/TabMenu/Notebook/ClueNode.prefab";
     private const string ClueLinePath = "Assets/_Game/Prefabs/TabMenu/Notebook/ClueLine.prefab";
+    private const string ClockManagerPath = "Assets/_Game/Prefabs/ClockManager/Global Clock Manager.prefab";
 
-    [MenuItem("Tools/Loop Delivery/Style Tab Menu (Courier Theme)")]
+    [MenuItem("Tools/Loop Delivery/Useful Scripts/Style Tab Menu (Courier Theme)")]
     public static void ApplyCourierTheme()
     {
         Sprite paper = AssetDatabase.LoadAssetAtPath<Sprite>(PaperSpritePath);
@@ -32,13 +35,222 @@ public static class StyleTabMenu
             return;
         }
 
-        EditPrefab(NotebookCanvasPath, root => StyleNotebookCanvas(root, paper));
-        EditPrefab(PackageItemPath, root => StylePackageItem(root, paper));
         EditPrefab(ClueNodePath, root => StyleClueNode(root, paper));
         EditPrefab(ClueLinePath, StyleClueLine);
+        EditPrefab(PackageItemPath, root => StylePackageItem(root, paper));
+        EditPrefab(NotebookCanvasPath, root => StyleNotebookCanvas(root, paper));
 
         AssetDatabase.SaveAssets();
-        Debug.Log("Styled NotebookCanvas, PackageItem, ClueNode, and ClueLine with the Courier Paper & Ink theme.");
+        RefreshSceneNotebookCanvas();
+
+        Debug.Log("Styled NotebookCanvas (ScaleWithScreenSize 1280x720), PackageItem, ClueNode, and ClueLine with large readable Courier theme.");
+    }
+
+    [MenuItem("Tools/Loop Delivery/Useful Scripts/Style Clock HUD (Courier Theme)")]
+    public static void ApplyClockTheme()
+    {
+        Sprite paper = AssetDatabase.LoadAssetAtPath<Sprite>(PaperSpritePath);
+        if (paper == null)
+        {
+            Debug.LogError($"StyleTabMenu: CourierPaper sprite not found at {PaperSpritePath}.");
+            return;
+        }
+
+        EditPrefab(ClockManagerPath, root => StyleClockHud(root, paper));
+        AssetDatabase.SaveAssets();
+        RefreshSceneClockHud();
+
+        Debug.Log("Styled Global Clock Manager HUD (ScaleWithScreenSize 1280x720) with semi-translucent Courier Paper & Ink theme.");
+    }
+
+    private static void StyleClockHud(GameObject root, Sprite paper)
+    {
+        Transform canvasTransform = root.transform.Find("TestClock");
+        if (canvasTransform == null)
+        {
+            Debug.LogError("StyleTabMenu: 'TestClock' canvas not found in Global Clock Manager.prefab.");
+            return;
+        }
+
+        var canvas = canvasTransform.GetComponent<Canvas>();
+        if (canvas != null)
+            canvas.sortingOrder = 15;
+
+        var scaler = canvasTransform.GetComponent<CanvasScaler>();
+        if (scaler != null)
+        {
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1280f, 720f);
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
+            scaler.matchWidthOrHeight = 0.5f;
+        }
+
+        Transform clockPanel = canvasTransform.Find("Clock");
+        if (clockPanel == null)
+        {
+            Debug.LogError("StyleTabMenu: 'Clock' panel not found under TestClock.");
+            return;
+        }
+
+        var rect = (RectTransform)clockPanel;
+        rect.anchorMin = new Vector2(1f, 1f);
+        rect.anchorMax = new Vector2(1f, 1f);
+        rect.pivot = new Vector2(1f, 1f);
+        rect.anchoredPosition = new Vector2(-18f, -18f);
+        rect.sizeDelta = new Vector2(204f, 102f);
+
+        // Semi-translucent warm Courier parchment card with Ink & Gold accents
+        var bg = clockPanel.GetComponent<Image>();
+        if (bg != null)
+        {
+            ApplyPaper(bg, paper, new Color(1f, 1f, 1f, 0.86f));
+            bg.raycastTarget = false;
+        }
+        var existingCg = clockPanel.GetComponent<CanvasGroup>();
+        if (existingCg != null)
+            UnityEngine.Object.DestroyImmediate(existingCg);
+        Border(clockPanel.gameObject, Ink, 2.5f);
+        DropShadow(clockPanel.gameObject);
+
+        // Top Ink binding bar (matches DialogueCanvas TopBinding)
+        EnsureAccentBar(clockPanel, "TopBinding", Ink, new Vector2(0f, 0.92f), Vector2.one);
+
+        // Thin Gold rule separating time digits from time-of-day label
+        EnsureAccentBar(clockPanel, "MidRule", Gold, new Vector2(0.10f, 0.36f), new Vector2(0.90f, 0.385f));
+
+        Transform timeTransform = clockPanel.Find("Time");
+        if (timeTransform != null)
+        {
+            var tr = (RectTransform)timeTransform;
+            tr.anchorMin = new Vector2(0.06f, 0.40f);
+            tr.anchorMax = new Vector2(0.94f, 0.89f);
+            tr.offsetMin = Vector2.zero;
+            tr.offsetMax = Vector2.zero;
+
+            var tmp = timeTransform.GetComponent<TMP_Text>();
+            if (tmp != null)
+            {
+                tmp.enableAutoSizing = false;
+                tmp.fontSize = 40;
+                tmp.fontStyle = FontStyles.Bold;
+                tmp.color = Ink;
+                tmp.alignment = TextAlignmentOptions.Center;
+                tmp.characterSpacing = 2f;
+                tmp.raycastTarget = false;
+                tmp.overflowMode = TextOverflowModes.Truncate;
+            }
+        }
+
+        Transform todTransform = clockPanel.Find("TimeOfDay");
+        if (todTransform != null)
+        {
+            var tr = (RectTransform)todTransform;
+            tr.anchorMin = new Vector2(0.06f, 0.06f);
+            tr.anchorMax = new Vector2(0.94f, 0.34f);
+            tr.offsetMin = Vector2.zero;
+            tr.offsetMax = Vector2.zero;
+
+            var tmp = todTransform.GetComponent<TMP_Text>();
+            if (tmp != null)
+            {
+                tmp.enableAutoSizing = true;
+                tmp.fontSizeMin = 14;
+                tmp.fontSizeMax = 19;
+                tmp.fontSize = 18;
+                tmp.fontStyle = FontStyles.Bold;
+                tmp.color = new Color32(132, 92, 42, 255);
+                tmp.alignment = TextAlignmentOptions.Center;
+                tmp.characterSpacing = 2.5f;
+                tmp.raycastTarget = false;
+                tmp.overflowMode = TextOverflowModes.Truncate;
+            }
+        }
+    }
+
+    private static void EnsureAccentBar(Transform parent, string name, Color tint, Vector2 anchorMin, Vector2 anchorMax)
+    {
+        Transform existing = parent.Find(name);
+        GameObject go = existing != null ? existing.gameObject : new GameObject(name, typeof(RectTransform), typeof(Image));
+        go.transform.SetParent(parent, false);
+        var rect = (RectTransform)go.transform;
+        rect.anchorMin = anchorMin;
+        rect.anchorMax = anchorMax;
+        rect.offsetMin = Vector2.zero;
+        rect.offsetMax = Vector2.zero;
+        var img = go.GetComponent<Image>();
+        img.sprite = null;
+        img.color = tint;
+        img.raycastTarget = false;
+    }
+
+    private static void RefreshSceneClockHud()
+    {
+        Scene scene = SceneManager.GetActiveScene();
+        if (!scene.IsValid()) return;
+
+        var clockPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(ClockManagerPath);
+        if (clockPrefab == null) return;
+
+        bool touched = false;
+        foreach (GameObject root in scene.GetRootGameObjects())
+        {
+            foreach (GlobalClockManager cm in root.GetComponentsInChildren<GlobalClockManager>(true))
+            {
+                if (PrefabUtility.GetCorrespondingObjectFromSource(cm.gameObject) != clockPrefab)
+                    continue;
+
+                foreach (TMP_Text tmp in cm.GetComponentsInChildren<TMP_Text>(true))
+                {
+                    if (PrefabUtility.IsPartOfPrefabInstance(tmp))
+                        PrefabUtility.RevertObjectOverride(tmp, InteractionMode.AutomatedAction);
+                }
+                foreach (CanvasScaler scaler in cm.GetComponentsInChildren<CanvasScaler>(true))
+                {
+                    if (PrefabUtility.IsPartOfPrefabInstance(scaler))
+                        PrefabUtility.RevertObjectOverride(scaler, InteractionMode.AutomatedAction);
+                }
+                EditorUtility.SetDirty(cm.gameObject);
+                touched = true;
+            }
+        }
+
+        if (touched)
+            EditorSceneManager.MarkSceneDirty(scene);
+    }
+
+    private static void RefreshSceneNotebookCanvas()
+    {
+        Scene scene = SceneManager.GetActiveScene();
+        if (!scene.IsValid()) return;
+
+        var notebookPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(NotebookCanvasPath);
+        if (notebookPrefab == null) return;
+
+        bool touched = false;
+        foreach (GameObject root in scene.GetRootGameObjects())
+        {
+            foreach (TabMenu tabMenu in root.GetComponentsInChildren<TabMenu>(true))
+            {
+                if (PrefabUtility.GetCorrespondingObjectFromSource(tabMenu.gameObject) != notebookPrefab)
+                    continue;
+
+                // Clear stale TMP_Text and CanvasScaler scene overrides so prefab sizes apply immediately
+                foreach (TMP_Text tmp in tabMenu.GetComponentsInChildren<TMP_Text>(true))
+                {
+                    if (PrefabUtility.IsPartOfPrefabInstance(tmp))
+                        PrefabUtility.RevertObjectOverride(tmp, InteractionMode.AutomatedAction);
+                }
+                var scaler = tabMenu.GetComponent<CanvasScaler>();
+                if (scaler != null && PrefabUtility.IsPartOfPrefabInstance(scaler))
+                    PrefabUtility.RevertObjectOverride(scaler, InteractionMode.AutomatedAction);
+
+                EditorUtility.SetDirty(tabMenu.gameObject);
+                touched = true;
+            }
+        }
+
+        if (touched)
+            EditorSceneManager.MarkSceneDirty(scene);
     }
 
     private static void StyleNotebookCanvas(GameObject root, Sprite paper)
@@ -46,6 +258,15 @@ public static class StyleTabMenu
         var canvas = root.GetComponent<Canvas>();
         if (canvas != null)
             canvas.sortingOrder = 25;
+
+        var scaler = root.GetComponent<CanvasScaler>();
+        if (scaler != null)
+        {
+            scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
+            scaler.referenceResolution = new Vector2(1280f, 720f);
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
+            scaler.matchWidthOrHeight = 0.5f;
+        }
 
         Transform notebookPanel = root.transform.Find("Notebook");
         if (notebookPanel == null)
@@ -56,18 +277,18 @@ public static class StyleTabMenu
 
         // Framed ledger container matching ExpandedMap and DialogueCanvas
         var panelRect = (RectTransform)notebookPanel;
-        panelRect.anchorMin = new Vector2(0.08f, 0.08f);
-        panelRect.anchorMax = new Vector2(0.92f, 0.92f);
+        panelRect.anchorMin = new Vector2(0.06f, 0.07f);
+        panelRect.anchorMax = new Vector2(0.94f, 0.93f);
         panelRect.offsetMin = Vector2.zero;
         panelRect.offsetMax = Vector2.zero;
 
         var panelImg = notebookPanel.GetComponent<Image>() ?? notebookPanel.gameObject.AddComponent<Image>();
         panelImg.sprite = null;
         panelImg.color = Ink;
-        Border(notebookPanel.gameObject, Gold, 2f);
+        Border(notebookPanel.gameObject, Gold, 2.5f);
         DropShadow(notebookPanel.gameObject);
 
-        const float sidebarWidth = 170f;
+        const float sidebarWidth = 240f;
 
         // Left ledger spine (ContentMenu)
         Transform contentMenu = notebookPanel.Find("ContentMenu");
@@ -96,21 +317,21 @@ public static class StyleTabMenu
             divRect.anchorMax = new Vector2(1f, 0.98f);
             divRect.pivot = new Vector2(1f, 0.5f);
             divRect.anchoredPosition = Vector2.zero;
-            divRect.sizeDelta = new Vector2(2f, 0f);
+            divRect.sizeDelta = new Vector2(3f, 0f);
             var divImg = dividerGo.GetComponent<Image>();
             divImg.color = Gold;
             divImg.raycastTarget = false;
 
             // Header label on spine
-            EnsureLabel(contentMenu, "SpineHeader", "COURIER\nLEDGER", 13, Gold, FontStyles.Bold,
-                new Vector2(0.08f, 0.88f), new Vector2(0.92f, 0.97f), TextAlignmentOptions.Center, 2f);
+            EnsureLabel(contentMenu, "SpineHeader", "COURIER\nLEDGER", 22, Gold, FontStyles.Bold,
+                new Vector2(0.06f, 0.83f), new Vector2(0.94f, 0.97f), TextAlignmentOptions.Center, 3f);
 
             // Footer hint on spine
-            EnsureLabel(contentMenu, "CloseHint", "Tab / Esc\nClose", 12, new Color(Paper.r, Paper.g, Paper.b, 0.8f),
-                FontStyles.Normal, new Vector2(0.08f, 0.03f), new Vector2(0.92f, 0.11f), TextAlignmentOptions.Center, 0f);
+            EnsureLabel(contentMenu, "CloseHint", "Tab / Esc\nClose", 20, Paper,
+                FontStyles.Bold, new Vector2(0.06f, 0.03f), new Vector2(0.94f, 0.16f), TextAlignmentOptions.Center, 0f);
 
-            StyleTabButton(contentMenu.Find("NotebookButton"), -108f, true);
-            StyleTabButton(contentMenu.Find("PackagesButton"), -178f, false);
+            StyleTabButton(contentMenu.Find("NotebookButton"), -125f, true);
+            StyleTabButton(contentMenu.Find("PackagesButton"), -208f, false);
         }
 
         // Right paper page area (ContentPanel)
@@ -135,8 +356,8 @@ public static class StyleTabMenu
                 var pRect = (RectTransform)packagesPage;
                 pRect.anchorMin = Vector2.zero;
                 pRect.anchorMax = Vector2.one;
-                pRect.offsetMin = new Vector2(20f, 20f);
-                pRect.offsetMax = new Vector2(-20f, -20f);
+                pRect.offsetMin = new Vector2(18f, 18f);
+                pRect.offsetMax = new Vector2(-18f, -18f);
 
                 var pImg = packagesPage.GetComponent<Image>();
                 if (pImg != null)
@@ -151,14 +372,14 @@ public static class StyleTabMenu
                     var listRect = (RectTransform)list;
                     listRect.anchorMin = Vector2.zero;
                     listRect.anchorMax = Vector2.one;
-                    listRect.offsetMin = new Vector2(8f, 8f);
-                    listRect.offsetMax = new Vector2(-8f, -8f);
+                    listRect.offsetMin = new Vector2(6f, 6f);
+                    listRect.offsetMax = new Vector2(-6f, -6f);
 
                     var vlg = list.GetComponent<VerticalLayoutGroup>();
                     if (vlg != null)
                     {
-                        vlg.padding = new RectOffset(8, 8, 8, 8);
-                        vlg.spacing = 12f;
+                        vlg.padding = new RectOffset(10, 10, 10, 10);
+                        vlg.spacing = 14f;
                         vlg.childAlignment = TextAnchor.UpperCenter;
                         vlg.childControlWidth = true;
                         vlg.childControlHeight = false;
@@ -175,13 +396,38 @@ public static class StyleTabMenu
                 var cRect = (RectTransform)cluePage;
                 cRect.anchorMin = Vector2.zero;
                 cRect.anchorMax = Vector2.one;
-                cRect.offsetMin = new Vector2(18f, 18f);
-                cRect.offsetMax = new Vector2(-18f, -18f);
+                cRect.offsetMin = new Vector2(16f, 16f);
+                cRect.offsetMax = new Vector2(-16f, -16f);
 
                 var cImg = cluePage.GetComponent<Image>();
                 if (cImg != null)
                     ApplyPaper(cImg, paper, PaperBoard);
                 Border(cluePage.gameObject, Gold, 1f);
+
+                // Keep NotebookLineSpace inside the Notebook tab page so clue lines always hide with the tab
+                Transform strayLineSpace = contentPanel.Find("NotebookLineSpace");
+                if (strayLineSpace != null)
+                {
+                    strayLineSpace.SetParent(cluePage, false);
+                    strayLineSpace.SetAsFirstSibling();
+                }
+
+                // Ensure ClueNodes fit cleanly inside the 1280x720 scaled clue board
+                Transform clueSpace = cluePage.Find("NotebookClueSpace");
+                if (clueSpace != null)
+                {
+                    ClueNode[] nodes = clueSpace.GetComponentsInChildren<ClueNode>(true);
+                    Vector2[] defaultPositions = { new(-180f, 70f), new(180f, -40f), new(-180f, -120f), new(180f, 110f) };
+                    for (int i = 0; i < nodes.Length; i++)
+                    {
+                        var nr = (RectTransform)nodes[i].transform;
+                        nr.anchorMin = new Vector2(0.5f, 0.5f);
+                        nr.anchorMax = new Vector2(0.5f, 0.5f);
+                        nr.pivot = new Vector2(0.5f, 0.5f);
+                        nr.sizeDelta = new Vector2(230f, 96f);
+                        nr.anchoredPosition = defaultPositions[i % defaultPositions.Length];
+                    }
+                }
             }
         }
     }
@@ -195,7 +441,7 @@ public static class StyleTabMenu
         rect.anchorMax = new Vector2(0.5f, 1f);
         rect.pivot = new Vector2(0.5f, 1f);
         rect.anchoredPosition = new Vector2(0f, topY);
-        rect.sizeDelta = new Vector2(138f, 54f);
+        rect.sizeDelta = new Vector2(204f, 66f);
 
         var img = buttonTransform.GetComponent<Image>();
         if (img != null)
@@ -203,7 +449,7 @@ public static class StyleTabMenu
             img.sprite = null;
             img.color = activeByDefault ? Paper : InkDark;
         }
-        Border(buttonTransform.gameObject, Gold, 1.5f);
+        Border(buttonTransform.gameObject, Gold, 2f);
 
         var button = buttonTransform.GetComponent<Button>();
         if (button != null)
@@ -222,11 +468,12 @@ public static class StyleTabMenu
             var lRect = (RectTransform)label.transform;
             lRect.anchorMin = Vector2.zero;
             lRect.anchorMax = Vector2.one;
-            lRect.offsetMin = new Vector2(8f, 4f);
-            lRect.offsetMax = new Vector2(-8f, -4f);
+            lRect.offsetMin = new Vector2(10f, 6f);
+            lRect.offsetMax = new Vector2(-10f, -6f);
 
+            label.enableAutoSizing = false;
             label.text = label.text.Trim();
-            label.fontSize = 18;
+            label.fontSize = 26;
             label.fontStyle = activeByDefault ? FontStyles.Bold : FontStyles.Normal;
             label.color = activeByDefault ? Ink : Paper;
             label.alignment = TextAlignmentOptions.Center;
@@ -237,16 +484,16 @@ public static class StyleTabMenu
     private static void StylePackageItem(GameObject root, Sprite paper)
     {
         var rect = (RectTransform)root.transform;
-        rect.sizeDelta = new Vector2(rect.sizeDelta.x, 66f);
+        rect.sizeDelta = new Vector2(rect.sizeDelta.x, 84f);
 
         var le = root.GetComponent<LayoutElement>() ?? root.AddComponent<LayoutElement>();
-        le.minHeight = 66f;
-        le.preferredHeight = 66f;
+        le.minHeight = 84f;
+        le.preferredHeight = 84f;
 
         var img = root.GetComponent<Image>();
         if (img != null)
             ApplyPaper(img, paper, PaperCard);
-        Border(root, Gold, 1.5f);
+        Border(root, Gold, 2f);
         DropShadow(root);
 
         Transform idTransform = root.transform.Find("IdText");
@@ -255,13 +502,14 @@ public static class StyleTabMenu
             var r = (RectTransform)idTransform;
             r.anchorMin = new Vector2(0f, 0f);
             r.anchorMax = new Vector2(0.16f, 1f);
-            r.offsetMin = new Vector2(14f, 6f);
-            r.offsetMax = new Vector2(-6f, -6f);
+            r.offsetMin = new Vector2(16f, 8f);
+            r.offsetMax = new Vector2(-6f, -8f);
 
             var tmp = idTransform.GetComponent<TMP_Text>();
             if (tmp != null)
             {
-                tmp.fontSize = 24;
+                tmp.enableAutoSizing = false;
+                tmp.fontSize = 32;
                 tmp.fontStyle = FontStyles.Bold;
                 tmp.color = SealRed;
                 tmp.alignment = TextAlignmentOptions.Midline;
@@ -273,25 +521,94 @@ public static class StyleTabMenu
         if (destTransform != null)
         {
             var r = (RectTransform)destTransform;
-            r.anchorMin = new Vector2(0.17f, 0f);
-            r.anchorMax = new Vector2(0.98f, 1f);
-            r.offsetMin = new Vector2(8f, 6f);
-            r.offsetMax = new Vector2(-14f, -6f);
+            r.anchorMin = new Vector2(0.16f, 0f);
+            r.anchorMax = new Vector2(0.71f, 1f);
+            r.offsetMin = new Vector2(8f, 8f);
+            r.offsetMax = new Vector2(-8f, -8f);
 
             var tmp = destTransform.GetComponent<TMP_Text>();
             if (tmp != null)
             {
-                tmp.fontSize = 22;
+                tmp.enableAutoSizing = true;
+                tmp.fontSizeMin = 18;
+                tmp.fontSizeMax = 28;
+                tmp.fontSize = 26;
                 tmp.fontStyle = FontStyles.Normal;
                 tmp.color = Ink;
                 tmp.alignment = TextAlignmentOptions.MidlineLeft;
                 tmp.overflowMode = TextOverflowModes.Truncate;
             }
         }
+
+        // Pin Location button on the right side of each parcel row
+        Transform pinTransform = root.transform.Find("PinButton");
+        GameObject pinGo = pinTransform != null
+            ? pinTransform.gameObject
+            : new GameObject("PinButton", typeof(RectTransform), typeof(Image), typeof(Button));
+        pinGo.transform.SetParent(root.transform, false);
+
+        var pinRect = (RectTransform)pinGo.transform;
+        pinRect.anchorMin = new Vector2(0.73f, 0.16f);
+        pinRect.anchorMax = new Vector2(0.98f, 0.84f);
+        pinRect.offsetMin = Vector2.zero;
+        pinRect.offsetMax = Vector2.zero;
+
+        var pinImg = pinGo.GetComponent<Image>();
+        pinImg.sprite = null;
+        pinImg.color = Ink;
+        Border(pinGo, Gold, 1.5f);
+
+        var pinBtn = pinGo.GetComponent<Button>();
+        ColorBlock pinColors = pinBtn.colors;
+        pinColors.normalColor = Color.white;
+        pinColors.highlightedColor = new Color32(235, 225, 200, 255);
+        pinColors.pressedColor = new Color32(205, 192, 162, 255);
+        pinColors.selectedColor = Color.white;
+        pinBtn.colors = pinColors;
+
+        Transform pinLabelTransform = pinGo.transform.Find("Label");
+        GameObject pinLabelGo = pinLabelTransform != null
+            ? pinLabelTransform.gameObject
+            : new GameObject("Label", typeof(RectTransform), typeof(TextMeshProUGUI));
+        pinLabelGo.transform.SetParent(pinGo.transform, false);
+
+        var labelRect = (RectTransform)pinLabelGo.transform;
+        labelRect.anchorMin = Vector2.zero;
+        labelRect.anchorMax = Vector2.one;
+        labelRect.offsetMin = new Vector2(8f, 4f);
+        labelRect.offsetMax = new Vector2(-8f, -4f);
+
+        var pinLabel = pinLabelGo.GetComponent<TextMeshProUGUI>();
+        pinLabel.font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset");
+        pinLabel.text = "Pin Location";
+        pinLabel.enableAutoSizing = true;
+        pinLabel.fontSizeMin = 16;
+        pinLabel.fontSizeMax = 22;
+        pinLabel.fontSize = 20;
+        pinLabel.fontStyle = FontStyles.Bold;
+        pinLabel.color = Paper;
+        pinLabel.alignment = TextAlignmentOptions.Center;
+        pinLabel.raycastTarget = false;
+        pinLabel.overflowMode = TextOverflowModes.Truncate;
+
+        var item = root.GetComponent<PackageListItem>();
+        if (item != null)
+        {
+            var so = new SerializedObject(item);
+            so.FindProperty("pinButton").objectReferenceValue = pinBtn;
+            so.FindProperty("pinButtonText").objectReferenceValue = pinLabel;
+            so.ApplyModifiedPropertiesWithoutUndo();
+        }
     }
 
     private static void StyleClueNode(GameObject root, Sprite paper)
     {
+        var rect = (RectTransform)root.transform;
+        rect.anchorMin = new Vector2(0.5f, 0.5f);
+        rect.anchorMax = new Vector2(0.5f, 0.5f);
+        rect.pivot = new Vector2(0.5f, 0.5f);
+        rect.sizeDelta = new Vector2(230f, 96f);
+
         var img = root.GetComponent<Image>();
         if (img != null)
             ApplyPaper(img, paper, Color.white);
@@ -301,10 +618,16 @@ public static class StyleTabMenu
         TMP_Text title = root.GetComponentInChildren<TMP_Text>(true);
         if (title != null)
         {
+            var tr = (RectTransform)title.transform;
+            tr.anchorMin = Vector2.zero;
+            tr.anchorMax = Vector2.one;
+            tr.offsetMin = new Vector2(12f, 10f);
+            tr.offsetMax = new Vector2(-12f, -10f);
+
             title.color = Ink;
             title.fontStyle = FontStyles.Bold;
             title.enableAutoSizing = true;
-            title.fontSizeMin = 14;
+            title.fontSizeMin = 16;
             title.fontSizeMax = 24;
             title.alignment = TextAlignmentOptions.Center;
             title.overflowMode = TextOverflowModes.Truncate;
@@ -357,6 +680,7 @@ public static class StyleTabMenu
 
         var tmp = go.GetComponent<TextMeshProUGUI>();
         tmp.font = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>("Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset");
+        tmp.enableAutoSizing = false;
         tmp.text = text;
         tmp.fontSize = size;
         tmp.fontStyle = style;

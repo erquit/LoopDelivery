@@ -1,9 +1,12 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class ClueInventory : MonoBehaviour
 {
     private readonly HashSet<NotebookEntryDataSO> discovered = new HashSet<NotebookEntryDataSO>();
+    public event Action<NotebookEntryDataSO> OnClueDiscovered;
+
     public bool IsDiscovered(NotebookEntryDataSO entry) => entry != null && discovered.Contains(entry);
 
     // Returns false if the clue was already known (handy for "New clue!" popups)
@@ -18,6 +21,9 @@ public class ClueInventory : MonoBehaviour
             return false;
         }
         Debug.Log($"Clue '{clue.entryTitle}' discovered.");
-        return discovered.Add(clue);
+        bool added = discovered.Add(clue);
+        if (added)
+            OnClueDiscovered?.Invoke(clue);
+        return added;
     }
 }

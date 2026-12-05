@@ -1,5 +1,6 @@
 using System.Linq;
 using UnityEditor;
+using UnityEditor.Events;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -17,7 +18,7 @@ public static class DialogueSceneSetup
     private const string WrongAddressPath = "Assets/_Game/Data/Dialogue/Shared/Delivery/WrongAddress.asset";
     private const string ClueDemoPath = "Assets/_Game/Data/Dialogue/District01/CanalWorker/Clues/ClueDemo.asset";
 
-    [MenuItem("Tools/Loop Delivery/Setup Dialogue & Minimap in Current Scene")]
+    [MenuItem("Tools/Loop Delivery/Useful Scripts/Setup Dialogue & Minimap in Current Scene")]
     public static void SetupInCurrentScene()
     {
         Scene scene = SceneManager.GetActiveScene();
@@ -171,6 +172,18 @@ public static class DialogueSceneSetup
             so.FindProperty("controller").objectReferenceValue = controller;
             if (so.FindProperty("dialogue").objectReferenceValue == null)
                 so.FindProperty("dialogue").objectReferenceValue = clueDemo;
+
+            MinimapLandmark bakeryLandmark = minimap != null
+                ? minimap.Landmarks.FirstOrDefault(l => l != null &&
+                    (l.gameObject.name.Contains("Backery") || l.gameObject.name.Contains("Bakery")))
+                : null;
+            if (bakeryLandmark != null)
+            {
+                so.FindProperty("optionalPinLandmark").objectReferenceValue = bakeryLandmark;
+                if (di.OnOptionalActionEvent.GetPersistentEventCount() == 0)
+                    UnityEventTools.AddObjectPersistentListener(di.OnOptionalActionEvent, minimap.PinLandmark, bakeryLandmark);
+            }
+
             so.ApplyModifiedProperties();
             EditorUtility.SetDirty(di);
             clueCount++;

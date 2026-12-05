@@ -1,3 +1,4 @@
+using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -22,6 +23,9 @@ public class TabMenu : MonoBehaviour
     [SerializeField]
     private Tab[] tabs;
 
+    public event Action<bool> OnNotebookToggled;
+    public event Action<int> OnTabChanged;
+
     private bool resumeClock;
     private int selectedIndex;
 
@@ -33,7 +37,7 @@ public class TabMenu : MonoBehaviour
             {
                 int index = i;
                 if (tabs[i].tabButton != null)
-                    tabs[i].tabButton.onClick.AddListener(() => SelectTab(index));
+                    tabs[i].tabButton.onClick.AddListener(() => SelectTab(index, true));
             }
         }
     }
@@ -84,7 +88,8 @@ public class TabMenu : MonoBehaviour
             Time.timeScale = 0f;
 
         NotebookPanel.SetActive(true);
-        SelectTab(selectedIndex < (tabs?.Length ?? 0) ? selectedIndex : 0);
+        SelectTab(selectedIndex < (tabs?.Length ?? 0) ? selectedIndex : 0, false);
+        OnNotebookToggled?.Invoke(true);
     }
 
     public void CloseNotebook()
@@ -101,13 +106,16 @@ public class TabMenu : MonoBehaviour
         if (resumeClock && GlobalClockManager.Instance != null)
             GlobalClockManager.Instance.StartClock();
         resumeClock = false;
+        OnNotebookToggled?.Invoke(false);
     }
 
-    private void SelectTab(int index)
+    private void SelectTab(int index, bool notifyUserSwitch)
     {
         if (tabs == null || tabs.Length == 0) return;
 
-        selectedIndex = Mathf.Clamp(index, 0, tabs.Length - 1);
+        int nextIndex = Mathf.Clamp(index, 0, tabs.Length - 1);
+        bool changed = nextIndex != selectedIndex;
+        selectedIndex = nextIndex;
         for (int i = 0; i < tabs.Length; i++)
         {
             bool isSelected = i == selectedIndex;
@@ -128,5 +136,8 @@ public class TabMenu : MonoBehaviour
                 }
             }
         }
+
+        if (notifyUserSwitch && changed)
+            OnTabChanged?.Invoke(selectedIndex);
     }
 }

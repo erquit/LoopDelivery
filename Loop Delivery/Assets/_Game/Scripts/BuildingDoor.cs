@@ -6,6 +6,7 @@ public class BuildingDoor : MonoBehaviour, IInteractable
 {
     [SerializeField] private BuildingDataSO building;
 
+    public BuildingDataSO Building => building;
     public event Action<GameObject> OnDeliveryAccepted;
     public event Action<GameObject> OnWrongAddress;
 

@@ -15,14 +15,47 @@ public class MinimapView : UnityEngine.UI.MaskableGraphic
     [SerializeField] private Color roadEdgeColor = new Color32(163, 145, 109, 255);
     [SerializeField, Min(0.1f)] private float gridSpacing = 2f;
 
-    protected override void OnPopulateMesh(UnityEngine.UI.VertexHelper mesh)
+    private Rect GetMapArea()
     {
-        mesh.Clear();
-        if (controller == null || controller.Data == null) return;
         Rect area = GetPixelAdjustedRect();
         // Keep the entire marker inside the rectangle, even at the world bounds.
         area.min += Vector2.one * markerSize * 1.4f;
         area.max -= Vector2.one * markerSize * 1.4f;
+        return area;
+    }
+
+    public bool TryGetLandmarkAtScreenPoint(Vector2 screenPoint, Camera uiCamera, out MinimapLandmark hitLandmark, float hitRadius = 18f)
+    {
+        hitLandmark = null;
+        if (controller == null || controller.Data == null) return false;
+        if (!RectTransformUtility.ScreenPointToLocalPointInRectangle(rectTransform, screenPoint, uiCamera, out Vector2 localPoint))
+            return false;
+
+        Rect area = GetMapArea();
+        if (!GetPixelAdjustedRect().Contains(localPoint))
+            return false;
+
+        float bestDistSq = Mathf.Pow(Mathf.Max(hitRadius, markerSize * 2.5f), 2f);
+        foreach (MinimapLandmark landmark in controller.Landmarks)
+        {
+            if (!controller.IsVisible(landmark)) continue;
+            Vector2 projected = controller.Data.Project(landmark.transform.position, area);
+            float distSq = (projected - localPoint).sqrMagnitude;
+            if (distSq <= bestDistSq)
+            {
+                bestDistSq = distSq;
+                hitLandmark = landmark;
+            }
+        }
+
+        return hitLandmark != null;
+    }
+
+    protected override void OnPopulateMesh(UnityEngine.UI.VertexHelper mesh)
+    {
+        mesh.Clear();
+        if (controller == null || controller.Data == null) return;
+        Rect area = GetMapArea();
         MinimapDataSO data = controller.Data;
         DrawGrid(mesh, data, area);
         if (data.paths != null)
@@ -45,7 +78,10 @@ public class MinimapView : UnityEngine.UI.MaskableGraphic
         {
             if (!controller.IsVisible(landmark)) continue;
             bool pinned = landmark == controller.PinnedLandmark;
+            bool selected = controller.IsExpanded && landmark == controller.SelectedLandmark;
             Vector2 point = data.Project(landmark.transform.position, area);
+            if (selected && !pinned)
+                DrawDiamond(mesh, point, markerSize * 1.45f, inkColor);
             DrawHouse(mesh, point, landmark.markerColor);
             if (pinned)
             {

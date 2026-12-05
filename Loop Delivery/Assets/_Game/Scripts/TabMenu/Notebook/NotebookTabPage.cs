@@ -43,7 +43,28 @@ public class NotebookTabPage : MonoBehaviour
             nodeByClue[node.clue] = node;
         }
 
+        if (linesParent != null)
+            linesParent.gameObject.SetActive(true);
+
         Refresh();
+    }
+
+    private void OnDisable()
+    {
+        ClearLines();
+        if (linesParent != null)
+            linesParent.gameObject.SetActive(false);
+    }
+
+    private void ClearLines()
+    {
+        if (linesParent == null) return;
+        for (int i = linesParent.childCount - 1; i >= 0; i--)
+        {
+            Transform child = linesParent.GetChild(i);
+            child.gameObject.SetActive(false);
+            Destroy(child.gameObject);
+        }
     }
 
     private void Refresh()
@@ -55,8 +76,7 @@ public class NotebookTabPage : MonoBehaviour
 
         if (linesParent == null) return;
 
-        foreach (Transform child in linesParent)
-            Destroy(child.gameObject);
+        ClearLines();
 
         foreach (ClueNode node in nodes)
         {

@@ -46,6 +46,141 @@ public static class District1MapBuilder
     [MenuItem("Tools/Loop Delivery/Rebuild District 1 Prefab Only")]
     public static void BuildPrefabOnly() => BuildPrefab();
 
+    [MenuItem("Tools/Loop Delivery/Useful Scripts/Sync Collisions to District1Layout.txt")]
+    public static void SyncCollisionsToLayout()
+    {
+        if (!File.Exists(LayoutPath))
+        {
+            Debug.LogError($"District 1 map: layout not found at {LayoutPath}.");
+            return;
+        }
+
+        GameObject loadedPrefab = null;
+        try
+        {
+            Tilemap collision = FindCollisionTilemap(out loadedPrefab);
+            if (collision == null)
+            {
+                Debug.LogError("District 1 map: could not find 'Collision' tilemap in open Prefab, active scene, or District1.prefab.");
+                return;
+            }
+
+            Layout layout = ReadLayout();
+            string[] lines = File.ReadAllLines(LayoutPath);
+            int gridStart = Array.FindIndex(lines, l => l.Trim() == "GRID");
+            if (gridStart < 0)
+            {
+                Debug.LogError("District 1 map: GRID section not found in District1Layout.txt.");
+                return;
+            }
+
+            int added = 0;
+            int removed = 0;
+            int rowIndex = 0;
+            for (int i = gridStart + 1; i < lines.Length && rowIndex < layout.Height; i++)
+            {
+                if (lines[i].TrimEnd('\r').Length == 0)
+                    continue;
+
+                int y = layout.Height - 1 - rowIndex;
+                char[] chars = lines[i].TrimEnd('\r').ToCharArray();
+                for (int x = 0; x < chars.Length && x < layout.Width; x++)
+                {
+                    char c = chars[x];
+                    if (c is '#' or 'w' or 'b' or 'B')
+                        continue;
+
+                    bool hasCollider = collision.HasTile(new Vector3Int(x, y, 0));
+                    if (hasCollider && c != 'x')
+                    {
+                        chars[x] = 'x';
+                        added++;
+                    }
+                    else if (!hasCollider && c == 'x')
+                    {
+                        chars[x] = GroundUnderSolid(layout, x, y);
+                        removed++;
+                    }
+                }
+
+                lines[i] = new string(chars);
+                rowIndex++;
+            }
+
+            File.WriteAllLines(LayoutPath, lines);
+            AssetDatabase.ImportAsset(LayoutPath);
+            Debug.Log($"District 1 map: synced collisions to {LayoutPath} (+{added} solid, -{removed} cleared).");
+        }
+        finally
+        {
+            if (loadedPrefab != null)
+                PrefabUtility.UnloadPrefabContents(loadedPrefab);
+        }
+    }
+
+    [MenuItem("Tools/Loop Delivery/Useful Scripts/Toggle Collision Overlay Visibility")]
+    public static void ToggleCollisionOverlay()
+    {
+        Tilemap collision = FindCollisionTilemap(out GameObject loadedPrefab);
+        if (loadedPrefab != null)
+        {
+            PrefabUtility.UnloadPrefabContents(loadedPrefab);
+            Debug.LogWarning("District 1 map: open Main.unity or District1.prefab in Prefab Mode to toggle collision visibility.");
+            return;
+        }
+        if (collision == null)
+        {
+            Debug.LogWarning("District 1 map: no 'District1/Collision' tilemap found in the active scene or Prefab Mode.");
+            return;
+        }
+
+        var renderer = collision.GetComponent<TilemapRenderer>();
+        if (renderer == null) return;
+
+        Undo.RecordObject(renderer, "Toggle District 1 Collision Visibility");
+        renderer.enabled = !renderer.enabled;
+        renderer.sortingOrder = renderer.enabled ? 50 : 0;
+        EditorUtility.SetDirty(renderer);
+        SceneView.RepaintAll();
+        Debug.Log($"District 1 collision overlay: {(renderer.enabled ? "VISIBLE (turn off before playing/saving)" : "HIDDEN")}.");
+    }
+
+    private static Tilemap FindCollisionTilemap(out GameObject loadedPrefab)
+    {
+        loadedPrefab = null;
+
+        PrefabStage stage = PrefabStageUtility.GetCurrentPrefabStage();
+        if (stage != null && stage.assetPath == PrefabPath && stage.prefabContentsRoot != null)
+        {
+            Transform t = stage.prefabContentsRoot.transform.Find("Collision");
+            if (t != null && t.TryGetComponent(out Tilemap stageMap))
+                return stageMap;
+        }
+
+        Scene activeScene = SceneManager.GetActiveScene();
+        if (activeScene.IsValid())
+        {
+            foreach (GameObject root in activeScene.GetRootGameObjects())
+            {
+                Transform candidate = root.name == RootName ? root.transform : root.transform.Find(RootName);
+                if (candidate == null) continue;
+                Transform t = candidate.Find("Collision");
+                if (t != null && t.TryGetComponent(out Tilemap sceneMap))
+                    return sceneMap;
+            }
+        }
+
+        if (File.Exists(PrefabPath))
+        {
+            loadedPrefab = PrefabUtility.LoadPrefabContents(PrefabPath);
+            Transform t = loadedPrefab.transform.Find("Collision");
+            if (t != null && t.TryGetComponent(out Tilemap prefabMap))
+                return prefabMap;
+        }
+
+        return null;
+    }
+
     /// <summary>Batch-mode entry: rebuilds the prefab and places it in Main.unity.</summary>
     public static void BuildForMainScene()
     {
