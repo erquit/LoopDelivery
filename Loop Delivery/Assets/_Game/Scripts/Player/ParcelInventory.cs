@@ -18,4 +18,9 @@ public class ParcelInventory : MonoBehaviour
     {
         return parcels.RemoveAll(p => p.destination == building);
     }
+
+    public void ResetInventory()
+    {
+        parcels.Clear();
+    }
 }

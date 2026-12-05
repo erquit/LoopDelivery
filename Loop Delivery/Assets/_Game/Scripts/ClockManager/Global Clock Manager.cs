@@ -48,7 +48,7 @@ public class GlobalClockManager : MonoBehaviour
         if (Instance == null)
         {
             Instance = this;
-            DontDestroyOnLoad(gameObject);
+            // DontDestroyOnLoad(gameObject);
         }
         else
         {
@@ -176,7 +176,11 @@ public class GlobalClockManager : MonoBehaviour
         }
         else
         {
-            subscribers[gameTime] += callback; // Add to existing subscribers for this GameTime
+            // Add to existing subscribers for this GameTime, but only if this exact callback isn't already subscribed
+            if (Array.IndexOf(subscribers[gameTime].GetInvocationList(), callback) < 0)
+            {
+                subscribers[gameTime] += callback;
+            }
         }
     }
 

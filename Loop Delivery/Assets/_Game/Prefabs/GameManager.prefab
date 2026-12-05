@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5415453786942005821}
   - component: {fileID: 6496634364829655050}
+  - component: {fileID: 4886025668281465946}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -44,3 +45,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 49c8cc31b91b90e42b2928795392673d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  loopResetTime:
+    hour: 9
+    minute: 0
+    second: 0
+  fader: {fileID: 0}
+  player: {fileID: 0}
+  cameraFollow: {fileID: 0}
+--- !u!114 &4886025668281465946
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8815970871956804747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c22dff466cf8cf40956525459c21d5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PersistentObject
