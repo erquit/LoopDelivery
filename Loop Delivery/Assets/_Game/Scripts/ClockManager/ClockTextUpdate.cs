@@ -44,7 +44,7 @@ public class ClockTextUpdate : MonoBehaviour
     private void HandleTimeOfDayChanged(GlobalClockManager.TimeOfDay timeOfDay)
     {
         if (clockTimeOfDayTextMesh == null) return;
-        clockTimeOfDayTextMesh.text = timeOfDay.ToString().ToUpperInvariant();
+        clockTimeOfDayTextMesh.text = timeOfDay.ToString().ToUpper();
         clockTimeOfDayTextMesh.color = GlobalClockManager.Instance != null && GlobalClockManager.Instance.IsClockRunning
             ? RunningPhase
             : PausedTint;
