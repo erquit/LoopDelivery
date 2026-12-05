@@ -9,8 +9,8 @@ public class ClueNode : MonoBehaviour
     public RectTransform Rect => (RectTransform)transform;
     public void Refresh(ClueInventory clueInventory)
     {
-        bool known = clueInventory.IsDiscovered(clue);
+        bool known = clue != null && clueInventory != null && clueInventory.IsDiscovered(clue);
         gameObject.SetActive(known);
-        if (known) titleText.text = clue.entryTitle;
+        if (known && titleText != null) titleText.text = clue.entryTitle;
     }
 }

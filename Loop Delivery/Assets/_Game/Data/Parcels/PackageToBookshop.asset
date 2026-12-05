@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 96ed565201f49b143b9f523fe284180a, type: 3}
   m_Name: PackageToBookshop
-  m_EditorClassIdentifier: Assembly-CSharp::PackageDataSO
-  packageID: 2
+  m_EditorClassIdentifier: Assembly-CSharp::ParcelDataSO
+  parcelID: 2
   description: Something to The Bookshop
   destination: {fileID: 11400000, guid: 7710a5d35ec9500448536a2f2ee76358, type: 2}

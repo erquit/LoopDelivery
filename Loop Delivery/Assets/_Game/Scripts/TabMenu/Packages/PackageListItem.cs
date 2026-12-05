@@ -5,10 +5,23 @@ public class PackageListItem : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI idText;
     [SerializeField] private TextMeshProUGUI destinationText;
-    
-    public void Setup(ParcelDataSO parcel)
+
+    public void Setup(ParcelDataSO parcel) => Setup(parcel, 1);
+
+    public void Setup(ParcelDataSO parcel, int fallbackIndex)
     {
-        idText.text = $"#{parcel.parcelID}";
-        destinationText.text = $"Destination: {parcel.destination.displayName}";
+        if (parcel == null) return;
+
+        int displayId = parcel.parcelID > 0 ? parcel.parcelID : fallbackIndex;
+        if (idText != null)
+            idText.text = $"#{displayId:00}";
+
+        if (destinationText != null)
+        {
+            string destinationName = parcel.destination != null && !string.IsNullOrWhiteSpace(parcel.destination.displayName)
+                ? parcel.destination.displayName
+                : "Unknown";
+            destinationText.text = $"Destination: {destinationName}";
+        }
     }
 }
