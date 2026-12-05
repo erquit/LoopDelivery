@@ -11,7 +11,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 96ed565201f49b143b9f523fe284180a, type: 3}
   m_Name: PackageToTownHall
-  m_EditorClassIdentifier: Assembly-CSharp::PackageDataSO
-  packageID: 3
+  m_EditorClassIdentifier: Assembly-CSharp::ParcelDataSO
+  parcelID: 3
   description: Something to Town Hall
   destination: {fileID: 11400000, guid: ba893fed4372464499d36c033b08506c, type: 2}

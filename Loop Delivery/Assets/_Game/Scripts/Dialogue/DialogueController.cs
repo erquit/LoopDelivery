@@ -30,6 +30,7 @@ public class DialogueController : MonoBehaviour
     public int LineIndex => lineIndex;
     public event Action<DialogueDataSO, GameObject> OnDialogueStarted;
     public event Action<DialogueDataSO, GameObject> OnDialogueCompleted;
+    public event Action OnLineAdvanced;
 
     private void Awake()
     {
@@ -113,6 +114,7 @@ public class DialogueController : MonoBehaviour
     public void Continue()
     {
         if (!IsOpen) return;
+        OnLineAdvanced?.Invoke();
         if (++lineIndex >= dialogue.lines.Length) Close(true);
         else RefreshLine();
     }

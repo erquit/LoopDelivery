@@ -28,15 +28,27 @@ public class MinimapController : MonoBehaviour
     public Transform Player => player;
     public IReadOnlyList<MinimapLandmark> Landmarks => landmarks;
     public MinimapLandmark PinnedLandmark { get; private set; }
+    public MinimapLandmark SelectedLandmark =>
+        visibleLandmarks.Count > 0 && selection >= 0 && selection < visibleLandmarks.Count
+            ? visibleLandmarks[selection]
+            : null;
     public bool IsExpanded { get; private set; }
     public event Action<MinimapLandmark> OnPinChanged;
+    public event Action<bool> OnMapToggled;
+
+    private Canvas rootCanvas;
 
     private void Awake()
     {
+        rootCanvas = GetComponentInParent<Canvas>();
         if (player != null) clueInventory = player.GetComponent<ClueInventory>();
         expandedPanel.SetActive(false);
         closeButton.onClick.AddListener(CloseMap);
         pinButton.onClick.AddListener(ToggleSelectedPin);
+
+        Transform helpTransform = expandedPanel.transform.Find("Help");
+        if (helpTransform != null && helpTransform.TryGetComponent(out TMP_Text helpText))
+            helpText.text = "Click any stop or map icon to pin / unpin    M / Esc Close";
     }
 
     private void OnDestroy()
@@ -58,19 +70,76 @@ public class MinimapController : MonoBehaviour
     private void Update()
     {
         Keyboard keyboard = Keyboard.current;
-        if (keyboard == null) return;
-        if (keyboard.mKey.wasPressedThisFrame)
+        if (keyboard != null)
         {
-            if (IsExpanded) CloseMap();
-            else OpenMap();
+            if (keyboard.mKey.wasPressedThisFrame)
+            {
+                if (IsExpanded) CloseMap();
+                else OpenMap();
+            }
+            else if (IsExpanded)
+            {
+                if (keyboard.escapeKey.wasPressedThisFrame || keyboard.tabKey.wasPressedThisFrame) CloseMap();
+                else if (keyboard.downArrowKey.wasPressedThisFrame) selection++;
+                else if (keyboard.upArrowKey.wasPressedThisFrame) selection--;
+                else if (keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame)
+                    ToggleSelectedPin();
+            }
         }
-        else if (IsExpanded)
+
+        HandleMouseInput();
+    }
+
+    private Camera UiCamera =>
+        rootCanvas != null && rootCanvas.renderMode != RenderMode.ScreenSpaceOverlay
+            ? rootCanvas.worldCamera
+            : null;
+
+    private void HandleMouseInput()
+    {
+        Mouse mouse = Mouse.current;
+        if (mouse == null) return;
+
+        Vector2 mousePos = mouse.position.ReadValue();
+        bool clicked = mouse.leftButton.wasPressedThisFrame;
+
+        if (!IsExpanded)
         {
-            if (keyboard.escapeKey.wasPressedThisFrame || keyboard.tabKey.wasPressedThisFrame) CloseMap();
-            else if (keyboard.downArrowKey.wasPressedThisFrame) selection++;
-            else if (keyboard.upArrowKey.wasPressedThisFrame) selection--;
-            else if (keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame)
-                ToggleSelectedPin();
+            if (clicked && smallView != null && Time.timeScale > 0f &&
+                RectTransformUtility.RectangleContainsScreenPoint(smallView.rectTransform, mousePos, UiCamera))
+            {
+                OpenMap();
+            }
+            return;
+        }
+
+        RefreshVisibleLandmarks();
+        if (visibleLandmarks.Count == 0) return;
+
+        // 1. Check hover/click on the Legend stop list (lines 0 = "DELIVERY STOPS", 1 = blank, 2+ = stops)
+        if (legendText != null &&
+            RectTransformUtility.RectangleContainsScreenPoint(legendText.rectTransform, mousePos, UiCamera))
+        {
+            int line = TMP_TextUtilities.FindIntersectingLine(legendText, mousePos, UiCamera);
+            int stopIndex = line - 2;
+            if (stopIndex >= 0 && stopIndex < visibleLandmarks.Count)
+            {
+                selection = stopIndex;
+                if (clicked) ToggleSelectedPin();
+                return;
+            }
+        }
+
+        // 2. Check hover/click directly on landmark house icons on the Expanded Map
+        if (expandedView != null &&
+            expandedView.TryGetLandmarkAtScreenPoint(mousePos, UiCamera, out MinimapLandmark hitLandmark))
+        {
+            int hitIndex = visibleLandmarks.IndexOf(hitLandmark);
+            if (hitIndex >= 0)
+            {
+                selection = hitIndex;
+                if (clicked) ToggleSelectedPin();
+            }
         }
     }
 
@@ -113,6 +182,7 @@ public class MinimapController : MonoBehaviour
         if (GameManager.Instance != null) GameManager.Instance.PauseGame();
         else Time.timeScale = 0f;
         expandedPanel.SetActive(true);
+        OnMapToggled?.Invoke(true);
     }
 
     public void CloseMap()
@@ -124,6 +194,7 @@ public class MinimapController : MonoBehaviour
         else Time.timeScale = 1f;
         if (resumeClock && GlobalClockManager.Instance != null) GlobalClockManager.Instance.StartClock();
         resumeClock = false;
+        OnMapToggled?.Invoke(false);
     }
 
     public void ToggleSelectedPin()

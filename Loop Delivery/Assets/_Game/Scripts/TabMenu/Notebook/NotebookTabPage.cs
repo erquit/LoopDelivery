@@ -11,7 +11,6 @@ public class NotebookTabPage : MonoBehaviour
     private ClueNode[] nodes;
     private readonly Dictionary<NotebookEntryDataSO, ClueNode> nodeByClue = new Dictionary<NotebookEntryDataSO, ClueNode>();
 
-    private PlayerController playerController;
     private ClueInventory clueInventory;
 
     void OnEnable()
@@ -23,18 +22,16 @@ public class NotebookTabPage : MonoBehaviour
             return;
         }
 
-        playerController = player.GetComponent<PlayerController>();
-        if (playerController != null) playerController.enabled = false;
-
         clueInventory = player.GetComponent<ClueInventory>();
         if (clueInventory == null)
         {
             Debug.LogWarning("ClueInventory component not found on the player.");
             return;
         }
-        clueInventory.enabled = false;
 
-        // true = also find inactive nodes
+        if (nodesParent == null) return;
+
+        nodeByClue.Clear();
         nodes = nodesParent.GetComponentsInChildren<ClueNode>(true);
         foreach (ClueNode node in nodes)
         {
@@ -46,30 +43,50 @@ public class NotebookTabPage : MonoBehaviour
             nodeByClue[node.clue] = node;
         }
 
+        if (linesParent != null)
+            linesParent.gameObject.SetActive(true);
+
         Refresh();
     }
 
-    void OnDisable()
+    private void OnDisable()
     {
-        if (playerController != null) playerController.enabled = true;
-        if (clueInventory != null) clueInventory.enabled = true;
+        ClearLines();
+        if (linesParent != null)
+            linesParent.gameObject.SetActive(false);
+    }
+
+    private void ClearLines()
+    {
+        if (linesParent == null) return;
+        for (int i = linesParent.childCount - 1; i >= 0; i--)
+        {
+            Transform child = linesParent.GetChild(i);
+            child.gameObject.SetActive(false);
+            Destroy(child.gameObject);
+        }
     }
 
     private void Refresh()
     {
+        if (nodes == null || clueInventory == null) return;
+
         foreach (ClueNode node in nodes)
             node.Refresh(clueInventory);
 
-        foreach (Transform child in linesParent)
-            Destroy(child.gameObject);
+        if (linesParent == null) return;
+
+        ClearLines();
 
         foreach (ClueNode node in nodes)
         {
-            if (!clueInventory.IsDiscovered(node.clue)) continue;
+            if (node.clue == null || !clueInventory.IsDiscovered(node.clue) || node.clue.leadsTo == null)
+                continue;
 
             foreach (NotebookEntryDataSO target in node.clue.leadsTo)
             {
-                if (clueInventory.IsDiscovered(target) &&
+                if (target != null &&
+                    clueInventory.IsDiscovered(target) &&
                     nodeByClue.TryGetValue(target, out ClueNode targetNode))
                 {
                     DrawLine(node.Rect, targetNode.Rect);

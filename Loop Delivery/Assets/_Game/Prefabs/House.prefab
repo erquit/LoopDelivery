@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 406106363235016648}
   - component: {fileID: 4705102141186724149}
   - component: {fileID: 7949063781475792185}
+  - component: {fileID: 7748885093492293749}
+  - component: {fileID: -2200787995600008714}
   m_Layer: 3
   m_Name: House
   m_TagString: Untagged
@@ -83,16 +85,16 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0.6509434, g: 0.08904416, b: 0.08904416, a: 1}
+  m_Sprite: {fileID: 1000000000, guid: 7e8a1b2c3d4e5f60718293a4b5c6d7e8, type: 3}
+  m_Color: {r: 0.96, g: 0.4, b: 0.4, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1, y: 1.5}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
-  m_SpriteSortPoint: 0
+  m_SpriteSortPoint: 1
 --- !u!114 &4705102141186724149
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -140,15 +142,48 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 0.68}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
-    newSize: {x: 1, y: 1}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 1.5, y: 2.25}
+    newSize: {x: 1.5, y: 2.25}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 1.15, y: 1.35}
   m_EdgeRadius: 0
+--- !u!114 &7748885093492293749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201300786407419985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5961dbac39d46ca4f9f914f6d403ff2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DeliveryDialogue
+  controller: {fileID: 0}
+  parcelsGiven: {fileID: 0}
+  deliveriesPending: {fileID: 0}
+  shiftCompleted: {fileID: 0}
+  deliveryAccepted: {fileID: 11400000, guid: 14159b3023f9b594cb5497c4c7f8f02b, type: 2}
+  wrongAddress: {fileID: 11400000, guid: 6578369e8b8e7c440984a4335f2b4d5e, type: 2}
+--- !u!114 &-2200787995600008714
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8201300786407419985}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 94c090d286d576c4593324d8f1566f1e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapLandmark
+  displayName: House
+  markerColor: {r: 0.6509804, g: 0.09019608, b: 0.09019608, a: 1}
+  requiredClue: {fileID: 0}

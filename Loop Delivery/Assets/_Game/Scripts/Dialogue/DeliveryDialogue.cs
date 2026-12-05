@@ -13,13 +13,17 @@ public class DeliveryDialogue : MonoBehaviour
     [SerializeField] private DialogueDataSO deliveryAccepted;
     [SerializeField] private DialogueDataSO wrongAddress;
 
-    private DemoBossNPC boss;
-    private DemoBuildingDoor door;
+    private BossNPC boss;
+    private BuildingDoor door;
+    private DemoBossNPC demoBoss;
+    private DemoBuildingDoor demoDoor;
 
     private void Awake()
     {
-        boss = GetComponent<DemoBossNPC>();
-        door = GetComponent<DemoBuildingDoor>();
+        boss = GetComponent<BossNPC>();
+        door = GetComponent<BuildingDoor>();
+        demoBoss = GetComponent<DemoBossNPC>();
+        demoDoor = GetComponent<DemoBuildingDoor>();
         if (controller == null) controller = FindFirstObjectByType<DialogueController>();
     }
 
@@ -36,6 +40,17 @@ public class DeliveryDialogue : MonoBehaviour
             door.OnDeliveryAccepted += ShowDeliveryAccepted;
             door.OnWrongAddress += ShowWrongAddress;
         }
+        if (demoBoss != null)
+        {
+            demoBoss.OnParcelsGiven += ShowParcelsGiven;
+            demoBoss.OnDeliveriesPending += ShowDeliveriesPending;
+            demoBoss.OnShiftCompleted += ShowShiftCompleted;
+        }
+        if (demoDoor != null)
+        {
+            demoDoor.OnDeliveryAccepted += ShowDeliveryAccepted;
+            demoDoor.OnWrongAddress += ShowWrongAddress;
+        }
     }
 
     private void OnDisable()
@@ -50,6 +65,17 @@ public class DeliveryDialogue : MonoBehaviour
         {
             door.OnDeliveryAccepted -= ShowDeliveryAccepted;
             door.OnWrongAddress -= ShowWrongAddress;
+        }
+        if (demoBoss != null)
+        {
+            demoBoss.OnParcelsGiven -= ShowParcelsGiven;
+            demoBoss.OnDeliveriesPending -= ShowDeliveriesPending;
+            demoBoss.OnShiftCompleted -= ShowShiftCompleted;
+        }
+        if (demoDoor != null)
+        {
+            demoDoor.OnDeliveryAccepted -= ShowDeliveryAccepted;
+            demoDoor.OnWrongAddress -= ShowWrongAddress;
         }
     }
 

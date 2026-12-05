@@ -3,6 +3,10 @@ using UnityEngine;
 
 public class ClockTextUpdate : MonoBehaviour
 {
+    private static readonly Color RunningInk = new Color32(49, 67, 55, 255);
+    private static readonly Color RunningPhase = new Color32(132, 92, 42, 255);
+    private static readonly Color PausedTint = new Color32(130, 124, 108, 255);
+
     [SerializeField]
     private TextMeshProUGUI clockTextMesh;
     [SerializeField]
@@ -10,18 +14,25 @@ public class ClockTextUpdate : MonoBehaviour
 
     void Update()
     {
+        if (GlobalClockManager.Instance == null) return;
         HandleClockTimeChanged(GlobalClockManager.Instance.GetCurrentGameTimeInSeconds());
     }
 
     private void OnEnable()
     {
+        if (GlobalClockManager.Instance == null) return;
         GlobalClockManager.Instance.OnTimeOfDayChanged += HandleTimeOfDayChanged;
         GlobalClockManager.Instance.OnClockStarted += HandleClockStarted;
         GlobalClockManager.Instance.OnClockStopped += HandleClockStopped;
+
+        HandleTimeOfDayChanged(GlobalClockManager.Instance.GetCurrentTimeOfDay());
+        if (GlobalClockManager.Instance.IsClockRunning) HandleClockStarted();
+        else HandleClockStopped();
     }
 
     private void OnDisable()
     {
+        if (GlobalClockManager.Instance == null) return;
         GlobalClockManager.Instance.OnTimeOfDayChanged -= HandleTimeOfDayChanged;
         GlobalClockManager.Instance.OnClockStarted -= HandleClockStarted;
         GlobalClockManager.Instance.OnClockStopped -= HandleClockStopped;
@@ -29,20 +40,23 @@ public class ClockTextUpdate : MonoBehaviour
 
     private void HandleTimeOfDayChanged(GlobalClockManager.TimeOfDay timeOfDay)
     {
-        clockTimeOfDayTextMesh.text = timeOfDay.ToString();
-        clockTimeOfDayTextMesh.color = Color.black;
+        if (clockTimeOfDayTextMesh == null) return;
+        clockTimeOfDayTextMesh.text = timeOfDay.ToString().ToUpperInvariant();
+        clockTimeOfDayTextMesh.color = GlobalClockManager.Instance != null && GlobalClockManager.Instance.IsClockRunning
+            ? RunningPhase
+            : PausedTint;
     }
 
     private void HandleClockStopped()
     {
-        clockTextMesh.color = Color.gray;
-        clockTimeOfDayTextMesh.color = Color.gray;
+        if (clockTextMesh != null) clockTextMesh.color = PausedTint;
+        if (clockTimeOfDayTextMesh != null) clockTimeOfDayTextMesh.color = PausedTint;
     }
 
     private void HandleClockStarted()
     {
-        clockTextMesh.color = Color.black;
-        clockTimeOfDayTextMesh.color = Color.black;
+        if (clockTextMesh != null) clockTextMesh.color = RunningInk;
+        if (clockTimeOfDayTextMesh != null) clockTimeOfDayTextMesh.color = RunningPhase;
     }
 
     private void HandleClockTimeChanged(uint totalSeconds)
@@ -51,6 +65,6 @@ public class ClockTextUpdate : MonoBehaviour
         uint minutes = (totalSeconds % 3600) / 60;
 
         string formattedTime = string.Format("{0:D2}:{1:D2}", hours, minutes);
-        clockTextMesh.text = formattedTime;
+        if (clockTextMesh != null) clockTextMesh.text = formattedTime;
     }
 }
