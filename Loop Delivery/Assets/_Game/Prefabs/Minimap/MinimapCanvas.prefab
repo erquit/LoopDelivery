@@ -174,10 +174,10 @@ RectTransform:
   - {fileID: 6293102565941303706}
   m_Father: {fileID: 6053177392351418039}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.75855666, y: 0.035}
-  m_AnchorMax: {x: 0.98, y: 0.3194434}
-  m_AnchoredPosition: {x: 0.5, y: -0.023925781}
-  m_SizeDelta: {x: -1, y: -0.04782486}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 247, y: 252}
+  m_SizeDelta: {x: 179.45709, y: 231.15091}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7436652018043902125
 CanvasRenderer:
@@ -200,16 +200,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.19215687, g: 0.2627451, b: 0.21568628, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -7199870867709024975, guid: 8a07bdfdee7650647b0ace3361766c60, type: 3}
   m_Type: 0
-  m_PreserveAspect: 0
+  m_PreserveAspect: 1
   m_FillCenter: 1
   m_FillMethod: 4
   m_FillAmount: 1
@@ -1161,8 +1161,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.025, y: 0.025}
   m_AnchorMax: {x: 0.975, y: 0.975}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 10.197406}
+  m_SizeDelta: {x: 0, y: -20.3948}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &6784553021756538311
 MonoBehaviour:
@@ -1515,8 +1515,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.038439203, y: 0.23}
   m_AnchorMax: {x: 0.955, y: 0.92600006}
-  m_AnchoredPosition: {x: -0.000038146973, y: -0.0000076293945}
-  m_SizeDelta: {x: -0.000078201294, y: -0.00035476685}
+  m_AnchoredPosition: {x: 0.40940094, y: -18.089813}
+  m_SizeDelta: {x: -30.0319, y: -26.4974}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4758591054905309643
 CanvasRenderer:
@@ -2511,10 +2511,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 7433377138826794104}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.07, y: 0}
-  m_AnchorMax: {x: 0.93, y: 0.17}
-  m_AnchoredPosition: {x: 0, y: 0.103393555}
-  m_SizeDelta: {x: 0, y: -0.00000333786}
+  m_AnchorMin: {x: 0.120144725, y: 0.21200001}
+  m_AnchorMax: {x: 0.8687105, y: 0.2733262}
+  m_AnchoredPosition: {x: -0.28630066, y: 0.20980835}
+  m_SizeDelta: {x: -17.0509, y: 1.7804}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8952937780987668123
 CanvasRenderer:
@@ -2553,8 +2553,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4291816439
-  m_fontColor: {r: 0.96862745, g: 0.92156863, b: 0.8117647, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
