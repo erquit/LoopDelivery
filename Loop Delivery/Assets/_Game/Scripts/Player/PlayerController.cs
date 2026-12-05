@@ -33,6 +33,13 @@ public class PlayerController : MonoBehaviour
 
     [SerializeField] private bool _isOnBike = false;
 
+    [SerializeField] private bool _hasBike = false;
+    public bool HasBike => _hasBike;
+
+
+    public void UnlockBike() => _hasBike = true;
+
+
     public Vector2 Facing {get; private set;} = Vector2.right;
 
     private static Vector2 SnapToCardinal(Vector2 v)
@@ -55,6 +62,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnToggleBike(InputValue value)
     {
+        if (!_hasBike) return;
         _isOnBike = !_isOnBike;
         _animator.SetBool(OnBike, _isOnBike);
     }
