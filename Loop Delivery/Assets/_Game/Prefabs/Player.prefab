@@ -16,10 +16,12 @@ GameObject:
   - component: {fileID: -5044088557714504058}
   - component: {fileID: -4649421372074574891}
   - component: {fileID: 979735653933850939}
+  - component: {fileID: 3904603484672227829}
   - component: {fileID: -963829757292393057}
+  - component: {fileID: 9172612609241980156}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -84,7 +86,7 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -719990219
+  m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
@@ -244,6 +246,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e87755c64713d647b38fe68fd796bfd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParcelInventory
+--- !u!114 &3904603484672227829
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5456770328226825162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcbad0b656aa74541be9a5a819b111af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ClueInventory
 --- !u!114 &-963829757292393057
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -261,3 +275,19 @@ MonoBehaviour:
   interactableLayer:
     serializedVersion: 2
     m_Bits: 8
+--- !u!114 &9172612609241980156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5456770328226825162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee163682ec1b9444d951167dd495502e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PauseInput
+  gameplayInput: {fileID: 0}
+  notebookInput: {fileID: 0}
+  dialogue: {fileID: 0}
+  minimap: {fileID: 0}

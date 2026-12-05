@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa3589c61ece35f4e8eee1fd143393f7, type: 3}
+  m_Name: MainMap
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
+  worldBounds:
+    serializedVersion: 2
+    x: -35
+    y: -29
+    width: 71
+    height: 58
+  paths:
+  - name: Demo route to House
+    points:
+    - {x: -4.01, y: -3.2}
+    - {x: 3.58, y: -3.2}
+    - {x: 3.58, y: 2.57}
+    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    dashed: 0
+  - name: Demo route to TheBackery
+    points:
+    - {x: -4.01, y: -3.2}
+    - {x: -6.26, y: -3.2}
+    - {x: -6.26, y: -0.04}
+    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    dashed: 0
+  - name: Demo route to TheBookshop
+    points:
+    - {x: -4.01, y: -3.2}
+    - {x: -5.34, y: -3.2}
+    - {x: -5.34, y: 3.58}
+    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    dashed: 0
+  - name: Demo route to TownHall
+    points:
+    - {x: -4.01, y: -3.2}
+    - {x: 2.75, y: -3.2}
+    - {x: 2.75, y: -2.56}
+    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    dashed: 0

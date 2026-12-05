@@ -1,0 +1,248 @@
+# District 1 - Central Town & Depot (follows the IMG_0424 concept sketch).
+# Edit the grid and the @ lines, then run Tools > Loop Delivery > Build District 1 Map.
+# Cell (0,0) is the bottom-left corner; the grid below is drawn top row first.
+#
+# Grid legend
+#   .  grass              _  pavement           P  plaza
+#   =  asphalt            -  asphalt, horizontal centre line   |  asphalt, vertical centre line
+#   m  canal mud bank     w  canal water        M  walkable mud
+#   b  bridge over mud    B  bridge over water  (a block of b/B becomes one bridge)
+#   #  hedge (solid)      x  solid, invisible (buildings, gates, roadworks, tree trunks)
+#
+# @PREFAB <name> x y [scale]      art prefab from Prefabs/Art/FigmaImports, bottom-left on cell x,y
+# @SPRITE <sheet> <sprite> x y [scale]  sprite from Sprites/FigmaImports, bottom-left on cell x,y
+# @DECAL <sheet> <sprite> x y     like @SPRITE, but drawn flat on the ground under other props
+# @MARKER <name> x y              empty point; a scene object with the same name is moved here
+# @ZONE <name> x y w h            trigger area
+
+@ORIGIN -35 -29
+@PREFAB CourierDepot 22 6
+@PREFAB ShoppingCenter_2 15.0 26
+@PREFAB ShoppingCenter_3 17.0 45
+@PREFAB GenericBuilding_2 45.0 26 0.8
+@PREFAB GenericBuilding_3 2.35 26 0.7
+@PREFAB GenericBuilding_4 2.0 6
+@SPRITE Props_16x16 CityProps_330 32 31
+@SPRITE TownDressing_16x16 Bench_Side_FaceE 29 30.6
+@SPRITE TownDressing_16x16 Bench_Side_FaceW 36.0 30.6
+@SPRITE TownDressing_16x16 Bench_Front 32.0 34.4
+@SPRITE Props_16x16 Tree_Planter_Round 23 26
+@SPRITE Props_16x16 Tree_Planter_Round 40.375 26
+@SPRITE Props_16x16 Tree_Planter_Round 23 34
+@SPRITE Props_16x16 Tree_Planter_Round 40.375 34
+@SPRITE TownDressing_16x16 Candy_Cart 23 30
+@SPRITE TownDressing_16x16 Drinking_Fountain 40.438 30
+@SPRITE TownDressing_16x16 Planter_Pink 29 37
+@SPRITE TownDressing_16x16 Planter_Red 35.0 37
+@SPRITE TownDressing_16x16 Trashbin_Green 30 35
+@SPRITE TownDressing_16x16 Trashbin_Green 35.0 35
+@SPRITE TownDressing_16x16 Info_Sign 32.5 26
+@SPRITE Props_16x16 Tileset_55 29 47
+@SPRITE Props_16x16 Tileset_55 7 50
+@SPRITE TownDressing_16x16 Road_Barrier 8.5 46
+@SPRITE TownDressing_16x16 Road_Barrier 10.5 46
+@SPRITE TownDressing_16x16 Road_Barrier 12.5 46
+@SPRITE TownDressing_16x16 Cone 7.5 46
+@SPRITE TownDressing_16x16 Cone 14.5 46
+@SPRITE Props_16x16 StreetLamp 8.1 25 0.6
+@SPRITE Props_16x16 StreetLamp 26.6 25 0.6
+@SPRITE Props_16x16 StreetLamp 37.6 25 0.6
+@SPRITE Props_16x16 StreetLamp 43.0 25 0.6
+@SPRITE TownDressing_16x16 Hydrant 27 21
+@SPRITE TownDressing_16x16 Trashbin_Street 38 21
+@SPRITE TownDressing_16x16 Trashbin_Street 14 44
+@SPRITE TownDressing_16x16 Hydrant 52 40
+@SPRITE TownDressing_16x16 Phone_Booth 16.47 6
+@SPRITE TownDressing_16x16 Mailbox_Red 43.6 6
+@SPRITE TownDressing_16x16 Info_Sign 66 26
+@SPRITE TownDressing_16x16 Bench_Long 4 2
+@SPRITE TownDressing_16x16 Planter_White 2 41
+@SPRITE TownDressing_16x16 Planter_White 7 41
+@SPRITE TownDressing_16x16 Flower_Bush 16 36
+@SPRITE TownDressing_16x16 Flower_Bush 20 36
+@SPRITE TownDressing_16x16 Tree_Small 46 45
+@SPRITE TownDressing_16x16 Bush_Round 67 2
+@SPRITE TownDressing_16x16 Bush_Round 3 50
+@SPRITE TownDressing_16x16 Tree_Big_A 52 46
+@SPRITE TownDressing_16x16 Tree_Big_B 17 15
+@SPRITE TownDressing_16x16 Bush_Round 28 53
+@SPRITE TownDressing_16x16 Tree_Round 49 49
+@SPRITE TownDressing_16x16 Tree_Cypress 39 42
+@SPRITE TownDressing_16x16 Tree_Round 45 52
+@SPRITE TownDressing_16x16 Tree_Round 49 43
+@SPRITE Props_16x16 Tree_Tall 55 51
+@SPRITE TownDressing_16x16 Bush_Round 52 52
+@SPRITE TownDressing_16x16 Tree_Small 41 53
+@SPRITE TownDressing_16x16 Bush_Round 50 10
+@SPRITE Props_16x16 Tree_Tall 50 15
+@SPRITE Props_16x16 Tree_Tall 43 42
+@SPRITE TownDressing_16x16 Bush_Round 18 11
+@SPRITE TownDressing_16x16 Bush_Round 39 49
+@SPRITE TownDressing_16x16 Tree_Small 37 53
+@SPRITE TownDressing_16x16 Bush_Round 4 45
+@SPRITE TownDressing_16x16 Tree_Small 42 48
+@SPRITE TownDressing_16x16 Tree_Round 48 53
+@SPRITE TownDressing_16x16 Tree_Small 67 8
+@SPRITE TownDressing_16x16 Bush_Round 54 17
+@SPRITE Props_16x16 Tree_Tall 67 29
+@SPRITE Props_16x16 Tree_Tall 67 42
+@SPRITE TownDressing_16x16 Tree_Round 67 51
+@SPRITE TownDressing_16x16 Tree_Round 67 47
+@SPRITE TownDressing_16x16 Tree_Small 67 13
+@SPRITE TownDressing_16x16 Tree_Small 15 11
+@SPRITE TownDressing_16x16 Tree_Small 54 42
+@SPRITE TownDressing_16x16 Bush_Round 67 37
+@DECAL TownDressing_16x16 Pigeon_B 31 29
+@DECAL TownDressing_16x16 Pigeon_A 35 34
+@DECAL TownDressing_16x16 Pigeon_A 34 29
+@DECAL TownDressing_16x16 Manhole 20 22
+@DECAL TownDressing_16x16 Manhole 45 12
+@DECAL TownDressing_16x16 Manhole 10 32
+@DECAL TownDressing_16x16 Manhole 35 4
+@DECAL TownDressing_16x16 Flowers_B 66 3
+@DECAL TownDressing_16x16 Flowers_C 66 5
+@DECAL TownDressing_16x16 Grass_Tuft_A 49 6
+@DECAL TownDressing_16x16 Grass_Tuft_B 69 7
+@DECAL TownDressing_16x16 Flowers_C 20 12
+@DECAL TownDressing_16x16 Grass_Tuft_A 20 13
+@DECAL TownDressing_16x16 Grass_Tuft_A 66 13
+@DECAL TownDressing_16x16 Flowers_B 14 15
+@DECAL TownDressing_16x16 Grass_Tuft_A 55 15
+@DECAL TownDressing_16x16 Flowers_C 16 17
+@DECAL TownDressing_16x16 Grass_Tuft_A 49 17
+@DECAL TownDressing_16x16 Grass_Tuft_B 53 17
+@DECAL TownDressing_16x16 Grass_Tuft_A 67 18
+@DECAL TownDressing_16x16 Grass_Tuft_A 68 18
+@DECAL TownDressing_16x16 Grass_Tuft_A 49 19
+@DECAL TownDressing_16x16 Grass_Tuft_B 66 19
+@DECAL TownDressing_16x16 Grass_Tuft_B 69 19
+@DECAL TownDressing_16x16 Grass_Tuft_A 20 20
+@DECAL TownDressing_16x16 Grass_Tuft_B 51 20
+@DECAL TownDressing_16x16 Grass_Tuft_B 67 26
+@DECAL TownDressing_16x16 Grass_Tuft_B 68 26
+@DECAL TownDressing_16x16 Flowers_A 69 28
+@DECAL TownDressing_16x16 Grass_Tuft_A 69 29
+@DECAL TownDressing_16x16 Grass_Tuft_A 20 37
+@DECAL TownDressing_16x16 Grass_Tuft_A 43 37
+@DECAL TownDressing_16x16 Grass_Tuft_B 17 38
+@DECAL TownDressing_16x16 Grass_Tuft_B 14 39
+@DECAL TownDressing_16x16 Grass_Tuft_B 66 39
+@DECAL TownDressing_16x16 Flowers_A 38 40
+@DECAL TownDressing_16x16 Grass_Tuft_B 54 41
+@DECAL TownDressing_16x16 Grass_Tuft_A 55 41
+@DECAL TownDressing_16x16 Grass_Tuft_A 57 41
+@DECAL TownDressing_16x16 Flowers_A 5 44
+@DECAL TownDressing_16x16 Flowers_C 38 44
+@DECAL TownDressing_16x16 Grass_Tuft_B 41 44
+@DECAL TownDressing_16x16 Flowers_A 45 44
+@DECAL TownDressing_16x16 Grass_Tuft_B 47 44
+@DECAL TownDressing_16x16 Grass_Tuft_B 26 45
+@DECAL TownDressing_16x16 Grass_Tuft_B 54 45
+@DECAL TownDressing_16x16 Flowers_C 56 45
+@DECAL TownDressing_16x16 Grass_Tuft_B 57 45
+@DECAL TownDressing_16x16 Flowers_A 44 46
+@DECAL TownDressing_16x16 Flowers_B 1 47
+@DECAL TownDressing_16x16 Flowers_C 38 48
+@DECAL TownDressing_16x16 Flowers_A 48 48
+@DECAL TownDressing_16x16 Grass_Tuft_B 7 49
+@DECAL TownDressing_16x16 Flowers_C 55 49
+@DECAL TownDressing_16x16 Flowers_B 52 50
+@DECAL TownDressing_16x16 Grass_Tuft_A 55 50
+@DECAL TownDressing_16x16 Grass_Tuft_A 41 51
+@DECAL TownDressing_16x16 Flowers_A 43 51
+@DECAL TownDressing_16x16 Flowers_A 26 52
+@DECAL TownDressing_16x16 Grass_Tuft_A 27 53
+@DECAL TownDressing_16x16 Grass_Tuft_B 50 54
+@DECAL TownDressing_16x16 Grass_Tuft_A 4 55
+@DECAL TownDressing_16x16 Flowers_C 6 55
+@DECAL TownDressing_16x16 Grass_Tuft_B 8 55
+@DECAL TownDressing_16x16 Flowers_B 14 55
+@DECAL TownDressing_16x16 Grass_Tuft_B 40 55
+@DECAL TownDressing_16x16 Flowers_A 45 55
+@DECAL TownDressing_16x16 Flowers_A 67 55
+@DECAL TownDressing_16x16 Grass_Tuft_A 42 56
+@DECAL TownDressing_16x16 Grass_Tuft_A 43 56
+@DECAL TownDressing_16x16 Grass_Tuft_B 44 56
+@DECAL TownDressing_16x16 Flowers_A 50 56
+@DECAL TownDressing_16x16 Grass_Tuft_B 53 56
+@MARKER Player 33 12
+@MARKER Boss 25 13
+@MARKER Locker0000 38 5
+@MARKER LockedBike 29 5
+@MARKER TheBackery 18 25
+@MARKER TheBookshop 21 44
+@MARKER TownHall 53 25
+@MARKER House 5 25
+@MARKER Test Clue 2 35 31
+@MARKER Keypad_Drawbridge 57 26
+@MARKER Keypad_District3Shortcut 13 49
+@MARKER Gate_District4 33 47
+@MARKER Gate_District3Shortcut 11 50
+@MARKER Roadworks 11 46
+@MARKER Exit_ToDistrict2 69 23
+@MARKER Exit_ToDistrict3 1 23
+@MARKER Exit_ToDistrict3_Shortcut 11 56
+@MARKER Exit_ToDistrict4 33 56
+@ZONE DepotSafeZone 23 11 20 8
+@ZONE Drawbridge 58 21 8 4
+@ZONE SteepSteps 31 48 5 9
+
+GRID
+#######################################################################
+#........_=|=_..__________....._=|=_......................mmwwwwmm....#
+#........_=|=_.._xxxxxxxx_....._=|=_......................mmwwwwmm....#
+#........_=|=_.._xxxxxxxx_....._=|=_......................mmwwwwmm....#
+#........_=|=_.._xxxxxxxx_..xx._=|=_.xx..xx.....xx........mmwwwwmm....#
+#........_=|=_.._xxxxxxxx_....._=|=_.........xx.....xx....mmwwwwmm....#
+#......xxxxxxxxx_xxxxxxxx_....._=|=_...................xx.mmwwwwmm.xx.#
+#..xx..xxxxxxxxx_xxxxxxxx_...___=|=___....................mmwwwwmm....#
+#........_=|=_.._xxxxxxxx_...___=|=___.xx........xx.......mmwwwwmm....#
+#........_=|=_.._xxxxxxxx_...xxxxxxxxx....xx..............mmwwwwmm....#
+#........_=|=_.._xxxxxxxx_...xxxxxxxxx....................mmwwwwmm.xx.#
+#.......xxxxxxx._xxxxxxxx_...___=|=___...............x....mmwwwwmm....#
+#...xx..._=|=_.._xxxxxxxx_....._=|=_..........xx..........mmwwwwmm....#
+#........_===_x_________________===_......................mmwwwwmm....#
+#_________=========================_.............xx.......mmwwwwmm....#
+#_________====-----------------====_...xx..xx.........xx..mmwwwwmm.xx.#
+#_xx___xx_=========================_......................mmwwwwmm....#
+#_________===_______________________........________x_____mmwwwwmm....#
+#_________=|=_................._____........______________mmwwwwmm....#
+#_________=|=_.........____________________._xxxxxx_______mmwwwwmm....#
+#__xxxxx__=|=_.........PPPPPPxxPPPPxxPPPPPP._xxxxxx_______mmwwwwmm.xx.#
+#__xxxxx__=|=_..x...x..PPPPPPPPPPPPPPPPPPPP._xxxxxx_______mmwwwwmm....#
+#__xxxxx__=|=__________PPPPPPPxPPPPxPPPPPPP._xxxxxx_______mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_xxPPPPPPPxxPPPPPPPxx._xxxxxxxxxx___mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_PPPPPPPPPPPPPPPPPPPP._xxxxxxxxxx___mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_PPPPPPxPPxxPPxPPPPPP._xxxxxxxxxxxx_mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_PPPPPPxPPxxPPxPPPPPP._xxxxxxxxxxxx_mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_xxxPPPPPPPPPPPPPPPxP._xxxxxxxxxxxx_mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_PPPPPPPPPPPPPPPPPPPP._xxxxxxxxxxxx_mmwwwwmm.xx.#
+#__xxxxx__=|=__xxxxxxx_PPPPPPPPPPPPPPPPPPPP._xxxxxxxxxxxx_mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_PPPPPPPPPPPPPPPPPPPP._xxxxxxxxxxxx_mmwwwwmm....#
+#__xxxxx__=|=__xxxxxxx_xx_PPPPPPxxPPPPPPPxx._xxxxxxxxxxxx_mmwwwwmmx...#
+#___PPP_x_===______________x__________x____x______________bbBBBBbb____#
+#=========================================================bbBBBBbb====#
+#--------=====------------------------------=====---------bbBBBBbb----#
+#=========================================================bbBBBBbb====#
+#_________===______________x__________x______===__________bbBBBBbb____#
+#_________=|=_........_______________________=|=_.........bbBBBBbb....#
+#_________=|=_........xxxxxxxxxxxxxxxxxxxxx__=|=_.........mmwwwwmm....#
+#_________=|=_........xxxxxxxxxxxxxxxxxxxxx__=|=_.........mmwwwwmm....#
+#_________=|=_........xxxxxx_xxxx______xxxx__=|=_.....xx.mmmwwwwmm....#
+#_________=|=_........xxxxxx___________xxxx__=|=_........mmmwwwwmm....#
+#_xxxxxx__=|=_....x...xxxxxx___________xxxx__=|=_.xx....mmmmwwwwmm....#
+#_xxxxxx__=|=_........xxxxx____________xxxx__=|=_.......mmmmwwwwmm....#
+#_xxxxxx__=|=_........x___________________x__=|=_......mmmmmwwwwmm.xx.#
+#_xxxxxx__=|=_........x___________________x__=|=_......mmmmmwwwwmm....#
+#_xxxxxx__=|=_.xx.xx..x___________________x__=|=_.....mmmmmmwwwwmm....#
+#_xxxxxx__=|=_........xxxxxxxx_____xxxxxxxx__=|=_.xx..mmmmmmwwwwmm....#
+#_xxxxxx__=|=_........xxxxxxxx_____xxxxxxxx__=|=_....mmmmmmmwwwwmm....#
+#_xxxxxx__=|=_........xxxxxxxx_____xxxxxxxx__=|=_....mmmmmmmwwwwmm.xx.#
+#_xxxxxx__=|=_...xx...xxxxxxxx_____xxxxxxxxx_=|=_...mmmmmmmmwwwwmm....#
+#_xxxxxx__=|=_...xx..._____xxx_______________=|=_...mmmmmmmmwwwwmm....#
+#___PPPPPP===________________________________===_..mmmmmmmmmwwwwmm....#
+#___PPPPPP======================================_..mmmmmmmmmwwwwmm....#
+#_________====------------------------------====_..mmmmmmmmmwwwwmm....#
+#___xx____======================================_..mmmmmmmmmwwwwmm.xx.#
+#________________________________________________..mmmmmmmmmwwwwmm....#
+#######################################################################
