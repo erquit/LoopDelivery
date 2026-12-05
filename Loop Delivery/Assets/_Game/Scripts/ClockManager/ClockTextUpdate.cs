@@ -3,9 +3,12 @@ using UnityEngine;
 
 public class ClockTextUpdate : MonoBehaviour
 {
-    private static readonly Color RunningInk = new Color32(49, 67, 55, 255);
-    private static readonly Color RunningPhase = new Color32(132, 92, 42, 255);
-    private static readonly Color PausedTint = new Color32(130, 124, 108, 255);
+    [SerializeField]
+    private Color RunningInk = new Color32(49, 67, 55, 255);
+    [SerializeField]
+    private Color RunningPhase = new Color32(132, 92, 42, 255);
+    [SerializeField]
+    private Color PausedTint = new Color32(130, 124, 108, 255);
 
     [SerializeField]
     private TextMeshProUGUI clockTextMesh;
@@ -33,7 +36,7 @@ public class ClockTextUpdate : MonoBehaviour
     private void OnDisable()
     {
         if (GlobalClockManager.Instance == null) return;
-        GlobalClockManager.Instance.OnTimeOfDayChanged -= HandleTimeOfDayChanged;
+        // GlobalClockManager.Instance.OnTimeOfDayChanged -= HandleTimeOfDayChanged;
         GlobalClockManager.Instance.OnClockStarted -= HandleClockStarted;
         GlobalClockManager.Instance.OnClockStopped -= HandleClockStopped;
     }
