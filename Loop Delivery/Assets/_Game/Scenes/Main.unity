@@ -526,6 +526,7 @@ GameObject:
   - component: {fileID: 519420029}
   - component: {fileID: 519420030}
   - component: {fileID: 519420033}
+  - component: {fileID: 519420034}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -665,12 +666,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollow2D
   target: {fileID: 518783531}
   smoothTime: 0.12
+  pixelsPerUnit: 16
   bounds:
     serializedVersion: 2
     x: -35
     y: -29
     width: 71
     height: 58
+--- !u!114 &519420034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 519420028}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88f5cead0c0b2a4eb05b5900433f8d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
+  m_ComponentVersion: 1
+  m_AssetsPPU: 16
+  m_RefResolutionX: 250
+  m_RefResolutionY: 250
+  m_CropFrame: 0
+  m_GridSnapping: 1
+  m_FilterMode: 0
+  m_UpscaleRT: 0
+  m_PixelSnapping: 0
+  m_CropFrameX: 0
+  m_CropFrameY: 0
+  m_StretchFill: 0
 --- !u!1001 &528056136
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1618,6 +1644,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 881671096286943476, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 129
+      objectReference: {fileID: 0}
+    - target: {fileID: 881671096286943476, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -243
+      objectReference: {fileID: 0}
+    - target: {fileID: 976520503829783707, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -138
+      objectReference: {fileID: 0}
+    - target: {fileID: 976520503829783707, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 233
+      objectReference: {fileID: 0}
     - target: {fileID: 1554888984802562250, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 0
@@ -22066,6 +22108,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Global Clock Manager
       objectReference: {fileID: 0}
+    - target: {fileID: 2046996125990050298, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
+      propertyPath: m_fontSize
+      value: 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 2046996125990050298, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4280966276
+      objectReference: {fileID: 0}
     - target: {fileID: 4551867807566461437, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.14489
@@ -22105,6 +22155,10 @@ PrefabInstance:
     - target: {fileID: 4551867807566461437, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5871162059129487881, guid: 9479130a6a79eee4d9dfe349e15e1e35, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4281811761
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
