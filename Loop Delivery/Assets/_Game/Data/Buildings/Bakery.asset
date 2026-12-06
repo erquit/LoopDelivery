@@ -10,6 +10,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e3a606c526b77d34fba8ab8a56d7f67d, type: 3}
-  m_Name: Backery
+  m_Name: Bakery
   m_EditorClassIdentifier: Assembly-CSharp::BuildingDataSO
-  displayName: The Backery
+  displayName: The Bakery

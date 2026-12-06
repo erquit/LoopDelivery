@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e301092d5ffd2f4b85ef41a426d48e9, type: 3}
   m_Name: Resident
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
-  displayName: Resident
-  portrait: {fileID: 0}
+  displayName: "Elia \xB7 Resident"
+  portrait: {fileID: 21300000, guid: e1cef621ed8118642b3c5181a9adb264, type: 3}

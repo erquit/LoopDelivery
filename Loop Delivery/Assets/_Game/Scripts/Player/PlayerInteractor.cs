@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(PlayerController))]
@@ -12,6 +13,7 @@ public class PlayerInteractor : MonoBehaviour
     [SerializeField] private LayerMask interactableLayer;
 
     private PlayerController player;
+    private readonly List<Collider2D> candidates = new();
 
     private void Awake()
     {
@@ -20,8 +22,13 @@ public class PlayerInteractor : MonoBehaviour
 
     private void OnInteract()
     {
-        foreach (var interactable in FindInteractables())
-            interactable.Interact(gameObject);
+        if (Time.timeScale <= 0f || GameManager.isResetting) return;
+        Collider2D target = FindTarget();
+        if (target == null) return;
+
+        foreach (var interactable in target.GetComponents<IInteractable>())
+            if (interactable is not Behaviour behaviour || behaviour.isActiveAndEnabled)
+                interactable.Interact(gameObject);
     }
 
     private Vector2 GetProbeCenter(Vector2 facing)
@@ -29,15 +36,25 @@ public class PlayerInteractor : MonoBehaviour
         return (Vector2)transform.position + facing * probeDistance;
     }
 
-    private IInteractable[] FindInteractables()
+    private Collider2D FindTarget()
     {
         Vector2 probeCenter = GetProbeCenter(player.Facing);
-        Collider2D hit = Physics2D.OverlapCircle(probeCenter, probeRadius, interactableLayer);
+        var filter = new ContactFilter2D { useTriggers = true };
+        filter.SetLayerMask(interactableLayer);
+        Physics2D.OverlapCircle(probeCenter, probeRadius, filter, candidates);
 
-        if (hit == null)
-            return System.Array.Empty<IInteractable>();
+        Collider2D nearest = null;
+        float nearestDistance = float.PositiveInfinity;
+        foreach (Collider2D candidate in candidates)
+        {
+            if (!candidate.TryGetComponent(out IInteractable _)) continue;
+            float distance = ((Vector2)candidate.bounds.center - probeCenter).sqrMagnitude;
+            if (distance >= nearestDistance) continue;
+            nearest = candidate;
+            nearestDistance = distance;
+        }
 
-        return hit.GetComponents<IInteractable>();
+        return nearest;
     }
 
     private void OnDrawGizmosSelected()

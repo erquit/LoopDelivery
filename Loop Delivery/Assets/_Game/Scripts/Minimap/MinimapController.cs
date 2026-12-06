@@ -41,6 +41,11 @@ public class MinimapController : MonoBehaviour
     private void Awake()
     {
         rootCanvas = GetComponentInParent<Canvas>();
+        if (player == null || !player.gameObject.activeInHierarchy)
+        {
+            GameObject courier = GameObject.FindWithTag("Player");
+            if (courier != null) player = courier.transform;
+        }
         if (player != null) clueInventory = player.GetComponent<ClueInventory>();
         expandedPanel.SetActive(false);
         closeButton.onClick.AddListener(CloseMap);
@@ -48,7 +53,7 @@ public class MinimapController : MonoBehaviour
 
         Transform helpTransform = expandedPanel.transform.Find("Help");
         if (helpTransform != null && helpTransform.TryGetComponent(out TMP_Text helpText))
-            helpText.text = "Click any stop or map icon to pin / unpin    M / Esc Close";
+            helpText.text = "Tan roads · Green footpaths    Click a stop to pin    M / Esc Close";
     }
 
     private void OnDestroy()

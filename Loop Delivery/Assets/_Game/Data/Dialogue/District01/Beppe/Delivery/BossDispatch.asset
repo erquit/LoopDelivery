@@ -14,13 +14,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
   defaultSpeaker: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
   lines:
-  - speakerProfile: {fileID: 0}
-    speaker: "Beppe \xB7 dispatch"
+  - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
+    speaker: 
     portraitOverride: {fileID: 0}
-    text: Here are three parcels to deliver! Good luck!
-  - speakerProfile: {fileID: 0}
-    speaker: "Beppe \xB7 dispatch"
+    text: Morning. Rosa at the bakery is waiting for an oven part.
+  - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
+    speaker: 
     portraitOverride: {fileID: 0}
-    text: Take them to the Bakery, Bookshop and Town Hall. Press M to open the map
-      and pin a destination.
+    text: A shutoff valve for Rosa's oven. Street maps for Ivo, a date wheel for
+      Marta, and bearings for Nico by the fountain. Keep the valve on top. It's the
+      one marked urgent.
   optionalActionLabel: 

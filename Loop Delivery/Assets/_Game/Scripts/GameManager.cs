@@ -28,7 +28,8 @@ public class GameManager : MonoBehaviour
             Debug.LogError("GlobalClockManager instance not found. Ensure that a GlobalClockManager exists in the scene.");
             return;
         }
-        SubscribeToClock();
+        if (FindFirstObjectByType<MorningShift>() == null)
+            SubscribeToClock();
     }
 
     private void SubscribeToClock()
@@ -47,16 +48,35 @@ public class GameManager : MonoBehaviour
         Debug.Log("Resetting game loop...");
 
         isResetting = true;
+        if (GlobalClockManager.Instance != null)
+            GlobalClockManager.Instance.StopClock(false);
 
-        yield return fader.FadeOut();
+        ScreenFader screen = fader != null ? fader : ScreenFader.Instance;
+        if (screen != null) yield return screen.FadeOut();
+
+        if (player != null && player.TryGetComponent(out ParcelInventory inventory))
+            inventory.ResetInventory();
+        if (player != null && player.TryGetComponent(out CourierMemory memory))
+        {
+            memory.BeginNewMorning();
+            if (player.TryGetComponent(out PlayerController movement)) movement.DismountBike();
+        }
+
+        // The camera survives the scene. The next post office needs the street settings to exit correctly.
+        var postOffice = FindFirstObjectByType<PostOffice>();
+        if (postOffice != null) postOffice.RestoreStreetCamera();
         yield return SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().buildIndex);
 
-        player.ResetForNewLoop(GameObject.FindWithTag("Respawn").transform.position);
-        cameraFollow.SnapToTarget();   // or vcam.PreviousStateIsValid = false;
-        SubscribeToClock();   // the reload created a brand-new clock
+        if (FindFirstObjectByType<PostOffice>() == null)
+        {
+            GameObject spawn = GameObject.FindWithTag("Respawn");
+            if (player != null && spawn != null) player.ResetForNewLoop(spawn.transform.position);
+            if (cameraFollow != null) cameraFollow.SnapToTarget();
+            SubscribeToClock();
+        }
 
         yield return new WaitForSecondsRealtime(0.5f);
-        yield return fader.FadeIn();
+        if (screen != null) yield return screen.FadeIn();
 
         isResetting = false;
     }

@@ -1238,8 +1238,9 @@ MonoBehaviour:
   continueButton: {fileID: 2492304239518902210}
   optionalButton: {fileID: 5730777940674093578}
   optionalText: {fileID: 7687680270443602445}
+  courierSpeaker: {fileID: 11400000, guid: ba9f6ecb75327b24eb8b9adb55a7a2ce, type: 2}
   portraitImage: {fileID: 2166657593992750883}
-  defaultPortrait: {fileID: 21300000, guid: b9ee362813372434c806020dee74fad0, type: 3}
+  defaultPortrait: {fileID: 21300000, guid: ecc0b3e3e51a4d248bde8c882591dde6, type: 3}
 --- !u!1 &4918043465084086243
 GameObject:
   m_ObjectHideFlags: 0
@@ -1518,7 +1519,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b9ee362813372434c806020dee74fad0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ecc0b3e3e51a4d248bde8c882591dde6, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1

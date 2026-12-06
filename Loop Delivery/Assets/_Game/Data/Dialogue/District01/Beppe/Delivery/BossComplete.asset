@@ -14,8 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
   defaultSpeaker: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
   lines:
-  - speakerProfile: {fileID: 0}
-    speaker: "Beppe \xB7 timecard stamped"
+  - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
+    speaker: 
     portraitOverride: {fileID: 0}
-    text: Congratulations! Your shift is over, no other deliveries for today.
+    text: Four signatures. Look at that. When I started, nobody signed unless you
+      caught them holding a pen.
   optionalActionLabel: 

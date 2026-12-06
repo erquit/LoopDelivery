@@ -98,7 +98,7 @@ public static class SetupDialogueAndMinimap
         DialogueInteractable interaction = Undo.AddComponent<DialogueInteractable>(clueGiver.gameObject);
         Set(interaction, "controller", dialogue);
         Set(interaction, "dialogue", clue);
-        MinimapLandmark bakery = landmarks.First(l => l.GetComponent<BuildingDoor>() != null && l.name == "TheBackery");
+        MinimapLandmark bakery = landmarks.First(l => l.GetComponent<BuildingDoor>() != null && l.name == "TheBakery");
         // Use the ordinary serialized UnityEvent, so the team can change this in the Inspector.
         var field = typeof(DialogueInteractable).GetField("onOptionalAction",
             System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic);

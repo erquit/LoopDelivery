@@ -10,8 +10,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 96ed565201f49b143b9f523fe284180a, type: 3}
-  m_Name: PackageToBackery
+  m_Name: PackageToBakery
   m_EditorClassIdentifier: Assembly-CSharp::ParcelDataSO
   parcelID: 1
-  description: Something to The Backery
+  description: "Oven shutoff valve \xB7 Rosa at the Bakery"
   destination: {fileID: 11400000, guid: 1a6b9d55dc740fd429082ffde8b1b098, type: 2}

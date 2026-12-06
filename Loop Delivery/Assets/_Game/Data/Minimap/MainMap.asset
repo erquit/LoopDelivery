@@ -19,31 +19,98 @@ MonoBehaviour:
     width: 71
     height: 58
   paths:
-  - name: Demo route to House
+  - name: Canal Road and bridge
     points:
-    - {x: -4.01, y: -3.2}
-    - {x: 3.58, y: -3.2}
-    - {x: 3.58, y: 2.57}
-    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    - {x: -34, y: -5.5}
+    - {x: 34, y: -5.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
     dashed: 0
-  - name: Demo route to TheBackery
+  - name: Post Office block
     points:
-    - {x: -4.01, y: -3.2}
-    - {x: -6.26, y: -3.2}
-    - {x: -6.26, y: -0.04}
-    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    - {x: -23.5, y: -5.5}
+    - {x: -23.5, y: -24.5}
+    - {x: 10.5, y: -24.5}
+    - {x: 10.5, y: -5.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
     dashed: 0
-  - name: Demo route to TheBookshop
+  - name: West street
     points:
-    - {x: -4.01, y: -3.2}
-    - {x: -5.34, y: -3.2}
-    - {x: -5.34, y: 3.58}
-    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    - {x: -23.5, y: -5.5}
+    - {x: -23.5, y: 13.5}
+    - {x: -23.5, y: 27.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
     dashed: 0
-  - name: Demo route to TownHall
+  - name: Market Road
     points:
-    - {x: -4.01, y: -3.2}
-    - {x: 2.75, y: -3.2}
-    - {x: 2.75, y: -2.56}
-    color: {r: 0.92156863, g: 0.8392157, b: 0.65882355, a: 1}
+    - {x: -23.5, y: 13.5}
+    - {x: -2.5, y: 13.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
     dashed: 0
+  - name: Clock Steps approach
+    points:
+    - {x: -2.5, y: 13.5}
+    - {x: -2.5, y: 27.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
+    dashed: 0
+  - name: Post Office door walk
+    points:
+    - {x: -2, y: -24.5}
+    - {x: -2, y: -22.55}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: West post office garden walk
+    points:
+    - {x: -2, y: -23.45}
+    - {x: -7.5, y: -23.45}
+    - {x: -7.5, y: -9.5}
+    - {x: -2.5, y: -9.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Plaza crossing and east court
+    points:
+    - {x: -2.5, y: -9.5}
+    - {x: -2.5, y: -0.5}
+    - {x: 1.5, y: -0.5}
+    - {x: 1.5, y: 6.5}
+    - {x: -2.5, y: 6.5}
+    - {x: -2.5, y: 13.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Plaza west court
+    points:
+    - {x: -2.5, y: -0.5}
+    - {x: -7.5, y: -0.5}
+    - {x: -7.5, y: 6.5}
+    - {x: -2.5, y: 6.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Bakery
+    points:
+    - {x: -13.5, y: 13.5}
+    - {x: -13.5, y: 15.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Bookshop
+    points:
+    - {x: -16.5, y: -5.5}
+    - {x: -16.5, y: -3.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Town Hall
+    points:
+    - {x: 18.5, y: -5.5}
+    - {x: 18.5, y: -3.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Elia's lane
+    points:
+    - {x: -29.5, y: -5.5}
+    - {x: -29.5, y: -3.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Canal unloading
+    points:
+    - {x: 21.5, y: -5.5}
+    - {x: 21.5, y: -4.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1

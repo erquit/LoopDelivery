@@ -14,9 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
   defaultSpeaker: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
   lines:
-  - speakerProfile: {fileID: 0}
-    speaker: Beppe
+  - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
+    speaker: 
     portraitOverride: {fileID: 0}
-    text: I already gave you the parcels. Collect the remaining signatures, then
-      come back to me.
+    text: I can hear the parcels rattling in your bag. Get the last boxes signed
+      for before you give me a headache.
   optionalActionLabel: 

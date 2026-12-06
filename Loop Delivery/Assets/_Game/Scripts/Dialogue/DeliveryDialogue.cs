@@ -87,6 +87,10 @@ public class DeliveryDialogue : MonoBehaviour
     private void ShowParcelsGiven(GameObject player) => Show(parcelsGiven, player);
     private void ShowDeliveriesPending(GameObject player) => Show(deliveriesPending, player);
     private void ShowShiftCompleted(GameObject player) => Show(shiftCompleted, player);
-    private void ShowDeliveryAccepted(GameObject player) => Show(deliveryAccepted, player);
+    private void ShowDeliveryAccepted(GameObject player)
+    {
+        DialogueDataSO receipt = TryGetComponent(out BakeryIncident bakery) ? bakery.TakeReceipt(player) : deliveryAccepted;
+        Show(receipt, player);
+    }
     private void ShowWrongAddress(GameObject player) => Show(wrongAddress, player);
 }

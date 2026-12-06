@@ -13,6 +13,7 @@ public class DialogueController : MonoBehaviour
     [SerializeField] private UnityEngine.UI.Button continueButton;
     [SerializeField] private UnityEngine.UI.Button optionalButton;
     [SerializeField] private TMP_Text optionalText;
+    [SerializeField] private DialogueSpeakerSO courierSpeaker;
     [Header("Portrait")]
     [SerializeField] private UnityEngine.UI.Image portraitImage;
     [Tooltip("Used until a character portrait has been authored. Kept in the prefab, not copied into every dialogue.")]
@@ -22,9 +23,13 @@ public class DialogueController : MonoBehaviour
     private GameObject interactor;
     private int lineIndex;
     private int openedFrame;
+    private int predictionChosenFrame;
     private bool resumeClock;
+    private Playback playback;
     private Action completed;
     private Action optionalAction;
+
+    private enum Playback { Listen, Choose, Predict }
 
     public bool IsOpen => dialogue != null;
     public int LineIndex => lineIndex;
@@ -61,7 +66,11 @@ public class DialogueController : MonoBehaviour
         dialogue = data;
         this.interactor = interactor;
         lineIndex = 0;
+        playback = courierSpeaker != null && interactor != null &&
+            interactor.TryGetComponent(out CourierMemory memory) && memory.Morning > 0 &&
+            Array.Exists(data.lines, IsNpcLine) ? Playback.Choose : Playback.Listen;
         openedFrame = Time.frameCount;
+        predictionChosenFrame = -1;
         completed = onCompleted;
         optionalAction = onOptionalAction;
         resumeClock = GlobalClockManager.Instance != null && GlobalClockManager.Instance.IsClockRunning;
@@ -82,7 +91,7 @@ public class DialogueController : MonoBehaviour
         if (keyboard.escapeKey.wasPressedThisFrame) Cancel();
         else if (keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame)
         {
-            if (HasOptionalAction) ChooseOptionalAction();
+            if (playback == Playback.Choose || HasOptionalAction) ChooseOptionalAction();
             else Continue();
         }
         else if (keyboard.eKey.wasPressedThisFrame) Continue();
@@ -91,29 +100,59 @@ public class DialogueController : MonoBehaviour
     private bool HasOptionalAction => lineIndex == dialogue.lines.Length - 1 &&
         !string.IsNullOrWhiteSpace(dialogue.optionalActionLabel) && optionalAction != null;
 
+    private DialogueSpeakerSO SpeakerOf(DialogueDataSO.Line line) =>
+        line.speakerProfile != null ? line.speakerProfile : dialogue.defaultSpeaker;
+
+    private bool IsNpcLine(DialogueDataSO.Line line)
+    {
+        DialogueSpeakerSO speaker = SpeakerOf(line);
+        return speaker != null && speaker != courierSpeaker;
+    }
+
     private void RefreshLine()
     {
-        DialogueDataSO.Line line = dialogue.lines[lineIndex];
-        DialogueSpeakerSO speaker = line.speakerProfile != null ? line.speakerProfile : dialogue.defaultSpeaker;
-        speakerText.text = !string.IsNullOrWhiteSpace(line.speaker) ? line.speaker :
-            speaker != null ? speaker.displayName : "";
-        // Explicit line expression > shared character portrait > prefab placeholder.
-        // Set this on every page, including fallback, so the previous speaker's face never leaks.
-        if (portraitImage != null)
+        if (playback == Playback.Choose)
         {
-            portraitImage.sprite = line.portraitOverride != null ? line.portraitOverride :
-                speaker != null && speaker.portrait != null ? speaker.portrait : defaultPortrait;
-            portraitImage.enabled = portraitImage.sprite != null;
+            speakerText.text = courierSpeaker.displayName;
+            SetPortrait(courierSpeaker.portrait);
+            bodyText.text = "I bet I know how this conversation goes.";
+            continueText.text = "E  Listen";
+            optionalButton.gameObject.SetActive(true);
+            optionalText.text = "Enter  Predict";
+            return;
         }
-        bodyText.text = line.text;
+
+        DialogueDataSO.Line line = dialogue.lines[lineIndex];
+        DialogueSpeakerSO speaker = SpeakerOf(line);
+        string speakerName = !string.IsNullOrWhiteSpace(line.speaker) ? line.speaker :
+            speaker != null ? speaker.displayName : "";
+        bool predictingNpc = playback == Playback.Predict && IsNpcLine(line);
+        speakerText.text = predictingNpc ? $"{courierSpeaker.displayName} · predicting {speakerName}" : speakerName;
+        Sprite portrait = line.portraitOverride != null ? line.portraitOverride : speaker?.portrait;
+        SetPortrait(predictingNpc ? courierSpeaker.portrait : portrait);
+        bodyText.text = predictingNpc ? $"“{line.text}”" : line.text;
         continueText.text = lineIndex == dialogue.lines.Length - 1 ? "E  Close" : "E  Continue";
         optionalButton.gameObject.SetActive(HasOptionalAction);
         optionalText.text = "Enter  " + dialogue.optionalActionLabel;
     }
 
+    private void SetPortrait(Sprite portrait)
+    {
+        if (portraitImage == null) return;
+        portraitImage.sprite = portrait != null ? portrait : defaultPortrait;
+        portraitImage.enabled = portraitImage.sprite != null;
+    }
+
     public void Continue()
     {
         if (!IsOpen) return;
+        if (playback == Playback.Choose)
+        {
+            playback = Playback.Listen;
+            RefreshLine();
+            return;
+        }
+
         OnLineAdvanced?.Invoke();
         if (++lineIndex >= dialogue.lines.Length) Close(true);
         else RefreshLine();
@@ -121,7 +160,15 @@ public class DialogueController : MonoBehaviour
 
     public void ChooseOptionalAction()
     {
-        if (!IsOpen || !HasOptionalAction) return;
+        if (!IsOpen) return;
+        if (playback == Playback.Choose)
+        {
+            playback = Playback.Predict;
+            predictionChosenFrame = Time.frameCount;
+            RefreshLine();
+            return;
+        }
+        if (!HasOptionalAction || Time.frameCount == predictionChosenFrame) return;
         Action action = optionalAction;
         Close(true);
         action.Invoke();

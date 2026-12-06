@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: Inspect Parcel 0000
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: ba9f6ecb75327b24eb8b9adb55a7a2ce, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: ba9f6ecb75327b24eb8b9adb55a7a2ce, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "Parcel zero-zero-zero-zero. No recipient. The label ends in \u2018\u2026
+      House\u2019. A sun above three waves."
+  - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: That box has something solid inside. Nobody's come for it. If you see that
+      mark around town, write it down.
+  optionalActionLabel: 

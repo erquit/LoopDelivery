@@ -18,6 +18,8 @@ public class CameraFollow2D : MonoBehaviour
     private Vector3 _velocity;
     private Vector3 _smoothPosition;                 // NEW: unrounded position used for smoothing
 
+    public Rect WorldBounds => bounds;
+
     public void Configure(Transform followTarget, Rect worldBounds)
     {
         target = followTarget;
@@ -82,6 +84,9 @@ public class CameraFollow2D : MonoBehaviour
 
     public void SnapToTarget()
     {
-        transform.position = new Vector3(target.position.x, target.position.y, transform.position.z);
+        if (target == null) return;
+        _smoothPosition = Goal();
+        _velocity = Vector3.zero;
+        transform.position = Snap(_smoothPosition);
     }
 }

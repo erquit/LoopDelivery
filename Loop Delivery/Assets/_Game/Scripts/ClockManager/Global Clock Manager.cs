@@ -142,16 +142,8 @@ public class GlobalClockManager : MonoBehaviour
 
     public uint GetCurrentGameTimeInSeconds()
     {
-        uint gameTimeInSeconds = (uint)(ConversionRate * realTime);
-
-        uint gameHours = gameClockStartHour + (gameTimeInSeconds / 3600) % 24;
-        uint gameMinutes = gameTimeInSeconds % 3600 / 60;
-
-        uint gameSeconds = gameTimeInSeconds % 60;
-
-        // Debug.Log("Current Game Time: " + gameHours + ":" + gameMinutes + ":" + gameSeconds);
-
-        return gameHours * 3600 + gameMinutes * 60 + gameSeconds; // Return total seconds since start of the game day
+        uint elapsedSeconds = (uint)(ConversionRate * realTime);
+        return Math.Min(gameClockStartHour * 3600 + elapsedSeconds, gameClockEndHour * 3600);
     }
 
     public TimeOfDay GetCurrentTimeOfDay()

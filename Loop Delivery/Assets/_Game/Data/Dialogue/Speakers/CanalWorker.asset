@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e301092d5ffd2f4b85ef41a426d48e9, type: 3}
   m_Name: CanalWorker
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
-  displayName: Canal worker
-  portrait: {fileID: 0}
+  displayName: "Simo \xB7 Canal Bridge"
+  portrait: {fileID: 21300000, guid: 3345f3491b6cac44fa6831d617d41367, type: 3}
