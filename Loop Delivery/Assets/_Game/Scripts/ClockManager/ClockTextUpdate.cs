@@ -36,7 +36,7 @@ public class ClockTextUpdate : MonoBehaviour
     private void OnDisable()
     {
         if (GlobalClockManager.Instance == null) return;
-        // GlobalClockManager.Instance.OnTimeOfDayChanged -= HandleTimeOfDayChanged;
+        GlobalClockManager.Instance.OnTimeOfDayChanged -= HandleTimeOfDayChanged;
         GlobalClockManager.Instance.OnClockStarted -= HandleClockStarted;
         GlobalClockManager.Instance.OnClockStopped -= HandleClockStopped;
     }

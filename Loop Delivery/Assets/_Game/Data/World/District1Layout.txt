@@ -235,10 +235,10 @@ GRID
 #_xxxxxx__=|=_........x___________________x__=|=_......mmmmmwwwwmm.xx.#
 #_xxxxxx__=|=_........x___________________x__=|=_......mmmmmwwwwmm....#
 #_xxxxxx__=|=_.xx.xx..x___________________x__=|=_.....mmmmmmwwwwmm....#
-#_xxxxxx__=|=_........xxxxxxxx_____xxxxxxxx__=|=_.xx..mmmmmmwwwwmm....#
-#_xxxxxx__=|=_........xxxxxxxx_____xxxxxxxx__=|=_....mmmmmmmwwwwmm....#
-#_xxxxxx__=|=_........xxxxxxxx_____xxxxxxxx__=|=_....mmmmmmmwwwwmm.xx.#
-#_xxxxxx__=|=_...xx...xxxxxxxx_____xxxxxxxxx_=|=_...mmmmmmmmwwwwmm....#
+#_xxxxxx__=|=_........x___________________x__=|=_.xx..mmmmmmwwwwmm....#
+#_xxxxxx__=|=_........x___________________x__=|=_....mmmmmmmwwwwmm....#
+#_xxxxxx__=|=_........xxxxxxxxxxxxxxxxxxxxx__=|=_....mmmmmmmwwwwmm.xx.#
+#_xxxxxx__=|=_...xx...xxxxxxxxxxxxxxxxxxxxxx_=|=_...mmmmmmmmwwwwmm....#
 #_xxxxxx__=|=_...xx..._____xxx_______________=|=_...mmmmmmmmwwwwmm....#
 #___PPPPPP===________________________________===_..mmmmmmmmmwwwwmm....#
 #___PPPPPP======================================_..mmmmmmmmmwwwwmm....#

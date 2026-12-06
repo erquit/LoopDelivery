@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: MidnightTease
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: ad08f3c2d58895048b2bb3dc89e5fd6e, type: 2}
+  lines:
+  - speakerProfile: {fileID: 0}
+    speaker: ???
+    portraitOverride: {fileID: 0}
+    text: Still wandering Oakhaven at 23:00, courier? Funny... everyone else locked
+      their doors hours ago.
+  - speakerProfile: {fileID: 0}
+    speaker: ???
+    portraitOverride: {fileID: 0}
+    text: Feel that chill rolling down from the Hilltop Observatory?  A black fog
+      is coming...
+  - speakerProfile: {fileID: 0}
+    speaker: ???
+    portraitOverride: {fileID: 0}
+    text: ...you'll see what awaits you soon enough. I hope you're smart enough to
+      figure out what's really going on with that little notebook you have.
+  optionalActionLabel: 

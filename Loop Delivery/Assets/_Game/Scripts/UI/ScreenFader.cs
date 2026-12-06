@@ -20,14 +20,26 @@ public class ScreenFader : MonoBehaviour {
         }
     }
 
-    public IEnumerator FadeOut() => Fade(0f, 1f);
-    public IEnumerator FadeIn()  => Fade(1f, 0f);
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
+    }
 
-    IEnumerator Fade(float from, float to) {
+    public IEnumerator FadeOut() => Fade(0f, 1f, duration);
+    public IEnumerator FadeIn()  => Fade(1f, 0f, duration);
+    public IEnumerator FadeOut(float customDuration) => Fade(0f, 1f, customDuration);
+    public IEnumerator FadeIn(float customDuration)  => Fade(1f, 0f, customDuration);
+
+    IEnumerator Fade(float from, float to, float fadeDuration) {
+        if (group == null) yield break;
         group.blocksRaycasts = true;            // no clicking during the fade
-        for (float t = 0; t < duration; t += Time.unscaledDeltaTime) {
-            group.alpha = Mathf.Lerp(from, to, t / duration);
-            yield return null;                  // wait one frame
+        if (fadeDuration > 0f)
+        {
+            for (float t = 0; t < fadeDuration; t += Time.unscaledDeltaTime) {
+                group.alpha = Mathf.Lerp(from, to, t / fadeDuration);
+                yield return null;                  // wait one frame
+            }
         }
         group.alpha = to;
         group.blocksRaycasts = to > 0f;

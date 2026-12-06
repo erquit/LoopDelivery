@@ -19,6 +19,7 @@ public class TabMenu : MonoBehaviour
     private static readonly Color InactiveTabText = new Color32(247, 235, 207, 255);
 
     public GameObject NotebookPanel;
+    public bool IsOpen => NotebookPanel != null && NotebookPanel.activeSelf;
 
     [SerializeField]
     private Tab[] tabs;

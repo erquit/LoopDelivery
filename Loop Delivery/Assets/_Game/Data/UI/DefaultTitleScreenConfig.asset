@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 548bccab746e95f45aa3e506562732b5, type: 3}
+  m_Name: DefaultTitleScreenConfig
+  m_EditorClassIdentifier: Assembly-CSharp::TitleScreenConfigSO
+  gameTitle: LOOP DELIVERY
+  subtitle: "OAKHAVEN EXPRESS  \u2022  07:00 \u2014 00:00"
+  versionFooter: "PROTOTYPE BUILD  \u2022  DISTRICT 01"
+  credits:
+  - memberName: Andrii Lushchan
+    roleTag: Team Leader / Developer
+  - memberName: Bogdan Prunescu
+    roleTag: Developer
+  - memberName: Elif Tellal
+    roleTag: Designer
+  - memberName: Gabriele Bovo
+    roleTag: Developer
+  - memberName: Xiangyu Zhang
+    roleTag: Developer
+  creditsFooter: "Videogame Design and Programming  \u2022  Politecnico di Milano"
+  gameplaySceneName: Main
+  backgroundSprite: {fileID: 21300000, guid: 91a2b3c4d5e6f708192a3b4c5d6e7f80, type: 3}
+  backgroundTint: {r: 1, g: 1, b: 1, a: 1}
+  hoverSfx: {fileID: 8300000, guid: eaf5a3fcae845db48aca2e2a41b99ad0, type: 3}
+  clickSfx: {fileID: 8300000, guid: eaf5a3fcae845db48aca2e2a41b99ad0, type: 3}
+  startGameSfx: {fileID: 8300000, guid: 3cbc3781f1f35dc42884d206af25797d, type: 3}
+  sfxVolume: 0.7
+  titleMusicClip: {fileID: 8300000, guid: 070b9293550533a4988ecdce1925b3b5, type: 3}
+  musicVolume: 0.05
+  transitionDuckFactor: 0.4
+  fadeInDuration: 0.45
+  fadeOutDuration: 0.35

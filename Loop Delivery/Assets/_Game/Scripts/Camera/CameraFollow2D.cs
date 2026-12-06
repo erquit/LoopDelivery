@@ -82,6 +82,12 @@ public class CameraFollow2D : MonoBehaviour
 
     public void SnapToTarget()
     {
-        transform.position = new Vector3(target.position.x, target.position.y, transform.position.z);
+        if (target == null) return;
+        Vector3 goal = Goal();
+        _smoothPosition = goal;
+        _velocity = Vector3.zero;
+        Vector3 pos = Snap(goal);
+        pos.z = transform.position.z;
+        transform.position = pos;
     }
 }

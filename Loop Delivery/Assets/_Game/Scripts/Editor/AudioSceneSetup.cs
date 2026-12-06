@@ -46,6 +46,11 @@ public static class AudioSceneSetup
         AssignClip(so, "clueDiscoveredClip", "maximize_006.ogg");
         AssignClip(so, "bookOpenClip", "bookOpen.ogg");
         AssignClip(so, "uiClickClip", "click_002.ogg");
+        AssignClip(so, "dayMusicClip", "DayMusic.wav");
+        AssignClip(so, "nightMusicClip", "NightMusic.mp3");
+        so.FindProperty("dayMusicVolume").floatValue = 0.2f;
+        so.FindProperty("nightMusicVolume").floatValue = 0.2f;
+        so.FindProperty("musicCrossfadeSeconds").floatValue = 2.2f;
         so.ApplyModifiedProperties();
         EditorUtility.SetDirty(manager);
 
@@ -56,7 +61,7 @@ public static class AudioSceneSetup
             Debug.LogWarning("Audio setup: no AudioListener found in the scene (add one to Main Camera so sounds can be heard).");
 
         EditorSceneManager.MarkSceneDirty(scene);
-        Debug.Log($"Audio setup complete in '{scene.name}': GameAudioManager wired with all 6 clips from {AudioRoot}. Save the scene (Ctrl+S).");
+        Debug.Log($"Audio setup complete in '{scene.name}': GameAudioManager wired with SFX + Day/Night music from {AudioRoot}. Save the scene (Ctrl+S).");
     }
 
     private static void AssignClip(SerializedObject so, string fieldName, string fileName)

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: FirstDayIntro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 186590135acdfa04bbc8580419f21d4f, type: 2}
+  lines:
+  - speakerProfile: {fileID: 0}
+    speaker: Courier
+    portraitOverride: {fileID: 0}
+    text: Finally... my first day on the job at Oakhaven Express!
+  - speakerProfile: {fileID: 0}
+    speaker: Courier
+    portraitOverride: {fileID: 0}
+    text: Alright, take a breath. Just deliver everything on time and don't mess
+      it up.
+  - speakerProfile: {fileID: 0}
+    speaker: Courier
+    portraitOverride: {fileID: 0}
+    text: Better go talk to the boss over at the counter before he gets mad at me
+      for being late.
+  optionalActionLabel: 
+  hidePortrait: 1

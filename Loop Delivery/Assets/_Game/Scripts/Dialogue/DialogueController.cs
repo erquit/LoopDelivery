@@ -25,6 +25,9 @@ public class DialogueController : MonoBehaviour
     private bool resumeClock;
     private Action completed;
     private Action optionalAction;
+    private float defaultSpeakerMinX = 0.24f;
+    private float defaultBodyMinX = 0.24f;
+    private const float NoPortraitLeftAnchorX = 0.04f;
 
     public bool IsOpen => dialogue != null;
     public int LineIndex => lineIndex;
@@ -34,6 +37,8 @@ public class DialogueController : MonoBehaviour
 
     private void Awake()
     {
+        if (speakerText != null) defaultSpeakerMinX = speakerText.rectTransform.anchorMin.x;
+        if (bodyText != null) defaultBodyMinX = bodyText.rectTransform.anchorMin.x;
         panel.SetActive(false);
         continueButton.onClick.AddListener(Continue);
         optionalButton.onClick.AddListener(ChooseOptionalAction);
@@ -99,16 +104,48 @@ public class DialogueController : MonoBehaviour
             speaker != null ? speaker.displayName : "";
         // Explicit line expression > shared character portrait > prefab placeholder.
         // Set this on every page, including fallback, so the previous speaker's face never leaks.
-        if (portraitImage != null)
+        Transform portraitFrame = panel != null ? panel.transform.Find("PortraitFrame") : null;
+        if (dialogue.hidePortrait)
         {
-            portraitImage.sprite = line.portraitOverride != null ? line.portraitOverride :
-                speaker != null && speaker.portrait != null ? speaker.portrait : defaultPortrait;
-            portraitImage.enabled = portraitImage.sprite != null;
+            if (portraitFrame != null) portraitFrame.gameObject.SetActive(false);
+            if (portraitImage != null)
+            {
+                portraitImage.sprite = null;
+                portraitImage.enabled = false;
+            }
+            SetTextLeftAnchor(NoPortraitLeftAnchorX, NoPortraitLeftAnchorX);
+        }
+        else
+        {
+            if (portraitFrame != null) portraitFrame.gameObject.SetActive(true);
+            if (portraitImage != null)
+            {
+                portraitImage.sprite = line.portraitOverride != null ? line.portraitOverride :
+                    speaker != null && speaker.portrait != null ? speaker.portrait : defaultPortrait;
+                portraitImage.enabled = portraitImage.sprite != null;
+            }
+            SetTextLeftAnchor(defaultSpeakerMinX, defaultBodyMinX);
         }
         bodyText.text = line.text;
         continueText.text = lineIndex == dialogue.lines.Length - 1 ? "E  Close" : "E  Continue";
         optionalButton.gameObject.SetActive(HasOptionalAction);
         optionalText.text = "Enter  " + dialogue.optionalActionLabel;
+    }
+
+    private void SetTextLeftAnchor(float speakerMinX, float bodyMinX)
+    {
+        if (speakerText != null)
+        {
+            RectTransform rt = speakerText.rectTransform;
+            rt.anchorMin = new Vector2(speakerMinX, rt.anchorMin.y);
+            rt.offsetMin = Vector2.zero;
+        }
+        if (bodyText != null)
+        {
+            RectTransform rt = bodyText.rectTransform;
+            rt.anchorMin = new Vector2(bodyMinX, rt.anchorMin.y);
+            rt.offsetMin = Vector2.zero;
+        }
     }
 
     public void Continue()

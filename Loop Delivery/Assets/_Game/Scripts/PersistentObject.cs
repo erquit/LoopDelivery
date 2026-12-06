@@ -18,4 +18,21 @@ public class PersistentObject : MonoBehaviour
         alive[name] = this;
         DontDestroyOnLoad(gameObject);
     }
+
+    private void OnDestroy()
+    {
+        if (alive.TryGetValue(name, out var existing) && existing == this)
+            alive.Remove(name);
+    }
+
+    public static void DestroyAllPersistentObjects()
+    {
+        var snapshot = new List<PersistentObject>(alive.Values);
+        alive.Clear();
+        foreach (PersistentObject obj in snapshot)
+        {
+            if (obj != null)
+                Destroy(obj.gameObject);
+        }
+    }
 }
