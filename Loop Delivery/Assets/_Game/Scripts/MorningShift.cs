@@ -28,7 +28,7 @@ public sealed class MorningShift : MonoBehaviour
             enabled = false;
             return;
         }
-        closingTime = new GameTime(clock.gameClockEndHour, 0, 0);
+        closingTime = clock.gameMiddayStartTime;
         clock.SubscribeToGameTime(closingTime, EndMorning);
     }
 
@@ -41,9 +41,12 @@ public sealed class MorningShift : MonoBehaviour
     private void EndMorning()
     {
         clock.StopClock(false);
+        // A finished route can still be signed off at the post office after closing.
+        if (parcels.HasMorningDispatch && parcels.AllDelivered) return;
+
         ended = true;
         recap = ScriptableObject.CreateInstance<DialogueDataSO>();
-        string time = $"{clock.gameClockEndHour:D2}:00";
+        string time = $"{closingTime.hour:D2}:{closingTime.minute:D2}";
         string twinsResult = twins != null && twins.Completed
             ? "Ada and Teo got their orders." : "The twins are packing up their kiosks.";
         recap.lines = new[]
@@ -51,7 +54,7 @@ public sealed class MorningShift : MonoBehaviour
             new DialogueDataSO.Line
             {
                 speaker = "End of the morning",
-                text = $"{time} · {parcels.DeliveryCount}/{expectedDeliveries} postal deliveries signed.\n{twinsResult}\n\nPress E or Enter to start another morning."
+                text = $"{time} · {parcels.DeliveryCount}/{expectedDeliveries} postal deliveries signed.\n{twinsResult}\n\nPress <b>E</b> to start another morning."
             }
         };
     }

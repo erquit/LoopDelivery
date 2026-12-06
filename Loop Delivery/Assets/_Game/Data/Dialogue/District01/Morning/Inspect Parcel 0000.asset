@@ -18,10 +18,12 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: "Parcel zero-zero-zero-zero. No recipient. The label ends in \u2018\u2026
-      House\u2019. A sun above three waves."
+      <b><color=#8A4219>House</color></b>\u2019. <b><color=#8A4219>A sun above three
+      waves</color></b>."
   - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
     text: That box has something solid inside. Nobody's come for it. If you see that
       mark around town, write it down.
   optionalActionLabel: 
+  hidePortrait: 0

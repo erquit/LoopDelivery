@@ -23,17 +23,17 @@ public class DialogueController : MonoBehaviour
     private GameObject interactor;
     private int lineIndex;
     private int openedFrame;
-    private int predictionChosenFrame;
     private bool resumeClock;
-    private Playback playback;
+    private CourierMemory courierMemory;
+    private bool tracksPrediction;
+    private bool showingPrediction;
+    private int nextLineIndex;
     private Action completed;
     private Action optionalAction;
     private GameObject portraitFrame;
     private float defaultSpeakerMinX = 0.24f;
     private float defaultBodyMinX = 0.24f;
     private const float NoPortraitLeftAnchorX = 0.04f;
-
-    private enum Playback { Listen, Choose, Predict }
 
     public bool IsOpen => dialogue != null;
     public int LineIndex => lineIndex;
@@ -73,11 +73,10 @@ public class DialogueController : MonoBehaviour
         dialogue = data;
         this.interactor = interactor;
         lineIndex = 0;
-        playback = courierSpeaker != null && interactor != null &&
-            interactor.TryGetComponent(out CourierMemory memory) && memory.Morning > 0 &&
-            Array.Exists(data.lines, IsNpcLine) ? Playback.Choose : Playback.Listen;
+        courierMemory = interactor != null && interactor.TryGetComponent(out CourierMemory memory) ? memory : null;
+        tracksPrediction = courierSpeaker != null && courierMemory != null &&
+            Array.Exists(data.lines, line => !string.IsNullOrWhiteSpace(line.predictionText));
         openedFrame = Time.frameCount;
-        predictionChosenFrame = -1;
         completed = onCompleted;
         optionalAction = onOptionalAction;
         resumeClock = GlobalClockManager.Instance != null && GlobalClockManager.Instance.IsClockRunning;
@@ -85,7 +84,7 @@ public class DialogueController : MonoBehaviour
         if (GameManager.Instance != null) GameManager.Instance.PauseGame();
         else Time.timeScale = 0f;
         panel.SetActive(true);
-        RefreshLine();
+        ShowLine();
         OnDialogueStarted?.Invoke(data, interactor);
         return true;
     }
@@ -96,15 +95,15 @@ public class DialogueController : MonoBehaviour
         if (!IsOpen || Time.frameCount == openedFrame || Keyboard.current == null) return;
         Keyboard keyboard = Keyboard.current;
         if (keyboard.escapeKey.wasPressedThisFrame) Cancel();
+        else if (keyboard.eKey.wasPressedThisFrame) Continue();
         else if (keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame)
         {
-            if (playback == Playback.Choose || HasOptionalAction) ChooseOptionalAction();
+            if (CanPredict() || HasOptionalAction) ChooseOptionalAction();
             else Continue();
         }
-        else if (keyboard.eKey.wasPressedThisFrame) Continue();
     }
 
-    private bool HasOptionalAction => lineIndex == dialogue.lines.Length - 1 &&
+    private bool HasOptionalAction => nextLineIndex >= dialogue.lines.Length &&
         !string.IsNullOrWhiteSpace(dialogue.optionalActionLabel) && optionalAction != null;
 
     private DialogueSpeakerSO SpeakerOf(DialogueDataSO.Line line) =>
@@ -116,32 +115,52 @@ public class DialogueController : MonoBehaviour
         return speaker != null && speaker != courierSpeaker;
     }
 
+    private int GetPredictionEnd() =>
+        lineIndex + Mathf.Clamp(dialogue.lines[lineIndex].predictionSkipLines, 0,
+            dialogue.lines.Length - lineIndex - 1);
+
+    private bool CanPredict()
+    {
+        if (!tracksPrediction || showingPrediction || HasOptionalAction ||
+            string.IsNullOrWhiteSpace(dialogue.lines[lineIndex].predictionText))
+            return false;
+
+        int end = GetPredictionEnd();
+        for (int i = lineIndex; i <= end; i++)
+        {
+            if (!IsNpcLine(dialogue.lines[i]) || !courierMemory.HeardOnEarlierMorning(dialogue, i))
+                return false;
+        }
+        return true;
+    }
+
+    private void ShowLine()
+    {
+        showingPrediction = false;
+        nextLineIndex = lineIndex + 1;
+        RefreshLine();
+    }
+
     private void RefreshLine()
     {
-        if (playback == Playback.Choose)
-        {
-            speakerText.text = courierSpeaker.displayName;
-            SetPortrait(courierSpeaker.portrait);
-            bodyText.text = "I bet I know how this conversation goes.";
-            continueText.text = "E  Listen";
-            optionalButton.gameObject.SetActive(true);
-            optionalText.text = "Enter  Predict";
-            return;
-        }
-
         DialogueDataSO.Line line = dialogue.lines[lineIndex];
-        DialogueSpeakerSO speaker = SpeakerOf(line);
-        string speakerName = !string.IsNullOrWhiteSpace(line.speaker) ? line.speaker :
-            speaker != null ? speaker.displayName : "";
-        bool predictingNpc = playback == Playback.Predict && IsNpcLine(line);
-        speakerText.text = predictingNpc ? $"{courierSpeaker.displayName} · predicting {speakerName}" : speakerName;
-        Sprite portrait = predictingNpc ? courierSpeaker.portrait :
-            line.portraitOverride != null ? line.portraitOverride : speaker != null ? speaker.portrait : null;
+        DialogueSpeakerSO speaker = showingPrediction ? courierSpeaker : SpeakerOf(line);
+        speakerText.text = !showingPrediction && !string.IsNullOrWhiteSpace(line.speaker)
+            ? line.speaker : speaker != null ? speaker.displayName : "";
+        Sprite portrait = !showingPrediction && line.portraitOverride != null
+            ? line.portraitOverride : speaker != null ? speaker.portrait : null;
         SetPortrait(portrait, dialogue.hidePortrait);
-        bodyText.text = predictingNpc ? $"“{line.text}”" : line.text;
-        continueText.text = lineIndex == dialogue.lines.Length - 1 ? "E  Close" : "E  Continue";
-        optionalButton.gameObject.SetActive(HasOptionalAction);
-        optionalText.text = "Enter  " + dialogue.optionalActionLabel;
+        bodyText.text = showingPrediction ? line.predictionText : line.text;
+        continueText.text = nextLineIndex >= dialogue.lines.Length ? "E  Close" : "E  Continue";
+        bool canPredict = CanPredict();
+        optionalButton.gameObject.SetActive(canPredict || HasOptionalAction);
+        optionalText.text = canPredict ? "Enter  Predict" : "Enter  " + dialogue.optionalActionLabel;
+    }
+
+    private void RememberCurrentLine()
+    {
+        if (tracksPrediction && !showingPrediction && IsNpcLine(dialogue.lines[lineIndex]))
+            courierMemory.RememberDialogueLine(dialogue, lineIndex);
     }
 
     private void SetPortrait(Sprite portrait, bool hidden = false)
@@ -173,28 +192,25 @@ public class DialogueController : MonoBehaviour
     public void Continue()
     {
         if (!IsOpen) return;
-        if (playback == Playback.Choose)
-        {
-            playback = Playback.Listen;
-            RefreshLine();
-            return;
-        }
+        RememberCurrentLine();
         OnLineAdvanced?.Invoke();
-        if (++lineIndex >= dialogue.lines.Length) Close(true);
-        else RefreshLine();
+        lineIndex = nextLineIndex;
+        if (lineIndex >= dialogue.lines.Length) Close(true);
+        else ShowLine();
     }
 
     public void ChooseOptionalAction()
     {
         if (!IsOpen) return;
-        if (playback == Playback.Choose)
+        if (CanPredict())
         {
-            playback = Playback.Predict;
-            predictionChosenFrame = Time.frameCount;
+            showingPrediction = true;
+            nextLineIndex = GetPredictionEnd() + 1;
             RefreshLine();
             return;
         }
-        if (!HasOptionalAction || Time.frameCount == predictionChosenFrame) return;
+        if (!HasOptionalAction) return;
+        RememberCurrentLine();
         Action action = optionalAction;
         Close(true);
         action.Invoke();
@@ -214,6 +230,7 @@ public class DialogueController : MonoBehaviour
         interactor = null;
         completed = null;
         optionalAction = null;
+        courierMemory = null;
         panel.SetActive(false);
         if (GameManager.Instance != null) GameManager.Instance.ResumeGame();
         else Time.timeScale = 1f;

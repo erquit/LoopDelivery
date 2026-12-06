@@ -19,9 +19,14 @@ MonoBehaviour:
     portraitOverride: {fileID: 0}
     text: Mind the step. The awning came down, and my front oven is gone. Everyone's
       outside, thank goodness.
+    predictionText: Everyone got out? Here's the <b><color=#8A4219>shutoff valve</color></b>,
+      Rosa. I know I should've come sooner. Can I still get your signature?
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: 800589b016bd49243afce7529c4dbd1e, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: That's the replacement shutoff valve, isn't it? A little faster and I could've
-      cut the heat before it caught. I'll sign. Even a bad morning deserves a receipt.
+    text: That's the <b><color=#8A4219>replacement shutoff valve</color></b>, isn't
+      it? A little faster and I could've <b><color=#8A4219>cut the heat before it
+      caught</color></b>. I'll sign. Even a bad morning deserves a receipt.
   optionalActionLabel: 
+  hidePortrait: 0

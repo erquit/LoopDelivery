@@ -17,11 +17,12 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 800589b016bd49243afce7529c4dbd1e, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Wait, how did you know the old valve would stick? Here, pass me the replacement.
-      Now.
+    text: Wait, how did you know the old valve would stick? Here, <b><color=#8A4219>pass
+      me the replacement</color></b>. Now.
   - speakerProfile: {fileID: 11400000, guid: 800589b016bd49243afce7529c4dbd1e, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
     text: There. Hear that? Silence. I never thought I'd be glad an oven went quiet.
       Come back after your shift. Your first roll is on me.
   optionalActionLabel: 
+  hidePortrait: 0

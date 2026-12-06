@@ -1,6 +1,8 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 // Prototype-only scripted event:
@@ -59,7 +61,7 @@ public class PrototypeForcedNightEvent : MonoBehaviour
     [Tooltip("Played right after waking up back at 07:00 inside the Depot.")]
     [SerializeField] private DialogueDataSO wakeUpMonologue;
 
-    private BossNPC[] bosses;
+    private readonly HashSet<BossNPC> bosses = new();
     private bool hasTriggeredNightSkip;
     private bool hasTriggeredMidnightFog;
     private bool isNightActive;
@@ -97,21 +99,31 @@ public class PrototypeForcedNightEvent : MonoBehaviour
 
     private void OnEnable()
     {
-        bosses = FindObjectsByType<BossNPC>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        foreach (BossNPC boss in bosses)
-            boss.OnShiftCompleted += HandleShiftCompleted;
+        SceneManager.sceneLoaded += RegisterBosses;
+        SceneManager.sceneUnloaded += ForgetUnloadedBosses;
+        for (int i = 0; i < SceneManager.sceneCount; i++)
+            RegisterBosses(SceneManager.GetSceneAt(i), LoadSceneMode.Additive);
     }
+
+    private void RegisterBosses(Scene scene, LoadSceneMode mode)
+    {
+        if (!scene.isLoaded) return;
+        foreach (GameObject root in scene.GetRootGameObjects())
+            foreach (BossNPC boss in root.GetComponentsInChildren<BossNPC>(true))
+                if (bosses.Add(boss))
+                    boss.OnShiftCompleted += HandleShiftCompleted;
+    }
+
+    private void ForgetUnloadedBosses(Scene scene) => bosses.RemoveWhere(boss => boss == null);
 
     private void OnDisable()
     {
-        if (bosses != null)
-        {
-            foreach (BossNPC boss in bosses)
-            {
-                if (boss != null)
-                    boss.OnShiftCompleted -= HandleShiftCompleted;
-            }
-        }
+        SceneManager.sceneLoaded -= RegisterBosses;
+        SceneManager.sceneUnloaded -= ForgetUnloadedBosses;
+        foreach (BossNPC boss in bosses)
+            if (boss != null)
+                boss.OnShiftCompleted -= HandleShiftCompleted;
+        bosses.Clear();
     }
 
     private void OnDestroy()
@@ -161,11 +173,12 @@ public class PrototypeForcedNightEvent : MonoBehaviour
 
     private void HandleShiftCompleted(GameObject interactor)
     {
-        if (hasTriggeredNightSkip || interactor == null) return;
-        if (GlobalClockManager.Instance == null) return;
+        if (hasTriggeredNightSkip || interactor == null || GameManager.isResetting) return;
+        GlobalClockManager clock = GlobalClockManager.Instance;
+        if (clock == null) return;
 
         uint targetSeconds = targetHour * 3600 + targetMinute * 60;
-        if (GlobalClockManager.Instance.GetCurrentGameTimeInSeconds() >= targetSeconds)
+        if (clock.GetCurrentGameTimeInSeconds() >= targetSeconds || targetSeconds > clock.gameClockEndHour * 3600)
             return;
 
         hasTriggeredNightSkip = true;
@@ -186,6 +199,8 @@ public class PrototypeForcedNightEvent : MonoBehaviour
         if (GlobalClockManager.Instance.GetCurrentGameTimeInSeconds() >= targetSeconds)
             yield break;
 
+        IsSequenceActive = true;
+        Time.timeScale = 0f;
         PlayerInput playerInput = interactor != null ? interactor.GetComponent<PlayerInput>() : null;
         bool reenableInput = playerInput != null && playerInput.enabled;
         if (reenableInput)
@@ -202,12 +217,39 @@ public class PrototypeForcedNightEvent : MonoBehaviour
         if (fader != null)
             yield return fader.FadeOut(fadeOutDuration);
 
-        // 1. Advance clock to 23:00 (skipping any earlier prototype reset timers) and schedule midnight fog.
-        GlobalClockManager.Instance.TryAdvanceTo(targetSeconds, skipIntermediateEvents: true);
-        GlobalClockManager.Instance.StartClock();
-        GlobalClockManager.Instance.SubscribeToGameTime(new GameTime(24, 0, 0), TriggerMidnightFogSequence);
+        // The jump bypasses the morning recap and other intermediate clock events.
+        GlobalClockManager clock = GlobalClockManager.Instance;
+        clock.TryAdvanceTo(targetSeconds, skipIntermediateEvents: true);
 
-        // 2. Teleport player outside the Depot and snap camera.
+        PostOffice postOffice = FindFirstObjectByType<PostOffice>();
+        if (postOffice != null)
+            yield return postOffice.CloseForTheNight();
+        else
+            MoveOutsideLegacyDepot(interactor, rb);
+
+        if (hideDaytimeNpcsAtNight)
+            HideDaytimeNpcs();
+        if (nightStrangerObject != null)
+            nightStrangerObject.SetActive(true);
+
+        ShowNightOverlay();
+        isNightActive = true;
+
+        if (holdBlackDuration > 0f)
+            yield return new WaitForSecondsRealtime(holdBlackDuration);
+        if (fader != null)
+            yield return fader.FadeIn(fadeInDuration);
+
+        if (reenableInput && playerInput != null)
+            playerInput.enabled = true;
+        clock.StartClock();
+        Time.timeScale = 1f;
+        IsSequenceActive = false;
+        Debug.Log($"ForcedNightPrototypeEvent: skipped to {targetHour:D2}:{targetMinute:D2}, teleported outside depot, and enabled night atmosphere.");
+    }
+
+    private void MoveOutsideLegacyDepot(GameObject interactor, Rigidbody2D rb)
+    {
         DepotDoor depotDoor = FindFirstObjectByType<DepotDoor>();
         Vector2 outsidePos = depotDoor != null ? depotDoor.OutsideWorldPosition : fallbackOutsidePosition;
 
@@ -224,27 +266,6 @@ public class PrototypeForcedNightEvent : MonoBehaviour
         CameraFollow2D cam = FindFirstObjectByType<CameraFollow2D>();
         if (cam != null)
             cam.SnapToTarget();
-
-        // 3. Hide all daytime NPCs and reveal the mysterious night stranger outside the Depot.
-        if (hideDaytimeNpcsAtNight)
-            HideDaytimeNpcs();
-        if (nightStrangerObject != null)
-            nightStrangerObject.SetActive(true);
-
-        // 4. Darken the world with a nighttime atmosphere overlay (below all HUD canvases).
-        ShowNightOverlay();
-        isNightActive = true;
-
-        if (holdBlackDuration > 0f)
-            yield return new WaitForSecondsRealtime(holdBlackDuration);
-
-        if (fader != null)
-            yield return fader.FadeIn(fadeInDuration);
-
-        if (reenableInput && playerInput != null)
-            playerInput.enabled = true;
-
-        Debug.Log($"ForcedNightPrototypeEvent: skipped to {targetHour:D2}:{targetMinute:D2}, teleported outside depot, and enabled night atmosphere.");
     }
 
     private void TriggerMidnightFogSequence()

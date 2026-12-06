@@ -18,5 +18,6 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: Sorry, you missed the lift. The plate's facing away now. Catch it tomorrow
-      between ten and 10:35.
+      <b><color=#8A4219>between ten and 10:35</color></b>.
   optionalActionLabel: 
+  hidePortrait: 0

@@ -13,8 +13,6 @@ public class PlayerLoopReset : MonoBehaviour
 
     public void ResetForNewLoop(Vector2 spawnPos)
     {
-        if (GetComponent<PlayerController>() is PlayerController controller)
-            controller.DismountBike();
         if (parcelInventory != null) parcelInventory.ResetInventory();
         TeleportForSceneTransition(spawnPos);
     }

@@ -18,6 +18,9 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: If you're here for Lost & Found, I'll need the owner's name.
+    predictionText: I know. You'll need the name and a description for the slip.
+      Here goes.
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
@@ -25,10 +28,12 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 186590135acdfa04bbc8580419f21d4f, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Blue deck, three scratches, crooked sun. Nico asked me to ride it back
-      to him.
+    text: <b><color=#8A4219>Blue deck, three scratches, crooked sun</color></b>.
+      Nico asked me to ride it back to him.
   - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Yes, that's the one. Ride it over if you're heading his way.
+    text: Yes, that's the one. Ride it over if you're heading his way. <b><color=#8A4219>Space</color></b>
+      puts you on or off the board.
   optionalActionLabel: Borrow the board
+  hidePortrait: 0

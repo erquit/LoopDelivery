@@ -18,9 +18,13 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: Looking for the old names? Hang about until the barge ties up.
+    predictionText: 'Let me guess: <b><color=#8A4219>10:00 to 10:35</color></b>,
+      while you unload and the plate''s facing me. I''ll be here.'
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: 5f7104cfd0cd8024595211e267f919f6, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Ten sharp. The plate swings this way when we unload. You've got until 10:35
-      to read it.
+    text: <b><color=#8A4219>Ten sharp</color></b>. The plate swings this way when
+      we unload. You've got <b><color=#8A4219>until 10:35</color></b> to read it.
   optionalActionLabel: 
+  hidePortrait: 0

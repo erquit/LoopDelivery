@@ -18,9 +18,14 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: There, watch the crate turn. You can still read the old name.
+    predictionText: 'I remember: <b><color=#8A4219>Meridian House</color></b>, with
+      a sun over three waves. Here, I''ve got it in my notebook.'
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: 5f7104cfd0cd8024595211e267f919f6, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Meridian House. See the sun over the three waves? Draw it quick. It's facing
-      the far bank on the way back.
+    text: <b><color=#8A4219>Meridian House</color></b>. See the <b><color=#8A4219>sun
+      over the three waves</color></b>? Draw it quick. It's facing the far bank on
+      the way back.
   optionalActionLabel: 
+  hidePortrait: 0

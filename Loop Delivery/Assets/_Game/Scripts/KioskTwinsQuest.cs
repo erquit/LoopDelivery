@@ -60,7 +60,7 @@ public sealed class KioskTwinsQuest : MonoBehaviour
                 : "Still frozen! Tell Ada I wasn't staring at her stall. I was staring at the gelato.";
             bool lastLeg = isAda ? gelatoDelivered : espressoDelivered;
             if (lastLeg)
-                thanks += "\n\nHere's our napkin sketch. Look for that sun-and-waves mark at the canal crane at 10:00.";
+                thanks += "\n\nHere's our napkin sketch. Look for that sun-and-waves mark at the <b>canal crane at 10:00</b>.";
             Say(isAda, thanks, courier, () => Deliver(incoming, courier));
         }
         else if (carried == outgoing)
@@ -69,7 +69,7 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         }
         else if (Completed)
         {
-            Say(isAda, "Thanks for crossing the square for us. The canal crew lifts that marked load at 10:00.", courier);
+            Say(isAda, "Thanks for crossing the square for us. The canal crew lifts that marked load at <b>10:00</b>.", courier);
         }
         else if (parcels.DeliveryCount == 0)
         {
@@ -82,8 +82,8 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         }
         else
         {
-            string offer = isAda ? "Lemon gelato for Teo. He's across the fountain at the espresso kiosk."
-                : "My sister Ada never leaves her gelato stand. Would you run this espresso across to her?";
+            string offer = isAda ? "<b>Lemon gelato for Teo</b>. He's across the fountain at the espresso kiosk."
+                : "My sister Ada never leaves her gelato stand. Would you run <b>this espresso across to her</b>?";
             if (expired == outgoing)
                 offer = isAda ? "I scooped a fresh one. Let's give it another try."
                     : "I pulled a fresh espresso. Let's give it another try.";

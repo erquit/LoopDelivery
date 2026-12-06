@@ -81,8 +81,12 @@ public sealed class PostOffice : MonoBehaviour, IInteractable
         if (fade)
             yield return fader.FadeOut();
 
-        yield return SceneManager.LoadSceneAsync(RoomPath, LoadSceneMode.Additive);
         Scene interior = SceneManager.GetSceneByPath(RoomPath);
+        if (!interior.isLoaded)
+        {
+            yield return SceneManager.LoadSceneAsync(RoomPath, LoadSceneMode.Additive);
+            interior = SceneManager.GetSceneByPath(RoomPath);
+        }
         room = FindRoom(interior);
 
         if (room != null)
@@ -120,18 +124,31 @@ public sealed class PostOffice : MonoBehaviour, IInteractable
         if (fader != null)
             yield return fader.FadeOut();
 
-        Scene interior = room.gameObject.scene;
-        room = null;
-        RestoreStreetCamera();
-        MoveCourier(streetArrival.position);
-        if (townMap != null) townMap.SetActive(true);
-        yield return SceneManager.UnloadSceneAsync(interior);
+        yield return ReturnToStreet();
 
         if (fader != null)
             yield return fader.FadeIn();
         if (resumeClock) GlobalClockManager.Instance.StartClock();
         Time.timeScale = 1f;
         transitioning = false;
+    }
+
+    internal IEnumerator CloseForTheNight()
+    {
+        // The night sequence owns the fade and restarts the clock after the jump.
+        if (room != null)
+            yield return ReturnToStreet();
+        enabled = false;
+    }
+
+    private IEnumerator ReturnToStreet()
+    {
+        Scene interior = room.gameObject.scene;
+        room = null;
+        RestoreStreetCamera();
+        MoveCourier(streetArrival.position);
+        if (townMap != null) townMap.SetActive(true);
+        yield return SceneManager.UnloadSceneAsync(interior);
     }
 
     internal void RestoreStreetCamera()

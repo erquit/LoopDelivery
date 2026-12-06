@@ -18,9 +18,13 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: If you're here for Lost & Found, I'll need the owner's name.
+    predictionText: A name and <b><color=#8A4219>a description</color></b>. Got it.
+      I'll find out whose board this is.
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: dec08d56d651057429dffeda5f681bc3, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: And a description, please. That board's been here a week. Bring me
-      a proper claim with tomorrow's dispatch and I'll sign it out.
+    text: And <b><color=#8A4219>a description</color></b>, please. Bring me those
+      details and I'll sign it out.
   optionalActionLabel: 
+  hidePortrait: 0

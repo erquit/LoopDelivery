@@ -25,7 +25,7 @@ public sealed class LostAndFound : MonoBehaviour, IInteractable
             dialogue.TryStart(borrowBoard, courier, onOptionalAction: () =>
             {
                 playerMemory.BorrowBoard();
-                if (courier.TryGetComponent(out PlayerController movement)) movement.DismountBike();
+                if (courier.TryGetComponent(out PlayerController movement)) movement.PrepareBorrowedSkateboard();
                 UpdateDisplay();
             });
         else

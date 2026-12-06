@@ -18,9 +18,13 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: Did they send you about my house number?
+    predictionText: I'm here about an old address. You'd tell me to try the canal
+      where the old house names are.
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: f939b9b51e793164987362c0b778195f, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
     text: A knock already? If you're looking for an address, try the old names at
       the canal. Houses used to have names before they gave us numbers.
   optionalActionLabel: 
+  hidePortrait: 0

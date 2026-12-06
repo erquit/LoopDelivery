@@ -35,6 +35,8 @@ public class PlayerController : MonoBehaviour
     private CourierMemory memory;
 
     [SerializeField] private bool _isOnBike = false;
+    private bool _isOnSkateboard;
+    private bool bikePickedUpLast;
 
     [SerializeField] private bool _hasBike = false;
     public bool HasBike => _hasBike;
@@ -46,12 +48,33 @@ public class PlayerController : MonoBehaviour
     {
         if (_hasBike) return;
         _hasBike = true;
+        bikePickedUpLast = true;
+        DismountTransport();
         OnBikeUnlocked?.Invoke();
     }
 
-    public void DismountBike()
+    public void PrepareBorrowedSkateboard()
+    {
+        bikePickedUpLast = false;
+        DismountTransport();
+    }
+
+    public void PutAwaySkateboard()
+    {
+        if (_isOnSkateboard) DismountTransport();
+    }
+
+    public void ResetTransportForMorning()
+    {
+        _hasBike = false;
+        bikePickedUpLast = false;
+        DismountTransport();
+    }
+
+    private void DismountTransport()
     {
         _isOnBike = false;
+        _isOnSkateboard = false;
         _movement = Vector2.zero;
         if (_animator != null)
         {
@@ -84,10 +107,23 @@ public class PlayerController : MonoBehaviour
 
     private void OnToggleBike(InputValue value)
     {
-        if (!_hasBike || memory != null && memory.HasBoard) return;
-        _isOnBike = !_isOnBike;
+        if (Time.timeScale <= 0f || GameManager.isResetting) return;
+
+        // Space toggles the most recently collected ride when the courier has both.
+        if (memory != null && memory.HasBoard && (!_hasBike || !bikePickedUpLast))
+        {
+            _isOnSkateboard = !_isOnSkateboard;
+            _isOnBike = false;
+        }
+        else if (_hasBike)
+        {
+            _isOnBike = !_isOnBike;
+            _isOnSkateboard = false;
+        }
+        else return;
+
         _animator.SetBool(OnBike, _isOnBike);
-        OnBikeToggled?.Invoke(_isOnBike);
+        OnBikeToggled?.Invoke(_isOnBike || _isOnSkateboard);
     }
 
     private void Update()
@@ -109,7 +145,9 @@ public class PlayerController : MonoBehaviour
     private void FixedUpdate()
     {
         float speed = _isOnBike ? bikeSpeed :
-            memory != null && memory.HasBoard ? walkingSpeed * skateboardSpeedMultiplier : walkingSpeed;
+            _isOnSkateboard && memory != null && memory.HasBoard
+                ? walkingSpeed * skateboardSpeedMultiplier
+                : walkingSpeed;
         float ds = speed * Time.fixedDeltaTime;
         _rb.MovePosition(_rb.position + ds * Vector2.ClampMagnitude(_movement, 1));
     }
@@ -117,7 +155,7 @@ public class PlayerController : MonoBehaviour
     private void LateUpdate()
     {
         if (skateboardVisual != null)
-            skateboardVisual.enabled = !_isOnBike && memory != null && memory.HasBoard;
+            skateboardVisual.enabled = _isOnSkateboard && memory != null && memory.HasBoard;
 
         if (fourDirectionAnimation)
         {

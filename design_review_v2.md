@@ -2,7 +2,7 @@
 
 **Oakhaven, Central Town & Depot · Proposed playable slice · 4 December 2026**
 
-This proposal predates the current morning slice. The [playable scope and controls](Loop%20Delivery/README.md#district-1-morning) describe the implemented clock, parcel manifest, and full-line predictions.
+This proposal predates the current morning slice. The [playable scope and controls](Loop%20Delivery/README.md#district-1-morning) describe the implemented clock, parcel manifest, and dialogue shortcuts.
 
 Give the player one morning they wish they could do over. On foot, they hear the oven bell a few steps from the Bakery and see the baker carry out a blackened tray. Tomorrow they can arrive with the thermometer while the bread is still in the oven. One of those loaves has Grandpa’s name on it. Delivering it is how a courier who started on foot ends up carrying printer’s paper across town by bicycle.
 

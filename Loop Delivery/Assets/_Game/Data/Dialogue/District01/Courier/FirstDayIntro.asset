@@ -26,7 +26,7 @@ MonoBehaviour:
   - speakerProfile: {fileID: 0}
     speaker: Courier
     portraitOverride: {fileID: 0}
-    text: Better go talk to the boss over at the counter before he gets mad at me
-      for being late.
+    text: Better go <b><color=#8A4219>talk to the boss</color></b> over at the counter
+      before he gets mad at me for being late.
   optionalActionLabel: 
   hidePortrait: 1

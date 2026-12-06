@@ -18,9 +18,13 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: Beppe said his new courier might have something for my front window.
+    predictionText: The maps for your window, right? Maybe the pigeon will notice
+      when the north one goes up the right way.
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: a6cf6bb3e892dd9489aead55ceed9251, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
     text: They finally sent the maps. I put the north one upside down in the window
       last week. Nobody noticed except a pigeon.
   optionalActionLabel: 
+  hidePortrait: 0

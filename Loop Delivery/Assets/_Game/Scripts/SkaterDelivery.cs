@@ -31,6 +31,7 @@ public sealed class SkaterDelivery : MonoBehaviour, IInteractable
     private void ReturnBoard(GameObject courier, CourierMemory memory)
     {
         memory.ReturnBoard();
+        if (courier.TryGetComponent(out PlayerController movement)) movement.PutAwaySkateboard();
         dialogue.TryStart(boardReturned, courier);
     }
 }

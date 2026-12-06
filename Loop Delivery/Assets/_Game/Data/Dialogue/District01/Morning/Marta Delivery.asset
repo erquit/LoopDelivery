@@ -17,10 +17,15 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 675d923616f01fc40ad34071ef04ce37, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: If that's the part from Beppe, you've caught me in the middle of a date-stamp emergency.
+    text: If that's the part from Beppe, you've caught me in the middle of a date-stamp
+      emergency.
+    predictionText: The new date wheel. It's still December fifth, and those thirty-seven
+      forms can stay between us.
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: 675d923616f01fc40ad34071ef04ce37, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
     text: The date wheel! I've stamped December sixth on thirty-seven forms. Today's
       December fifth. Give me the package and we'll never speak of this.
   optionalActionLabel: 
+  hidePortrait: 0

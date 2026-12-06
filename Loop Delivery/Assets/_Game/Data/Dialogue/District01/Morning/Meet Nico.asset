@@ -17,11 +17,17 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 55a8e8bdba9fa404cb1c63240f585ec2, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: You came from Beppe's? Did you see a blue board with a crooked sun sticker?
+    text: You came from Beppe's? Did you see a <b><color=#8A4219>blue board with
+      a crooked sun sticker</color></b>?
+    predictionText: You're looking for the <b><color=#8A4219>blue board with the
+      crooked sun and three scratches</color></b>. Beppe's got it in Lost & Found.
+      You said I could ride it over, right?
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: 55a8e8bdba9fa404cb1c63240f585ec2, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Three scratches by the tail, too. It should be in Lost & Found.
-      I keep meaning to get it. If you see it, you can ride it over. It pulls a little
-      left.
+    text: <b><color=#8A4219>Three scratches by the tail</color></b>, too. It should
+      be in <b><color=#8A4219>Lost & Found</color></b>. I keep meaning to get it.
+      If you see it, you can ride it over. It pulls a little left.
   optionalActionLabel: 
+  hidePortrait: 0

@@ -69,10 +69,9 @@ public class GameManager : MonoBehaviour
         if (player != null && player.TryGetComponent(out ParcelInventory inventory))
             inventory.ResetInventory();
         if (player != null && player.TryGetComponent(out CourierMemory memory))
-        {
             memory.BeginNewMorning();
-            if (player.TryGetComponent(out PlayerController movement)) movement.DismountBike();
-        }
+        if (player != null && player.TryGetComponent(out PlayerController movement))
+            movement.ResetTransportForMorning();
 
         // The camera survives the scene. The next post office needs the street settings to exit correctly.
         var postOffice = FindFirstObjectByType<PostOffice>();

@@ -17,10 +17,11 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 186590135acdfa04bbc8580419f21d4f, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: "Same sun. Same three waves. Simo's plate said \u2018Meridian House\u2019.
-      That's where this was headed."
+    text: "Same sun. Same three waves. Simo's plate said \u2018<b><color=#8A4219>Meridian
+      House</color></b>\u2019. That's where this was headed."
   - speakerProfile: {fileID: 11400000, guid: 186590135acdfa04bbc8580419f21d4f, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
     text: There. One blank filled in. Now whose door do I knock on?
   optionalActionLabel: 
+  hidePortrait: 0
