@@ -80,7 +80,7 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         }
         else if (parcels.DeliveryCount == 0)
         {
-            Say(isAda, "You're Beppe's new courier, right? Make a postal delivery first, then come see me. I have a tiny favour.", courier,
+            Say(isAda, "You're Beppe's new courier, right? Make your deliveries first, then come see me. I have a tiny favour.", courier,
                 () => TaskManager.EnsureInstance().AddOrUpdateTask("kiosk_favors",
                     "Help Ada & Teo in Central Plaza",
                     "Make at least 1 postal delivery, then talk to Ada or Teo at the plaza kiosks."));
@@ -96,7 +96,7 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         else
         {
             string offer = isAda ? "<b>Lemon gelato for Teo</b>. He's across the fountain at the espresso kiosk."
-                : "My sister Ada never leaves her gelato stand. Would you run <b>this espresso across to her</b>?";
+                : "My sister Ada never leaves her gelato stand. Would you deliver <b>this espresso to her</b>?";
             if (expired == outgoing)
                 offer = isAda ? "I scooped a fresh one. Let's give it another try."
                     : "I pulled a fresh espresso. Let's give it another try.";

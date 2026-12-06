@@ -27,6 +27,16 @@
                     "priority": 0
                 },
                 {
+                    "name": "ToggleSkateboard",
+                    "type": "Button",
+                    "id": "5c8e3d91-4a7b-4f12-9b63-2e7f1c8a9d04",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
                     "name": "Interact",
                     "type": "Button",
                     "id": "97a86779-f91d-4967-9f0c-215567fd2ba3",
@@ -101,6 +111,17 @@
                     "processors": "",
                     "groups": "",
                     "action": "ToggleBike",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "3f9a6b24-8d15-4c7e-a209-6e4b1d8f3c52",
+                    "path": "<Keyboard>/c",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "ToggleSkateboard",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },

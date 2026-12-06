@@ -140,6 +140,8 @@ public sealed class PostOffice : MonoBehaviour, IInteractable
         // The night sequence owns the fade and restarts the clock after the jump.
         if (room != null)
             yield return ReturnToStreet();
+        else if (courier != null && streetArrival != null)
+            MoveCourier(streetArrival.position);
         enabled = false;
     }
 

@@ -17,7 +17,7 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 5f7104cfd0cd8024595211e267f919f6, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Quiet morning down by the canal. I'm waiting on the supply barge — it's
+    text: Quiet morning down by the canal. I'm waiting on the supply barge, it's
       carrying an old marked crate that might interest a courier.
     predictionText: 'Let me guess: the barge docks from <b><color=#8A4219>10:00 to
       10:35</color></b>, and that''s when I can read the address on the crate.'

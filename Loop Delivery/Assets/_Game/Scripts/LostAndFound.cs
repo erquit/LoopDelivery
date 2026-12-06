@@ -30,7 +30,7 @@ public sealed class LostAndFound : MonoBehaviour, IInteractable
                 tasks.CompleteTask("borrow_skate", notify: true);
                 tasks.AddOrUpdateTask("return_skate",
                     "Return skateboard to Nico",
-                    "Ride Nico's board back to him by the plaza bench (press Space to hop on/off).");
+                    "Ride Nico's board back to him by the plaza bench (press C to hop on/off).");
                 UpdateDisplay();
             });
         else

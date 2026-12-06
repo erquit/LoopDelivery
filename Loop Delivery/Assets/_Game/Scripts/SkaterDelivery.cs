@@ -8,6 +8,16 @@ public sealed class SkaterDelivery : MonoBehaviour, IInteractable
     [SerializeField] private DialogueDataSO receipt;
     [SerializeField] private DialogueDataSO offerReturn;
     [SerializeField] private DialogueDataSO boardReturned;
+    [SerializeField] private DialogueDataSO afterBoardReturned;
+    [SerializeField] private NotebookEntryDataSO boardDescriptionClue;
+
+    private DialogueDataSO runtimeAfterBoardReturned;
+
+    private void OnDestroy()
+    {
+        if (runtimeAfterBoardReturned != null)
+            Destroy(runtimeAfterBoardReturned);
+    }
 
     public void Interact(GameObject courier)
     {
@@ -18,19 +28,46 @@ public sealed class SkaterDelivery : MonoBehaviour, IInteractable
 
         if (bag.HasDeliveryFor(deliveryAddress))
         {
-            if (dialogue.TryStart(receipt, courier, () => OnBoardDescribed(memory),
+            DialogueDataSO deliveryDialogue = memory.BoardReturnedToday
+                ? GetAfterBoardReturnedDialogue()
+                : receipt;
+            if (dialogue.TryStart(deliveryDialogue, courier, () => OnBoardDescribed(courier, memory),
                 memory.HasBoard ? () => ReturnBoard(courier, memory) : null))
                 bag.DeliverTo(deliveryAddress);
         }
         else if (memory.HasBoard)
             dialogue.TryStart(offerReturn, courier, onOptionalAction: () => ReturnBoard(courier, memory));
+        else if (memory.BoardReturnedToday)
+            dialogue.TryStart(GetAfterBoardReturnedDialogue(), courier);
         else
-            dialogue.TryStart(introduction, courier, () => OnBoardDescribed(memory));
+            dialogue.TryStart(introduction, courier, () => OnBoardDescribed(courier, memory));
     }
 
-    private static void OnBoardDescribed(CourierMemory memory)
+    private DialogueDataSO GetAfterBoardReturnedDialogue()
+    {
+        if (afterBoardReturned != null) return afterBoardReturned;
+        if (runtimeAfterBoardReturned == null)
+        {
+            runtimeAfterBoardReturned = ScriptableObject.CreateInstance<DialogueDataSO>();
+            DialogueSpeakerSO speaker = boardReturned != null ? boardReturned.defaultSpeaker : null;
+            runtimeAfterBoardReturned.defaultSpeaker = speaker;
+            runtimeAfterBoardReturned.lines = new[]
+            {
+                new DialogueDataSO.Line
+                {
+                    speakerProfile = speaker,
+                    text = "Thanks again for bringing my skate back! Feels good having it with me again. Good luck with the rest of your route!"
+                }
+            };
+        }
+        return runtimeAfterBoardReturned;
+    }
+
+    private void OnBoardDescribed(GameObject courier, CourierMemory memory)
     {
         memory.LearnBoardDescription();
+        if (boardDescriptionClue != null && courier != null && courier.TryGetComponent(out ClueInventory notebook))
+            notebook.Discover(boardDescriptionClue);
         if (!memory.HasBoard && !memory.BoardReturnedToday)
         {
             TaskManager.EnsureInstance().AddOrUpdateTask("borrow_skate",

@@ -3672,6 +3672,8 @@ MonoBehaviour:
   receipt: {fileID: 11400000, guid: bb064463e98f9564587ea8e92683280f, type: 2}
   offerReturn: {fileID: 11400000, guid: 8114d38af39ed654493c4b56b8eb9ead, type: 2}
   boardReturned: {fileID: 11400000, guid: fa6e5624f7624b947845f55478b65013, type: 2}
+  afterBoardReturned: {fileID: 11400000, guid: c6a2e9417d5b4831a0f3e2d9b8c7a654, type: 2}
+  boardDescriptionClue: {fileID: 11400000, guid: e4f7b2a91c3d48e6a50f9b2c8d1e7a34, type: 2}
 --- !u!114 &726823853
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5270,6 +5272,116 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
   m_PrefabInstance: {fileID: 1414395023}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1964038001
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1478059288}
+    m_Modifications:
+    - target: {fileID: 3695908514193432023, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_text
+      value: "Description of the skate (Lost & Found)\nBlue deck \xB7 3 scratches \xB7 crooked sun"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0.24
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 230
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 96
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8435775055722244490, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: m_Name
+      value: Nico Skateboard Description
+      objectReference: {fileID: 0}
+    - target: {fileID: 8510456977659778597, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+      propertyPath: clue
+      value: 
+      objectReference: {fileID: 11400000, guid: e4f7b2a91c3d48e6a50f9b2c8d1e7a34, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+--- !u!224 &1964038002 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 6573051772818306736, guid: 3759af6813b512d4fb4a75dd8f9f17ab, type: 3}
+  m_PrefabInstance: {fileID: 1964038001}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1446315023
 GameObject:
   m_ObjectHideFlags: 0
@@ -5838,6 +5950,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8378706887467908624, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
       insertIndex: -1
       addedObject: {fileID: 886279373}
+    - targetCorrespondingSourceObject: {fileID: 8378706887467908624, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1964038002}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 93ff946f89862894fafdec7325db0a79, type: 3}
 --- !u!224 &1478059288 stripped

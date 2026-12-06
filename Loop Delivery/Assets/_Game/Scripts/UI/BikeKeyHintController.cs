@@ -3,9 +3,11 @@ using UnityEngine;
 public sealed class BikeKeyHintController : MonoBehaviour
 {
     [SerializeField] private GameObject bikeKeyHint;
+    [SerializeField] private GameObject skateKeyHint;
 
     private PlayerController player;
-    private bool lastVisible;
+    private bool lastBikeVisible;
+    private bool lastSkateVisible;
 
     private void Awake()
     {
@@ -15,13 +17,22 @@ public sealed class BikeKeyHintController : MonoBehaviour
             if (child != null) bikeKeyHint = child.gameObject;
         }
 
+        if (skateKeyHint == null)
+        {
+            Transform child = transform.Find("SkateKeyHint");
+            if (child != null) skateKeyHint = child.gameObject;
+        }
+
         if (bikeKeyHint != null)
             bikeKeyHint.SetActive(false);
+
+        if (skateKeyHint != null)
+            skateKeyHint.SetActive(false);
     }
 
     private void LateUpdate()
     {
-        if (bikeKeyHint == null) return;
+        if (bikeKeyHint == null && skateKeyHint == null) return;
 
         if (player == null || !player.gameObject.activeInHierarchy)
         {
@@ -30,11 +41,24 @@ public sealed class BikeKeyHintController : MonoBehaviour
                 player = playerObj.GetComponent<PlayerController>();
         }
 
-        bool visible = player != null && player.HasBike;
-        if (visible != lastVisible || bikeKeyHint.activeSelf != visible)
+        if (bikeKeyHint != null)
         {
-            lastVisible = visible;
-            bikeKeyHint.SetActive(visible);
+            bool bikeVisible = player != null && player.HasBike;
+            if (bikeVisible != lastBikeVisible || bikeKeyHint.activeSelf != bikeVisible)
+            {
+                lastBikeVisible = bikeVisible;
+                bikeKeyHint.SetActive(bikeVisible);
+            }
+        }
+
+        if (skateKeyHint != null)
+        {
+            bool skateVisible = player != null && player.HasSkateboard;
+            if (skateVisible != lastSkateVisible || skateKeyHint.activeSelf != skateVisible)
+            {
+                lastSkateVisible = skateVisible;
+                skateKeyHint.SetActive(skateVisible);
+            }
         }
     }
 }

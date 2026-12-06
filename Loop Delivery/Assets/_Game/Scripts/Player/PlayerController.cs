@@ -40,7 +40,6 @@ public class PlayerController : MonoBehaviour
 
     [SerializeField] private bool _isOnBike = false;
     private bool _isOnSkateboard;
-    private bool bikePickedUpLast;
     private float skateCycleTime;
     private bool wasMovingOnSkateboard;
     private const float SkatePushDuration = 0.26f;
@@ -48,6 +47,7 @@ public class PlayerController : MonoBehaviour
 
     [SerializeField] private bool _hasBike = false;
     public bool HasBike => _hasBike;
+    public bool HasSkateboard => memory != null && memory.HasBoard;
 
     public event Action OnBikeUnlocked;
     public event Action<bool> OnBikeToggled;
@@ -56,14 +56,12 @@ public class PlayerController : MonoBehaviour
     {
         if (_hasBike) return;
         _hasBike = true;
-        bikePickedUpLast = true;
         DismountTransport();
         OnBikeUnlocked?.Invoke();
     }
 
     public void PrepareBorrowedSkateboard()
     {
-        bikePickedUpLast = false;
         DismountTransport();
     }
 
@@ -75,7 +73,6 @@ public class PlayerController : MonoBehaviour
     public void ResetTransportForMorning()
     {
         _hasBike = false;
-        bikePickedUpLast = false;
         DismountTransport();
     }
 
@@ -121,20 +118,21 @@ public class PlayerController : MonoBehaviour
 
     private void OnToggleBike(InputValue value)
     {
-        if (Time.timeScale <= 0f || GameManager.isResetting) return;
+        if (Time.timeScale <= 0f || GameManager.isResetting || !_hasBike) return;
 
-        // Space toggles the most recently collected ride when the courier has both.
-        if (memory != null && memory.HasBoard && (!_hasBike || !bikePickedUpLast))
-        {
-            _isOnSkateboard = !_isOnSkateboard;
-            _isOnBike = false;
-        }
-        else if (_hasBike)
-        {
-            _isOnBike = !_isOnBike;
-            _isOnSkateboard = false;
-        }
-        else return;
+        _isOnBike = !_isOnBike;
+        if (_isOnBike) _isOnSkateboard = false;
+
+        _animator.SetBool(OnBike, _isOnBike);
+        OnBikeToggled?.Invoke(_isOnBike || _isOnSkateboard);
+    }
+
+    private void OnToggleSkateboard(InputValue value)
+    {
+        if (Time.timeScale <= 0f || GameManager.isResetting || !HasSkateboard) return;
+
+        _isOnSkateboard = !_isOnSkateboard;
+        if (_isOnSkateboard) _isOnBike = false;
 
         _animator.SetBool(OnBike, _isOnBike);
         OnBikeToggled?.Invoke(_isOnBike || _isOnSkateboard);

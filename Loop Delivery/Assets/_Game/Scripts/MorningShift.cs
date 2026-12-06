@@ -49,7 +49,12 @@ public sealed class MorningShift : MonoBehaviour
     private void EndMorning()
     {
         clock.StopClock(false);
-        // A finished route can still be signed off at the post office after closing.
+
+        PrototypeForcedNightEvent nightEvent = FindFirstObjectByType<PrototypeForcedNightEvent>();
+        if (nightEvent != null && parcels != null && nightEvent.TriggerNightSkip(parcels.gameObject))
+            return;
+
+        // Fallback recap only when no night event is present in the scene.
         if (parcels.HasMorningDispatch && parcels.AllDelivered) return;
 
         ended = true;

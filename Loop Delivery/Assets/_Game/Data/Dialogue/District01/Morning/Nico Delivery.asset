@@ -26,7 +26,7 @@ MonoBehaviour:
     speaker: 
     portraitOverride: {fileID: 0}
     text: <b><color=#8A4219>Blue deck, three scratches by the tail, crooked sun sticker</color></b>.
-      Beppe's got it in <b><color=#8A4219>Lost & Found</color></b>. I haven't been
-      to pick it up. If he lets you, ride it here. It pulls a little left.
+      Beppe's got it in <b><color=#8A4219>Lost & Found</color></b>. I haven't gone
+      by to pick it up yet. If he lets you, ride it here. It pulls a little left.
   optionalActionLabel: Return the board
   hidePortrait: 0

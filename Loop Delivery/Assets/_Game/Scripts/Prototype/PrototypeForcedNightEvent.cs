@@ -171,18 +171,21 @@ public class PrototypeForcedNightEvent : MonoBehaviour
         }
     }
 
-    private void HandleShiftCompleted(GameObject interactor)
+    private void HandleShiftCompleted(GameObject interactor) => TriggerNightSkip(interactor);
+
+    public bool TriggerNightSkip(GameObject interactor)
     {
-        if (hasTriggeredNightSkip || interactor == null || GameManager.isResetting) return;
+        if (hasTriggeredNightSkip || interactor == null || GameManager.isResetting) return false;
         GlobalClockManager clock = GlobalClockManager.Instance;
-        if (clock == null) return;
+        if (clock == null) return false;
 
         uint targetSeconds = targetHour * 3600 + targetMinute * 60;
         if (clock.GetCurrentGameTimeInSeconds() >= targetSeconds || targetSeconds > clock.gameClockEndHour * 3600)
-            return;
+            return false;
 
         hasTriggeredNightSkip = true;
         StartCoroutine(ForcedNightSequence(interactor, targetSeconds));
+        return true;
     }
 
     private IEnumerator ForcedNightSequence(GameObject interactor, uint targetSeconds)

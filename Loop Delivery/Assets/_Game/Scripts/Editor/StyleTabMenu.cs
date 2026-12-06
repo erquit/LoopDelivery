@@ -75,6 +75,7 @@ public static class StyleTabMenu
         Sprite tabSprite = LoadFirstSprite(TabKeySpritePath);
         Sprite mapKeySprite = LoadFirstSprite(MapKeySpritePath);
         Sprite spaceSprite = LoadFirstSprite("Assets/_Game/Sprites/UI/Space.png");
+        Sprite cKeySprite = LoadFirstSprite("Assets/_Game/Sprites/UI/C.png");
         TMP_FontAsset pixelFont = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(PixelFontPath);
 
         if (mapArt == null)
@@ -83,7 +84,7 @@ public static class StyleTabMenu
             return;
         }
 
-        EditPrefab(MinimapCanvasPath, root => StyleMinimapAndHints(root, mapArt, tabSprite, mapKeySprite, spaceSprite, pixelFont));
+        EditPrefab(MinimapCanvasPath, root => StyleMinimapAndHints(root, mapArt, tabSprite, mapKeySprite, spaceSprite, cKeySprite, pixelFont));
         AssetDatabase.SaveAssets();
 
         Scene scene = SceneManager.GetActiveScene();
@@ -106,6 +107,7 @@ public static class StyleTabMenu
         Sprite tabSprite,
         Sprite mapKeySprite,
         Sprite spaceSprite,
+        Sprite cKeySprite,
         TMP_FontAsset pixelFont)
     {
         var controller = root.GetComponent<MinimapController>();
@@ -136,7 +138,7 @@ public static class StyleTabMenu
         if (pinText != null)
             pinText.text = string.Empty;
 
-        BuildBottomRightKeyHints(root.transform, tabSprite, mapKeySprite, spaceSprite, pixelFont);
+        BuildBottomRightKeyHints(root.transform, tabSprite, mapKeySprite, spaceSprite, cKeySprite, pixelFont);
     }
 
     private static void AttachMapArtBehindView(MinimapView view, Sprite mapArt)
@@ -205,6 +207,7 @@ public static class StyleTabMenu
         Sprite tabSprite,
         Sprite mapKeySprite,
         Sprite spaceSprite,
+        Sprite cKeySprite,
         TMP_FontAsset pixelFont)
     {
         Transform existing = canvasRoot.Find("HudKeyHints");
@@ -242,10 +245,13 @@ public static class StyleTabMenu
         csf.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
         csf.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
+        GameObject skateBadge = CreateKeyHintBadge(container.transform, "SkateKeyHint", cKeySprite, new Vector2(20f, 20f), "Use Skate", pixelFont);
+        skateBadge.SetActive(false);
         GameObject bikeBadge = CreateKeyHintBadge(container.transform, "BikeKeyHint", spaceSprite, new Vector2(42f, 20f), "Use Bike", pixelFont);
         bikeBadge.SetActive(false);
         var bikeHintSo = new SerializedObject(container.GetComponent<BikeKeyHintController>());
         bikeHintSo.FindProperty("bikeKeyHint").objectReferenceValue = bikeBadge;
+        bikeHintSo.FindProperty("skateKeyHint").objectReferenceValue = skateBadge;
         bikeHintSo.ApplyModifiedPropertiesWithoutUndo();
 
         CreateKeyHintBadge(container.transform, "MapKeyHint", mapKeySprite, new Vector2(20f, 20f), "Open Map", pixelFont);
