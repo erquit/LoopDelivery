@@ -116,13 +116,25 @@ public class GlobalClockManager : MonoBehaviour
         OnClockStopped?.Invoke();
     }
 
-    public bool TryAdvanceTo(uint gameTimeInSeconds)
+    public bool TryAdvanceTo(uint gameTimeInSeconds, bool skipIntermediateEvents = false)
     {
         if (gameTimeInSeconds <= GetCurrentGameTimeInSeconds() || gameTimeInSeconds > gameClockEndHour * 3600)
             return false;
 
         // Keep the float conversion inside the requested second when the clock truncates it.
         realTime = (gameTimeInSeconds - gameClockStartHour * 3600 + 0.01f) / ConversionRate;
+
+        if (skipIntermediateEvents)
+        {
+            nextInGameSecondToProcess = gameTimeInSeconds + 1;
+            TimeOfDay newPhase = GetCurrentTimeOfDay();
+            if (lastTimeOfDay != newPhase)
+            {
+                lastTimeOfDay = newPhase;
+                OnTimeOfDayChanged?.Invoke(newPhase);
+            }
+        }
+
         return true;
     }
 

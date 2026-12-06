@@ -9,7 +9,9 @@ public class GameManager : MonoBehaviour
 
     private bool isGamePaused = false;
 
-    [SerializeField] private GameTime loopResetTime = new GameTime(8, 0, 0);
+    [SerializeField] private GameTime loopResetTime = new GameTime(24, 0, 0);
+    [Tooltip("When false, GameManager only resets when triggered by events (e.g. PrototypeForcedNightEvent at 00:00).")]
+    [SerializeField] private bool autoResetAtLoopTime = false;
     [SerializeField] private ScreenFader fader;
     [SerializeField] private PlayerLoopReset player;
     [SerializeField] private CameraFollow2D cameraFollow;
@@ -18,7 +20,14 @@ public class GameManager : MonoBehaviour
 
     void Awake()
     {
+        if (Instance != null && Instance != this) return;
         Instance = this;
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
     }
 
     void Start()
@@ -33,7 +42,10 @@ public class GameManager : MonoBehaviour
 
     private void SubscribeToClock()
     {
-        GlobalClockManager.Instance.SubscribeToGameTime(loopResetTime, ResetGameLoop);
+        if (!autoResetAtLoopTime) return;
+        if (FindFirstObjectByType<PrototypeForcedNightEvent>() != null) return;
+        if (GlobalClockManager.Instance != null)
+            GlobalClockManager.Instance.SubscribeToGameTime(loopResetTime, ResetGameLoop);
     }
 
     public void ResetGameLoop()
@@ -47,16 +59,26 @@ public class GameManager : MonoBehaviour
         Debug.Log("Resetting game loop...");
 
         isResetting = true;
+        ResumeGame();
 
-        yield return fader.FadeOut();
+        if (fader == null) fader = ScreenFader.Instance;
+        if (fader != null) yield return fader.FadeOut();
+
         yield return SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().buildIndex);
 
-        player.ResetForNewLoop(GameObject.FindWithTag("Respawn").transform.position);
-        cameraFollow.SnapToTarget();   // or vcam.PreviousStateIsValid = false;
+        if (player == null) player = FindFirstObjectByType<PlayerLoopReset>();
+        if (cameraFollow == null) cameraFollow = FindFirstObjectByType<CameraFollow2D>();
+
+        GameObject respawn = GameObject.FindWithTag("Respawn");
+        if (player != null && respawn != null)
+            player.ResetForNewLoop(respawn.transform.position);
+        if (cameraFollow != null)
+            cameraFollow.SnapToTarget();
+
         SubscribeToClock();   // the reload created a brand-new clock
 
         yield return new WaitForSecondsRealtime(0.5f);
-        yield return fader.FadeIn();
+        if (fader != null) yield return fader.FadeIn();
 
         isResetting = false;
     }

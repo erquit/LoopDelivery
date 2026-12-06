@@ -22,4 +22,7 @@ public class DialogueDataSO : ScriptableObject
 
     [Tooltip("Optional button on the last line. Leave empty for a normal conversation.")]
     public string optionalActionLabel;
+
+    [Tooltip("Hide the character portrait box completely (useful for pitch-black inner monologues).")]
+    public bool hidePortrait;
 }

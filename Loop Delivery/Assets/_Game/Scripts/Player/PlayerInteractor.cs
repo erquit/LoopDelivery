@@ -13,6 +13,10 @@ public class PlayerInteractor : MonoBehaviour
 
     private PlayerController player;
 
+    public LayerMask InteractableLayer => interactableLayer;
+    public float ProbeDistance => probeDistance;
+    public float ProbeRadius => probeRadius;
+
     private void Awake()
     {
         player = GetComponent<PlayerController>();
@@ -29,10 +33,16 @@ public class PlayerInteractor : MonoBehaviour
         return (Vector2)transform.position + facing * probeDistance;
     }
 
+    public Collider2D FindActiveTargetCollider()
+    {
+        if (player == null) return null;
+        Vector2 probeCenter = GetProbeCenter(player.Facing);
+        return Physics2D.OverlapCircle(probeCenter, probeRadius, interactableLayer);
+    }
+
     private IInteractable[] FindInteractables()
     {
-        Vector2 probeCenter = GetProbeCenter(player.Facing);
-        Collider2D hit = Physics2D.OverlapCircle(probeCenter, probeRadius, interactableLayer);
+        Collider2D hit = FindActiveTargetCollider();
 
         if (hit == null)
             return System.Array.Empty<IInteractable>();

@@ -20,6 +20,7 @@ GameObject:
   - component: {fileID: -963829757292393057}
   - component: {fileID: 9172612609241980156}
   - component: {fileID: 6222665195618277665}
+  - component: {fileID: 3700528869603057682}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -205,6 +206,7 @@ MonoBehaviour:
   fourDirectionMovement: 0
   fourDirectionAnimation: 1
   _isOnBike: 0
+  _hasBike: 0
 --- !u!114 &-4649421372074574891
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -304,3 +306,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c22dff466cf8cf40956525459c21d5f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PersistentObject
+--- !u!114 &3700528869603057682
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5456770328226825162}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ce31e5b5bfcf18428b5c08aa3535dda, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractPromptDisplay
+  promptSprite: {fileID: 21300000, guid: 4a5b6c7d8e9f0123456789abcdef0123, type: 3}
+  proximityRadius: 4.5
+  showAllNearby: 1
+  verticalOffset: 0.45
+  promptScale: 0.72
+  nearbyAlpha: 0.78
+  nearbyScaleFactor: 0.88
+  bobAmplitude: 0.08
+  bobSpeed: 4.5
+  sortingOrder: 50

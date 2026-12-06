@@ -41,7 +41,7 @@ public class MinimapController : MonoBehaviour
     private void Awake()
     {
         rootCanvas = GetComponentInParent<Canvas>();
-        if (player != null) clueInventory = player.GetComponent<ClueInventory>();
+        ResolvePlayer();
         expandedPanel.SetActive(false);
         closeButton.onClick.AddListener(CloseMap);
         pinButton.onClick.AddListener(ToggleSelectedPin);
@@ -49,6 +49,27 @@ public class MinimapController : MonoBehaviour
         Transform helpTransform = expandedPanel.transform.Find("Help");
         if (helpTransform != null && helpTransform.TryGetComponent(out TMP_Text helpText))
             helpText.text = "Click any stop or map icon to pin / unpin    M / Esc Close";
+    }
+
+    private void Start()
+    {
+        ResolvePlayer();
+    }
+
+    private void ResolvePlayer()
+    {
+        if (player != null && player.gameObject.activeInHierarchy)
+        {
+            if (clueInventory == null) clueInventory = player.GetComponent<ClueInventory>();
+            return;
+        }
+
+        GameObject tagged = GameObject.FindWithTag("Player");
+        if (tagged != null)
+        {
+            player = tagged.transform;
+            clueInventory = tagged.GetComponent<ClueInventory>();
+        }
     }
 
     private void OnDestroy()
@@ -69,6 +90,8 @@ public class MinimapController : MonoBehaviour
 
     private void Update()
     {
+        if (player == null) ResolvePlayer();
+
         Keyboard keyboard = Keyboard.current;
         if (keyboard != null)
         {
@@ -148,8 +171,8 @@ public class MinimapController : MonoBehaviour
         RefreshVisibleLandmarks();
         if (PinnedLandmark != null && !IsVisible(PinnedLandmark)) ClearPin();
         smallView.SetVerticesDirty();
-        pinText.text = PinnedLandmark == null ? "Oakhaven  |  M Map" :
-            PinnedLandmark.displayName + " | " + GetBearing();
+        if (pinText != null)
+            pinText.text = string.Empty;
         if (!IsExpanded) return;
         expandedView.SetVerticesDirty();
         var legend = new StringBuilder("DELIVERY STOPS\n\n");

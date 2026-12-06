@@ -36,8 +36,26 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private bool _hasBike = false;
     public bool HasBike => _hasBike;
 
+    public event Action OnBikeUnlocked;
+    public event Action<bool> OnBikeToggled;
 
-    public void UnlockBike() => _hasBike = true;
+    public void UnlockBike()
+    {
+        if (_hasBike) return;
+        _hasBike = true;
+        OnBikeUnlocked?.Invoke();
+    }
+
+    public void DismountBike()
+    {
+        _isOnBike = false;
+        _movement = Vector2.zero;
+        if (_animator != null)
+        {
+            _animator.SetBool(OnBike, false);
+            _animator.SetBool(Moving, false);
+        }
+    }
 
 
     public Vector2 Facing {get; private set;} = Vector2.right;
@@ -65,6 +83,7 @@ public class PlayerController : MonoBehaviour
         if (!_hasBike) return;
         _isOnBike = !_isOnBike;
         _animator.SetBool(OnBike, _isOnBike);
+        OnBikeToggled?.Invoke(_isOnBike);
     }
 
     private void Update()

@@ -24,6 +24,11 @@ public static class StyleTabMenu
     private const string ClueNodePath = "Assets/_Game/Prefabs/TabMenu/Notebook/ClueNode.prefab";
     private const string ClueLinePath = "Assets/_Game/Prefabs/TabMenu/Notebook/ClueLine.prefab";
     private const string ClockManagerPath = "Assets/_Game/Prefabs/ClockManager/Global Clock Manager.prefab";
+    private const string MinimapCanvasPath = "Assets/_Game/Prefabs/Minimap/MinimapCanvas.prefab";
+    private const string MinimapArtPath = "Assets/_Game/Sprites/UI/District1Minimap.png";
+    private const string TabKeySpritePath = "Assets/_Game/Sprites/UI/Tab.png";
+    private const string MapKeySpritePath = "Assets/_Game/Sprites/UI/M.png";
+    private const string PixelFontPath = "Assets/_Game/UI/Fonts/lower-pixel/LowresPixel-Regular SDF.asset";
 
     [MenuItem("Tools/Loop Delivery/Useful Scripts/Style Tab Menu (Courier Theme)")]
     public static void ApplyCourierTheme()
@@ -61,6 +66,240 @@ public static class StyleTabMenu
         RefreshSceneClockHud();
 
         Debug.Log("Styled Global Clock Manager HUD (ScaleWithScreenSize 1280x720) with semi-translucent Courier Paper & Ink theme.");
+    }
+
+    [MenuItem("Tools/Loop Delivery/Useful Scripts/Update Minimap & Keycap HUD Hints")]
+    public static void UpdateMinimapAndKeyHints()
+    {
+        Sprite mapArt = LoadFirstSprite(MinimapArtPath);
+        Sprite tabSprite = LoadFirstSprite(TabKeySpritePath);
+        Sprite mapKeySprite = LoadFirstSprite(MapKeySpritePath);
+        TMP_FontAsset pixelFont = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(PixelFontPath);
+
+        if (mapArt == null)
+        {
+            Debug.LogError($"StyleTabMenu: District1Minimap sprite not found at {MinimapArtPath}.");
+            return;
+        }
+
+        EditPrefab(MinimapCanvasPath, root => StyleMinimapAndHints(root, mapArt, tabSprite, mapKeySprite, pixelFont));
+        AssetDatabase.SaveAssets();
+
+        Scene scene = SceneManager.GetActiveScene();
+        if (scene.IsValid())
+            EditorSceneManager.MarkSceneDirty(scene);
+
+        Debug.Log("Updated MinimapCanvas with simplified District 1 map art and bottom-right Tab / M keycap HUD hints.");
+    }
+
+    private static Sprite LoadFirstSprite(string path)
+    {
+        Sprite direct = AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        if (direct != null) return direct;
+        return AssetDatabase.LoadAllAssetsAtPath(path).OfType<Sprite>().FirstOrDefault();
+    }
+
+    private static void StyleMinimapAndHints(
+        GameObject root,
+        Sprite mapArt,
+        Sprite tabSprite,
+        Sprite mapKeySprite,
+        TMP_FontAsset pixelFont)
+    {
+        var controller = root.GetComponent<MinimapController>();
+        if (controller == null)
+        {
+            Debug.LogError("StyleTabMenu: MinimapController not found on MinimapCanvas.prefab.");
+            return;
+        }
+
+        var cso = new SerializedObject(controller);
+        var smallView = cso.FindProperty("smallView")?.objectReferenceValue as MinimapView;
+        var expandedView = cso.FindProperty("expandedView")?.objectReferenceValue as MinimapView;
+        var pinText = cso.FindProperty("pinText")?.objectReferenceValue as TMP_Text;
+
+        if (smallView != null)
+        {
+            var sr = smallView.rectTransform;
+            sr.anchorMin = Vector2.zero;
+            sr.anchorMax = Vector2.one;
+            sr.offsetMin = new Vector2(-5.5f, -5.5f);
+            sr.offsetMax = new Vector2(5.5f, 5.5f);
+            AttachMapArtBehindView(smallView, mapArt);
+        }
+
+        if (expandedView != null)
+            AttachMapArtBehindView(expandedView, mapArt);
+
+        if (pinText != null)
+            pinText.text = string.Empty;
+
+        BuildBottomRightKeyHints(root.transform, tabSprite, mapKeySprite, pixelFont);
+    }
+
+    private static void AttachMapArtBehindView(MinimapView view, Sprite mapArt)
+    {
+        var vso = new SerializedObject(view);
+        SerializedProperty gridProp = vso.FindProperty("gridColor");
+        if (gridProp != null)
+        {
+            Color gc = gridProp.colorValue;
+            gc.a = 0f;
+            gridProp.colorValue = gc;
+        }
+        float markerSize = vso.FindProperty("markerSize")?.floatValue ?? 5f;
+        vso.ApplyModifiedPropertiesWithoutUndo();
+
+        Transform parent = view.transform.parent;
+        if (parent == null) return;
+
+        Transform existing = parent.Find("MapArtFrame");
+        GameObject frameObj = existing != null
+            ? existing.gameObject
+            : new GameObject("MapArtFrame", typeof(RectTransform));
+        frameObj.transform.SetParent(parent, false);
+        int viewIndex = view.transform.GetSiblingIndex();
+        int frameIndex = frameObj.transform.GetSiblingIndex();
+        if (frameIndex > viewIndex)
+            frameObj.transform.SetSiblingIndex(viewIndex);
+        else if (frameIndex < viewIndex - 1)
+            frameObj.transform.SetSiblingIndex(viewIndex - 1);
+
+        var viewRect = view.rectTransform;
+        var frameRect = (RectTransform)frameObj.transform;
+        frameRect.anchorMin = viewRect.anchorMin;
+        frameRect.anchorMax = viewRect.anchorMax;
+        frameRect.pivot = viewRect.pivot;
+        frameRect.anchoredPosition = viewRect.anchoredPosition;
+        frameRect.sizeDelta = viewRect.sizeDelta;
+
+        // Match MinimapView.GetMapArea() exact padding (markerSize * 1.4f on all 4 sides)
+        float inset = markerSize * 1.4f;
+        frameRect.offsetMin = viewRect.offsetMin + Vector2.one * inset;
+        frameRect.offsetMax = viewRect.offsetMax - Vector2.one * inset;
+
+        Transform artChild = frameObj.transform.Find("MapArtImage");
+        GameObject artObj = artChild != null
+            ? artChild.gameObject
+            : new GameObject("MapArtImage", typeof(RectTransform), typeof(Image), typeof(AspectRatioFitter));
+        artObj.transform.SetParent(frameObj.transform, false);
+
+        var artRect = (RectTransform)artObj.transform;
+        artRect.anchorMin = Vector2.zero;
+        artRect.anchorMax = Vector2.one;
+        artRect.offsetMin = Vector2.zero;
+        artRect.offsetMax = Vector2.zero;
+
+        var img = artObj.GetComponent<Image>();
+        img.sprite = mapArt;
+        img.color = Color.white;
+        img.type = Image.Type.Simple;
+        img.preserveAspect = true;
+        img.raycastTarget = false;
+
+        var fitter = artObj.GetComponent<AspectRatioFitter>();
+        if (fitter == null) fitter = artObj.AddComponent<AspectRatioFitter>();
+        fitter.aspectMode = AspectRatioFitter.AspectMode.FitInParent;
+        fitter.aspectRatio = 71f / 58f;
+    }
+
+    private static void BuildBottomRightKeyHints(
+        Transform canvasRoot,
+        Sprite tabSprite,
+        Sprite mapKeySprite,
+        TMP_FontAsset pixelFont)
+    {
+        Transform existing = canvasRoot.Find("HudKeyHints");
+        if (existing != null)
+            UnityEngine.Object.DestroyImmediate(existing.gameObject);
+
+        var container = new GameObject("HudKeyHints", typeof(RectTransform), typeof(CanvasGroup), typeof(VerticalLayoutGroup), typeof(ContentSizeFitter));
+        container.transform.SetParent(canvasRoot, false);
+
+        // Place behind ExpandedMap so the expanded map cleanly covers the corner hints when open
+        Transform expanded = canvasRoot.Find("ExpandedMap");
+        if (expanded != null)
+            container.transform.SetSiblingIndex(expanded.GetSiblingIndex());
+
+        var rect = (RectTransform)container.transform;
+        rect.anchorMin = new Vector2(1f, 0f);
+        rect.anchorMax = new Vector2(1f, 0f);
+        rect.pivot = new Vector2(1f, 0f);
+        rect.anchoredPosition = new Vector2(-12f, 12f);
+
+        var cg = container.GetComponent<CanvasGroup>();
+        cg.alpha = 0.72f;
+        cg.blocksRaycasts = false;
+        cg.interactable = false;
+
+        var vlg = container.GetComponent<VerticalLayoutGroup>();
+        vlg.childAlignment = TextAnchor.LowerRight;
+        vlg.spacing = 5f;
+        vlg.childControlWidth = false;
+        vlg.childControlHeight = false;
+        vlg.childForceExpandWidth = false;
+        vlg.childForceExpandHeight = false;
+
+        var csf = container.GetComponent<ContentSizeFitter>();
+        csf.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
+        csf.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+
+        CreateKeyHintBadge(container.transform, "MapKeyHint", mapKeySprite, new Vector2(20f, 20f), "Open Map", pixelFont);
+        CreateKeyHintBadge(container.transform, "TabKeyHint", tabSprite, new Vector2(34f, 20f), "Open Courier Stash", pixelFont);
+    }
+
+    private static void CreateKeyHintBadge(
+        Transform parent,
+        string name,
+        Sprite keySprite,
+        Vector2 iconSize,
+        string labelText,
+        TMP_FontAsset font)
+    {
+        var pill = new GameObject(name, typeof(RectTransform), typeof(Image), typeof(HorizontalLayoutGroup), typeof(ContentSizeFitter));
+        pill.transform.SetParent(parent, false);
+
+        var bg = pill.GetComponent<Image>();
+        bg.color = new Color32(28, 38, 33, 195);
+        bg.raycastTarget = false;
+        Border(pill, Gold, 1.25f);
+
+        var hlg = pill.GetComponent<HorizontalLayoutGroup>();
+        hlg.childAlignment = TextAnchor.MiddleLeft;
+        hlg.spacing = 6f;
+        hlg.padding = new RectOffset(6, 9, 4, 4);
+        hlg.childControlWidth = false;
+        hlg.childControlHeight = false;
+        hlg.childForceExpandWidth = false;
+        hlg.childForceExpandHeight = false;
+
+        var csf = pill.GetComponent<ContentSizeFitter>();
+        csf.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
+        csf.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+
+        var iconObj = new GameObject("KeyIcon", typeof(RectTransform), typeof(Image));
+        iconObj.transform.SetParent(pill.transform, false);
+        ((RectTransform)iconObj.transform).sizeDelta = iconSize;
+        var iconImg = iconObj.GetComponent<Image>();
+        iconImg.sprite = keySprite;
+        iconImg.color = Color.white;
+        iconImg.preserveAspect = true;
+        iconImg.raycastTarget = false;
+
+        var textObj = new GameObject("Label", typeof(RectTransform), typeof(TextMeshProUGUI), typeof(ContentSizeFitter));
+        textObj.transform.SetParent(pill.transform, false);
+        var tmp = textObj.GetComponent<TextMeshProUGUI>();
+        tmp.text = labelText;
+        if (font != null) tmp.font = font;
+        tmp.fontSize = 11.5f;
+        tmp.color = Paper;
+        tmp.alignment = TextAlignmentOptions.MidlineLeft;
+        tmp.textWrappingMode = TextWrappingModes.NoWrap;
+        tmp.raycastTarget = false;
+
+        var tcsf = textObj.GetComponent<ContentSizeFitter>();
+        tcsf.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
+        tcsf.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
     }
 
     private static void StyleClockHud(GameObject root, Sprite paper)
