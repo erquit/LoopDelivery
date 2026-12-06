@@ -74,6 +74,7 @@ public static class StyleTabMenu
         Sprite mapArt = LoadFirstSprite(MinimapArtPath);
         Sprite tabSprite = LoadFirstSprite(TabKeySpritePath);
         Sprite mapKeySprite = LoadFirstSprite(MapKeySpritePath);
+        Sprite spaceSprite = LoadFirstSprite("Assets/_Game/Sprites/UI/Space.png");
         TMP_FontAsset pixelFont = AssetDatabase.LoadAssetAtPath<TMP_FontAsset>(PixelFontPath);
 
         if (mapArt == null)
@@ -82,7 +83,7 @@ public static class StyleTabMenu
             return;
         }
 
-        EditPrefab(MinimapCanvasPath, root => StyleMinimapAndHints(root, mapArt, tabSprite, mapKeySprite, pixelFont));
+        EditPrefab(MinimapCanvasPath, root => StyleMinimapAndHints(root, mapArt, tabSprite, mapKeySprite, spaceSprite, pixelFont));
         AssetDatabase.SaveAssets();
 
         Scene scene = SceneManager.GetActiveScene();
@@ -104,6 +105,7 @@ public static class StyleTabMenu
         Sprite mapArt,
         Sprite tabSprite,
         Sprite mapKeySprite,
+        Sprite spaceSprite,
         TMP_FontAsset pixelFont)
     {
         var controller = root.GetComponent<MinimapController>();
@@ -134,7 +136,7 @@ public static class StyleTabMenu
         if (pinText != null)
             pinText.text = string.Empty;
 
-        BuildBottomRightKeyHints(root.transform, tabSprite, mapKeySprite, pixelFont);
+        BuildBottomRightKeyHints(root.transform, tabSprite, mapKeySprite, spaceSprite, pixelFont);
     }
 
     private static void AttachMapArtBehindView(MinimapView view, Sprite mapArt)
@@ -202,13 +204,14 @@ public static class StyleTabMenu
         Transform canvasRoot,
         Sprite tabSprite,
         Sprite mapKeySprite,
+        Sprite spaceSprite,
         TMP_FontAsset pixelFont)
     {
         Transform existing = canvasRoot.Find("HudKeyHints");
         if (existing != null)
             UnityEngine.Object.DestroyImmediate(existing.gameObject);
 
-        var container = new GameObject("HudKeyHints", typeof(RectTransform), typeof(CanvasGroup), typeof(VerticalLayoutGroup), typeof(ContentSizeFitter));
+        var container = new GameObject("HudKeyHints", typeof(RectTransform), typeof(CanvasGroup), typeof(VerticalLayoutGroup), typeof(ContentSizeFitter), typeof(BikeKeyHintController));
         container.transform.SetParent(canvasRoot, false);
 
         // Place behind ExpandedMap so the expanded map cleanly covers the corner hints when open
@@ -239,11 +242,17 @@ public static class StyleTabMenu
         csf.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
         csf.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
 
+        GameObject bikeBadge = CreateKeyHintBadge(container.transform, "BikeKeyHint", spaceSprite, new Vector2(42f, 20f), "Use Bike", pixelFont);
+        bikeBadge.SetActive(false);
+        var bikeHintSo = new SerializedObject(container.GetComponent<BikeKeyHintController>());
+        bikeHintSo.FindProperty("bikeKeyHint").objectReferenceValue = bikeBadge;
+        bikeHintSo.ApplyModifiedPropertiesWithoutUndo();
+
         CreateKeyHintBadge(container.transform, "MapKeyHint", mapKeySprite, new Vector2(20f, 20f), "Open Map", pixelFont);
         CreateKeyHintBadge(container.transform, "TabKeyHint", tabSprite, new Vector2(34f, 20f), "Open Courier Stash", pixelFont);
     }
 
-    private static void CreateKeyHintBadge(
+    private static GameObject CreateKeyHintBadge(
         Transform parent,
         string name,
         Sprite keySprite,
@@ -295,6 +304,7 @@ public static class StyleTabMenu
         var tcsf = textObj.GetComponent<ContentSizeFitter>();
         tcsf.horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
         tcsf.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+        return pill;
     }
 
     private static void StyleClockHud(GameObject root, Sprite paper)

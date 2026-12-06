@@ -35,7 +35,7 @@ public class ParcelInventory : MonoBehaviour
             {
                 tasks.CompleteTask("deliver_parcels", notify: true);
                 tasks.AddOrUpdateTask("return_to_boss", "Report back to Beppe",
-                    "All parcels delivered! Head back to the Post Office counter.");
+                    "All parcels delivered! Head back to the Post Office counter. (This will jump the game to nighttime, complete as your last task)");
             }
             else
             {
