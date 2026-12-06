@@ -30,6 +30,14 @@ public sealed class MorningShift : MonoBehaviour
         }
         closingTime = clock.gameMiddayStartTime;
         clock.SubscribeToGameTime(closingTime, EndMorning);
+
+        TaskManager tasks = TaskManager.EnsureInstance();
+        if (!parcels.HasMorningDispatch)
+            tasks.AddOrUpdateTask("talk_to_boss", "Talk to Beppe at the counter",
+                "Pick up your morning delivery parcels inside the Post Office.", notify: false);
+        if (memory.Morning > 0 && memory.KnowsBakeryFire)
+            tasks.AddOrUpdateTask("bakery_save", "Save Rosa's bakery before 07:30",
+                "Rush the oven valve straight to The Bakery before the fire starts!", persistAcrossLoops: true, notify: false);
     }
 
     private void OnDestroy()

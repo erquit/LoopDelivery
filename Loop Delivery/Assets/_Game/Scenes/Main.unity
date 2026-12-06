@@ -1090,14 +1090,14 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 138228716}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 29b37a221f0747241848ea13235d58d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClueGiverInteractible
   clues:
   - {fileID: 11400000, guid: 1e3b9874a1a5e7e4b90852ebf2adfa19, type: 2}
-  disappearAfterCollect: 1
+  disappearAfterCollect: 0
 --- !u!114 &138228719 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: -4769643277196232829, guid: 66b04a380b02d444192b1bfebae2b2fa, type: 3}
@@ -1170,7 +1170,7 @@ BoxCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 138228716}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 0}
@@ -1991,6 +1991,14 @@ PrefabInstance:
       propertyPath: skateboardVisual
       value: 
       objectReference: {fileID: 1330767914}
+    - target: {fileID: -5044088557714504058, guid: 954481ab2a5ad4321b148b659625e4cf, type: 3}
+      propertyPath: skateboardVerticalSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 7b4e91c2a83d4f6e9b21c50a4d8e7123, type: 3}
+    - target: {fileID: -5044088557714504058, guid: 954481ab2a5ad4321b148b659625e4cf, type: 3}
+      propertyPath: skateboardHorizontalSprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ca2e3fed9b189004189f8fceeabe9b4c, type: 3}
     - target: {fileID: -963829757292393057, guid: 954481ab2a5ad4321b148b659625e4cf, type: 3}
       propertyPath: probeRadius
       value: 0.53
@@ -2141,7 +2149,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -0.94}
+  m_AnchoredPosition: {x: 0, y: 2.04}
   m_SizeDelta: {x: 10, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &444319572
@@ -3553,11 +3561,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5762294549755714287, guid: 66b04a380b02d444192b1bfebae2b2fa, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 21.5
+      value: 22.47
       objectReference: {fileID: 0}
     - target: {fileID: 5762294549755714287, guid: 66b04a380b02d444192b1bfebae2b2fa, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -4.5
+      value: -3.85
       objectReference: {fileID: 0}
     - target: {fileID: 5762294549755714287, guid: 66b04a380b02d444192b1bfebae2b2fa, type: 3}
       propertyPath: m_LocalPosition.z
@@ -5056,8 +5064,8 @@ Transform:
   m_GameObject: {fileID: 1330767912}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.18, z: 0}
-  m_LocalScale: {x: 0.59, y: 0.59, z: 0.59}
+  m_LocalPosition: {x: 0, y: -0.04, z: 0}
+  m_LocalScale: {x: 0.68, y: 0.68, z: 0.68}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 518783531}
@@ -6316,7 +6324,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BakeryIncident
   deadline:
     hour: 7
-    minute: 9
+    minute: 30
     second: 0
   bakeryFacade: {fileID: 180504029}
   fireDamage: {fileID: 396489723}

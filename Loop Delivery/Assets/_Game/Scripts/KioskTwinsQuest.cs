@@ -42,6 +42,13 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         {
             expired = carried;
             carried = Order.None;
+            TaskManager tasks = TaskManager.EnsureInstance();
+            if (expired == Order.Gelato)
+                tasks.AddOrUpdateTask("kiosk_gelato", "Grab fresh gelato from Ada",
+                    "The gelato melted! Return to Ada at the east kiosk for a fresh scoop.", notify: false);
+            else if (expired == Order.Espresso)
+                tasks.AddOrUpdateTask("kiosk_espresso", "Grab fresh espresso from Teo",
+                    "The espresso cooled! Return to Teo at the west kiosk for a fresh cup.", notify: false);
         }
         RefreshHud();
     }
@@ -73,12 +80,18 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         }
         else if (parcels.DeliveryCount == 0)
         {
-            Say(isAda, "You're Beppe's new courier, right? Make a postal delivery first, then come see me. I have a tiny favour.", courier);
+            Say(isAda, "You're Beppe's new courier, right? Make a postal delivery first, then come see me. I have a tiny favour.", courier,
+                () => TaskManager.EnsureInstance().AddOrUpdateTask("kiosk_favors",
+                    "Help Ada & Teo in Central Plaza",
+                    "Make at least 1 postal delivery, then talk to Ada or Teo at the plaza kiosks."));
         }
         else if (isAda ? gelatoDelivered : espressoDelivered)
         {
             Say(isAda, isAda ? "Teo still has an espresso for me. He's over on the west side."
-                : "Ada still has a gelato for me. She's over on the east side.", courier);
+                : "Ada still has a gelato for me. She's over on the east side.", courier,
+                () => TaskManager.EnsureInstance().AddOrUpdateTask("kiosk_favors",
+                    isAda ? "Talk to Teo at the west kiosk" : "Talk to Ada at the east kiosk",
+                    isAda ? "Pick up Teo's espresso and bring it across to Ada." : "Pick up Ada's lemon gelato and bring it across to Teo."));
         }
         else
         {
@@ -98,6 +111,15 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         expired = Order.None;
         remaining = freshnessSeconds;
         RefreshHud();
+
+        TaskManager tasks = TaskManager.EnsureInstance();
+        tasks.CompleteTask("kiosk_favors", notify: false);
+        if (order == Order.Gelato)
+            tasks.AddOrUpdateTask("kiosk_gelato", "Deliver lemon gelato to Teo",
+                "Bring Ada's lemon gelato to Teo at the west kiosk before it melts.");
+        else if (order == Order.Espresso)
+            tasks.AddOrUpdateTask("kiosk_espresso", "Deliver espresso to Ada",
+                "Bring Teo's espresso to Ada at the east kiosk while it's still hot.");
     }
 
     private void Deliver(Order order, GameObject courier)
@@ -106,8 +128,31 @@ public sealed class KioskTwinsQuest : MonoBehaviour
         else gelatoDelivered = true;
         carried = Order.None;
         RefreshHud();
-        if (Completed && courier.TryGetComponent(out ClueInventory notebook))
-            notebook.Discover(canalClue);
+
+        TaskManager tasks = TaskManager.EnsureInstance();
+        tasks.CompleteTask(order == Order.Espresso ? "kiosk_espresso" : "kiosk_gelato", notify: true);
+
+        if (Completed)
+        {
+            tasks.CompleteTask("kiosk_favors", notify: false);
+            bool newlyDiscovered = courier.TryGetComponent(out ClueInventory notebook) &&
+                canalClue != null && !notebook.IsDiscovered(canalClue);
+            if (notebook != null)
+                notebook.Discover(canalClue);
+            if (newlyDiscovered)
+            {
+                tasks.AddOrUpdateTask("canal_bridge_simo",
+                    "Investigate Canal Bridge (10:00–10:35)",
+                    "Talk to Simo at Canal Bridge between 10:00 and 10:35 while the barge unloads.",
+                    persistAcrossLoops: true);
+            }
+        }
+        else
+        {
+            tasks.AddOrUpdateTask("kiosk_favors",
+                order == Order.Gelato ? "Talk to Teo at the west kiosk" : "Talk to Ada at the east kiosk",
+                order == Order.Gelato ? "Teo has an espresso to deliver to Ada across the plaza." : "Ada has lemon gelato to deliver to Teo across the plaza.");
+        }
     }
 
     private void Say(bool isAda, string message, GameObject courier, Action completed = null,

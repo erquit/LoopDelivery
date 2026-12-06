@@ -245,6 +245,9 @@ public class PrototypeForcedNightEvent : MonoBehaviour
         clock.StartClock();
         Time.timeScale = 1f;
         IsSequenceActive = false;
+        TaskManager.EnsureInstance().AddOrUpdateTask("night_stranger",
+            "Speak to the stranger outside",
+            "Talk to the mysterious figure waiting outside the Post Office before midnight.");
         Debug.Log($"ForcedNightPrototypeEvent: skipped to {targetHour:D2}:{targetMinute:D2}, teleported outside depot, and enabled night atmosphere.");
     }
 

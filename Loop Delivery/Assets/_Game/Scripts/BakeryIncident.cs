@@ -3,7 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(BuildingDoor))]
 public sealed class BakeryIncident : MonoBehaviour
 {
-    [SerializeField] private GameTime deadline = new(7, 9, 0);
+    [SerializeField] private GameTime deadline = new(7, 30, 0);
     [SerializeField] private SpriteRenderer bakeryFacade;
     [SerializeField] private GameObject fireDamage;
     [SerializeField] private Color scorchedColor = new Color32(105, 91, 87, 255);
@@ -51,10 +51,15 @@ public sealed class BakeryIncident : MonoBehaviour
         if (Burned)
         {
             if (courier.TryGetComponent(out CourierMemory memory)) memory.LearnBakeryFire();
+            TaskManager.EnsureInstance().AddOrUpdateTask("bakery_save",
+                "Save Rosa's bakery next morning (before 07:30)",
+                "On the next loop, rush the oven valve to The Bakery before 07:30.",
+                persistAcrossLoops: true);
             return lateReceipt;
         }
 
         Saved = true;
+        TaskManager.EnsureInstance().CompleteTask("bakery_save", notify: true);
         return rescueReceipt;
     }
 

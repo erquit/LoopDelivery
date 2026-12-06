@@ -24,6 +24,8 @@ public class TabMenu : MonoBehaviour
 
     [SerializeField]
     private Tab[] tabs;
+    [SerializeField] private Button fastForwardButton;
+    [SerializeField, Min(1)] private uint fastForwardMinutes = 30;
     [SerializeField] private Button rewindButton;
     [SerializeField] private GameObject rewindPrompt;
     [SerializeField] private Button confirmRewindButton;
@@ -37,6 +39,7 @@ public class TabMenu : MonoBehaviour
 
     private void Awake()
     {
+        if (fastForwardButton != null) fastForwardButton.onClick.AddListener(FastForwardTime);
         if (rewindButton != null) rewindButton.onClick.AddListener(OpenRewindPrompt);
         if (confirmRewindButton != null) confirmRewindButton.onClick.AddListener(ConfirmRewind);
         if (cancelRewindButton != null) cancelRewindButton.onClick.AddListener(CloseRewindPrompt);
@@ -56,12 +59,15 @@ public class TabMenu : MonoBehaviour
     {
         if (NotebookPanel != null)
             NotebookPanel.SetActive(false);
+        if (fastForwardButton != null)
+            fastForwardButton.gameObject.SetActive(GlobalClockManager.Instance != null);
         if (rewindButton != null)
             rewindButton.gameObject.SetActive(FindFirstObjectByType<MorningShift>() != null);
     }
 
     private void OnDestroy()
     {
+        if (fastForwardButton != null) fastForwardButton.onClick.RemoveListener(FastForwardTime);
         if (rewindButton != null) rewindButton.onClick.RemoveListener(OpenRewindPrompt);
         if (confirmRewindButton != null) confirmRewindButton.onClick.RemoveListener(ConfirmRewind);
         if (cancelRewindButton != null) cancelRewindButton.onClick.RemoveListener(CloseRewindPrompt);
@@ -108,6 +114,8 @@ public class TabMenu : MonoBehaviour
             Time.timeScale = 0f;
 
         NotebookPanel.SetActive(true);
+        RefreshFastForwardButton();
+        RefreshTasksTabBadge();
         SelectTab(selectedIndex < (tabs?.Length ?? 0) ? selectedIndex : 0, false);
         OnNotebookToggled?.Invoke(true);
     }
@@ -128,6 +136,68 @@ public class TabMenu : MonoBehaviour
             GlobalClockManager.Instance.StartClock();
         resumeClock = false;
         OnNotebookToggled?.Invoke(false);
+    }
+
+    private void RefreshTasksTabBadge()
+    {
+        if (tabs == null) return;
+        int count = TaskManager.Instance != null ? TaskManager.Instance.ActiveTasks.Count : 0;
+        for (int i = 0; i < tabs.Length; i++)
+        {
+            if (tabs[i].tabContent != null && tabs[i].tabContent.GetComponent<TasksTabPage>() != null && tabs[i].tabButton != null)
+            {
+                TMP_Text label = tabs[i].tabButton.GetComponentInChildren<TMP_Text>(true);
+                if (label != null)
+                    label.text = count > 0 ? $"Tasks ({count})" : "Tasks";
+                break;
+            }
+        }
+    }
+
+    private void FastForwardTime()
+    {
+        GlobalClockManager clock = GlobalClockManager.Instance;
+        if (clock == null || GameManager.isResetting) return;
+
+        uint now = clock.GetCurrentGameTimeInSeconds();
+        uint limit = GetFastForwardLimit(clock, now);
+        if (now >= limit)
+        {
+            RefreshFastForwardButton();
+            return;
+        }
+
+        uint target = Math.Min(now + fastForwardMinutes * 60u, limit);
+        if (!clock.TryAdvanceTo(target, skipIntermediateEvents: false))
+            return;
+
+        RefreshFastForwardButton();
+        if (target >= limit)
+            CloseNotebook();
+    }
+
+    private void RefreshFastForwardButton()
+    {
+        if (fastForwardButton == null) return;
+        GlobalClockManager clock = GlobalClockManager.Instance;
+        fastForwardButton.gameObject.SetActive(clock != null);
+        if (clock == null)
+        {
+            fastForwardButton.interactable = false;
+            return;
+        }
+
+        uint now = clock.GetCurrentGameTimeInSeconds();
+        fastForwardButton.interactable = now < GetFastForwardLimit(clock, now);
+    }
+
+    private uint GetFastForwardLimit(GlobalClockManager clock, uint now)
+    {
+        uint endOfDay = clock.gameClockEndHour * 3600u;
+        uint midday = clock.gameMiddayStartTime.ToTotalSeconds();
+        if (now < midday && FindFirstObjectByType<MorningShift>() != null)
+            return Math.Min(midday, endOfDay);
+        return endOfDay;
     }
 
     private void OpenRewindPrompt()

@@ -73,8 +73,9 @@ public sealed class PostOffice : MonoBehaviour, IInteractable
 
         transitioning = true;
         GlobalClockManager clock = GlobalClockManager.Instance;
-        resumeClock = clock.IsClockRunning;
-        clock.StopClock(false);
+        resumeClock = clock != null && clock.IsClockRunning;
+        if (clock != null)
+            clock.StopClock(false);
         Time.timeScale = 0f;
         ScreenFader fader = ScreenFader.Instance;
         bool fade = !initialArrival && fader != null;
@@ -99,7 +100,7 @@ public sealed class PostOffice : MonoBehaviour, IInteractable
         {
             Debug.LogError("The Post Office interior scene has no room marker.");
             yield return SceneManager.UnloadSceneAsync(interior);
-            if (resumeClock) clock.StartClock();
+            if (resumeClock && clock != null) clock.StartClock();
         }
 
         if (fade)
@@ -128,7 +129,8 @@ public sealed class PostOffice : MonoBehaviour, IInteractable
 
         if (fader != null)
             yield return fader.FadeIn();
-        if (resumeClock) GlobalClockManager.Instance.StartClock();
+        if (resumeClock && GlobalClockManager.Instance != null)
+            GlobalClockManager.Instance.StartClock();
         Time.timeScale = 1f;
         transitioning = false;
     }

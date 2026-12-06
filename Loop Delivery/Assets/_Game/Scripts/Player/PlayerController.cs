@@ -10,6 +10,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private float bikeSpeed = 10;
     [SerializeField, Min(1f)] private float skateboardSpeedMultiplier = 1.3f;
     [SerializeField] private SpriteRenderer skateboardVisual;
+    [SerializeField] private Sprite skateboardHorizontalSprite;
+    [SerializeField] private Sprite skateboardVerticalSprite;
+    [SerializeField] private Vector2 skateboardHorizontalOffset = new(0f, -0.04f);
+    [SerializeField] private Vector2 skateboardVerticalOffset = new(0f, 0.04f);
     [SerializeField] private float movementThreshold = 0.01f;
     [Space(10)]
     [Tooltip("If false the character can move diagonally.")]
@@ -37,6 +41,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private bool _isOnBike = false;
     private bool _isOnSkateboard;
     private bool bikePickedUpLast;
+    private float skateCycleTime;
+    private bool wasMovingOnSkateboard;
+    private const float SkatePushDuration = 0.26f;
+    private const float SkateCyclePeriod = 1.15f;
 
     [SerializeField] private bool _hasBike = false;
     public bool HasBike => _hasBike;
@@ -75,7 +83,11 @@ public class PlayerController : MonoBehaviour
     {
         _isOnBike = false;
         _isOnSkateboard = false;
+        skateCycleTime = 0f;
+        wasMovingOnSkateboard = false;
         _movement = Vector2.zero;
+        if (skateboardVisual != null)
+            skateboardVisual.enabled = false;
         if (_animator != null)
         {
             _animator.SetBool(OnBike, false);
@@ -98,6 +110,8 @@ public class PlayerController : MonoBehaviour
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
         memory = GetComponent<CourierMemory>();
+        if (skateboardHorizontalSprite == null && skateboardVisual != null)
+            skateboardHorizontalSprite = skateboardVisual.sprite;
     }
 
     private void OnMove(InputValue value)
@@ -154,17 +168,76 @@ public class PlayerController : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (skateboardVisual != null)
-            skateboardVisual.enabled = _isOnSkateboard && memory != null && memory.HasBoard;
+        bool ridingBoard = _isOnSkateboard && memory != null && memory.HasBoard;
+        bool isMoving = _movement.sqrMagnitude > movementThreshold * movementThreshold;
+        bool skatePushing = UpdateSkateboardVisual(ridingBoard, isMoving);
 
         if (fourDirectionAnimation)
         {
-            UpdateAnimator(_movement);
+            UpdateAnimator(_movement, ridingBoard, skatePushing);
         }
         else
         {
             UpdateAnimatorTwoDirections(_movement);
         }
+    }
+
+    private bool UpdateSkateboardVisual(bool ridingBoard, bool isMoving)
+    {
+        if (skateboardVisual == null) return false;
+        skateboardVisual.enabled = ridingBoard;
+        if (!ridingBoard)
+        {
+            skateCycleTime = 0f;
+            wasMovingOnSkateboard = false;
+            return false;
+        }
+
+        if (isMoving)
+        {
+            if (!wasMovingOnSkateboard)
+                skateCycleTime = 0f;
+            else
+                skateCycleTime = (skateCycleTime + Time.deltaTime) % SkateCyclePeriod;
+        }
+        else
+        {
+            skateCycleTime = 0f;
+        }
+        wasMovingOnSkateboard = isMoving;
+
+        Vector2 dir = isMoving ? _movement : Facing;
+        bool vertical = Mathf.Abs(dir.y) > Mathf.Abs(dir.x);
+
+        if (vertical && skateboardVerticalSprite != null)
+        {
+            skateboardVisual.sprite = skateboardVerticalSprite;
+            skateboardVisual.flipX = false;
+            skateboardVisual.flipY = dir.y < 0f;
+        }
+        else if (skateboardHorizontalSprite != null)
+        {
+            skateboardVisual.sprite = skateboardHorizontalSprite;
+            skateboardVisual.flipY = false;
+            skateboardVisual.flipX = dir.x < 0f;
+        }
+
+        Vector2 baseOffset = vertical ? skateboardVerticalOffset : skateboardHorizontalOffset;
+        bool pushing = isMoving && skateCycleTime < SkatePushDuration;
+        float bob = isMoving ? Mathf.Sin(Time.time * 16f) * 0.014f : 0f;
+        float pushDip = pushing ? -0.015f : 0f;
+        skateboardVisual.transform.localPosition = new Vector3(baseOffset.x, baseOffset.y + bob + pushDip, 0f);
+
+        float tilt = 0f;
+        if (isMoving)
+        {
+            if (vertical)
+                tilt = -dir.x * 4f + Mathf.Sin(Time.time * 9f) * 1.4f;
+            else
+                tilt = dir.y * 4f + (pushing ? (dir.x >= 0f ? 2.5f : -2.5f) : Mathf.Sin(Time.time * 9f) * 1.2f);
+        }
+        skateboardVisual.transform.localRotation = Quaternion.Euler(0f, 0f, tilt);
+        return pushing;
     }
     
     private void UpdateAnimatorTwoDirections(Vector2 movement)
@@ -195,16 +268,20 @@ public class PlayerController : MonoBehaviour
         _animator.SetBool(Moving,moving);
     }
 
-    private void UpdateAnimator(Vector2 movement)
+    private void UpdateAnimator(Vector2 movement, bool ridingBoard = false, bool skatePushing = false)
     {
-        bool moving = movement.x!=0 || movement.y!=0;
+        bool moving = movement.x != 0 || movement.y != 0;
 
         if (moving)
         {
-            
-            _animator.SetFloat(HorizontalMovement,movement.x);
-            _animator.SetFloat(VerticalMovement,movement.y);
+            _animator.SetFloat(HorizontalMovement, movement.x);
+            _animator.SetFloat(VerticalMovement, movement.y);
             _previousMovement = movement;
+            if (ridingBoard)
+            {
+                _animator.SetFloat(PreviousHorizontalMovement, movement.x);
+                _animator.SetFloat(PreviousVerticalMovement, movement.y);
+            }
         }
         else
         {
@@ -212,7 +289,7 @@ public class PlayerController : MonoBehaviour
             _animator.SetFloat(PreviousVerticalMovement, _previousMovement.y);
         }
 
-        _animator.SetBool(Moving,moving);
+        _animator.SetBool(Moving, ridingBoard ? skatePushing : moving);
     }
 
     public void Death()
