@@ -1,7 +1,6 @@
 using UnityEngine;
 
-// Adapter only: sandbox demo boss/door own every inventory change. _Game is untouched.
-// Outcome events make this independent of IInteractable component ordering.
+// Reacts to dispatch and delivery outcomes after the inventory has been updated.
 public class DeliveryDialogue : MonoBehaviour
 {
     [SerializeField] private DialogueController controller;
@@ -87,6 +86,10 @@ public class DeliveryDialogue : MonoBehaviour
     private void ShowParcelsGiven(GameObject player) => Show(parcelsGiven, player);
     private void ShowDeliveriesPending(GameObject player) => Show(deliveriesPending, player);
     private void ShowShiftCompleted(GameObject player) => Show(shiftCompleted, player);
-    private void ShowDeliveryAccepted(GameObject player) => Show(deliveryAccepted, player);
+    private void ShowDeliveryAccepted(GameObject player)
+    {
+        DialogueDataSO receipt = TryGetComponent(out BakeryIncident bakery) ? bakery.TakeReceipt(player) : deliveryAccepted;
+        Show(receipt, player);
+    }
     private void ShowWrongAddress(GameObject player) => Show(wrongAddress, player);
 }

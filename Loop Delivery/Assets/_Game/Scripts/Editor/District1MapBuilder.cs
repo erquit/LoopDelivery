@@ -22,6 +22,7 @@ public static class District1MapBuilder
     private static readonly string[] SpriteSheetFolders =
         { "Assets/_Game/Sprites/FigmaImports", "Assets/_Game/Sprites/Props", "Assets/_Game/Sprites/Tiles" };
     private const string TownSheet = "Assets/_Game/Sprites/Tiles/TownGround_16x16.png";
+    private const string RoadMarkingSprites = "Assets/_Game/Sprites/Tiles/RoadMarkings";
     private const string CanalSheet = "Assets/_Game/Sprites/Tiles/MuddyCanal_16x16.png";
     private const string BridgeSheet = "Assets/_Game/Sprites/Tiles/CanalBridge_16x16.png";
     private const string MainScenePath = "Assets/_Game/Scenes/Main.unity";
@@ -31,7 +32,6 @@ public static class District1MapBuilder
     private const int GroundOrder = -30;
     private const int BridgeOrder = -25;
     private const int DecalOrder = -15;
-    private const int InteriorBuildingOrder = -12;
     private const int ArtOrder = 0;
     private const float CameraSize = 8f;
 
@@ -351,6 +351,12 @@ public static class District1MapBuilder
             case '=': return "Town_Asphalt";
             case '-': return "Town_Asphalt_DashH";
             case '|': return "Town_Asphalt_DashV";
+            case '+': return "Town_Road_Cross";
+            case '>': return "Town_Road_T_East";
+            case 'v': return "Town_Road_T_South";
+            case 'L': return "Town_Road_Turn_NE";
+            case 'J': return "Town_Road_Turn_NW";
+            case 'p': return "Town_Plaza_DashH";
             case '#': return "Town_Hedge";
             case 'w':
             case 'B':
@@ -389,7 +395,13 @@ public static class District1MapBuilder
                 char c = l.At(p.x, p.y);
                 if (c == 'x')
                     continue;
-                c = c switch { '#' => '_', '-' or '|' => '=', _ => c };
+                c = c switch
+                {
+                    '#' => '_',
+                    '-' or '|' or '+' or '>' or 'v' or 'L' or 'J' => '=',
+                    'p' => 'P',
+                    _ => c
+                };
                 found[i] = c;
                 votes[c] = votes.TryGetValue(c, out int n) ? n + 1 : 1;
                 break;
@@ -503,7 +515,9 @@ public static class District1MapBuilder
         EnsureFolder(TileFolder);
         EnsureFolder(Path.GetDirectoryName(PrefabPath)!.Replace('\\', '/'));
 
-        var tiles = new TileSet(TownSheet, CanalSheet, BridgeSheet);
+        var roadSprites = AssetDatabase.FindAssets("t:Texture2D", new[] { RoadMarkingSprites })
+            .Select(AssetDatabase.GUIDToAssetPath);
+        var tiles = new TileSet(new[] { TownSheet, CanalSheet, BridgeSheet }.Concat(roadSprites).ToArray());
         Dictionary<Vector2Int, BridgeCell> bridges = LayOutBridges(layout);
 
         var root = new GameObject(RootName);
@@ -543,8 +557,6 @@ public static class District1MapBuilder
             }
             var instance = (GameObject)PrefabUtility.InstantiatePrefab(art, buildings);
             PlaceBottomLeft(instance, cell, scale);
-            if (name == "CourierDepot")
-                instance.GetComponentInChildren<SpriteRenderer>().sortingOrder = InteriorBuildingOrder;
         }
 
         Transform props = Child(root, "Props");

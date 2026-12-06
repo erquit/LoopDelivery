@@ -388,7 +388,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1721803202361236182, guid: b9361da8156919d498d07b3d0247fffc, type: 3}
       propertyPath: m_Name
-      value: TheBackery
+      value: TheBakery
       objectReference: {fileID: 0}
     - target: {fileID: 3830371605925115255, guid: b9361da8156919d498d07b3d0247fffc, type: 3}
       propertyPath: m_LocalPosition.x

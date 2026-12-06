@@ -175,7 +175,7 @@ public static class DialogueSceneSetup
 
             MinimapLandmark bakeryLandmark = minimap != null
                 ? minimap.Landmarks.FirstOrDefault(l => l != null &&
-                    (l.gameObject.name.Contains("Backery") || l.gameObject.name.Contains("Bakery")))
+                    l.gameObject.name.Contains("Bakery"))
                 : null;
             if (bakeryLandmark != null)
             {

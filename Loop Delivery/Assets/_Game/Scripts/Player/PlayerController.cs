@@ -8,6 +8,8 @@ public class PlayerController : MonoBehaviour
     [Header("Movement Settings")]
     [SerializeField] private float walkingSpeed = 5;
     [SerializeField] private float bikeSpeed = 10;
+    [SerializeField, Min(1f)] private float skateboardSpeedMultiplier = 1.3f;
+    [SerializeField] private SpriteRenderer skateboardVisual;
     [SerializeField] private float movementThreshold = 0.01f;
     [Space(10)]
     [Tooltip("If false the character can move diagonally.")]
@@ -30,6 +32,7 @@ public class PlayerController : MonoBehaviour
     
     private Rigidbody2D _rb;
     private Animator _animator;
+    private CourierMemory memory;
 
     [SerializeField] private bool _isOnBike = false;
 
@@ -71,6 +74,7 @@ public class PlayerController : MonoBehaviour
     {
         _rb = GetComponent<Rigidbody2D>();
         _animator = GetComponent<Animator>();
+        memory = GetComponent<CourierMemory>();
     }
 
     private void OnMove(InputValue value)
@@ -80,7 +84,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnToggleBike(InputValue value)
     {
-        if (!_hasBike) return;
+        if (!_hasBike || memory != null && memory.HasBoard) return;
         _isOnBike = !_isOnBike;
         _animator.SetBool(OnBike, _isOnBike);
         OnBikeToggled?.Invoke(_isOnBike);
@@ -104,13 +108,17 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
-        float speed = _isOnBike ? bikeSpeed : walkingSpeed;
+        float speed = _isOnBike ? bikeSpeed :
+            memory != null && memory.HasBoard ? walkingSpeed * skateboardSpeedMultiplier : walkingSpeed;
         float ds = speed * Time.fixedDeltaTime;
-        _rb.MovePosition(_rb.position + ds*_movement);
+        _rb.MovePosition(_rb.position + ds * Vector2.ClampMagnitude(_movement, 1));
     }
 
     private void LateUpdate()
     {
+        if (skateboardVisual != null)
+            skateboardVisual.enabled = !_isOnBike && memory != null && memory.HasBoard;
+
         if (fourDirectionAnimation)
         {
             UpdateAnimator(_movement);

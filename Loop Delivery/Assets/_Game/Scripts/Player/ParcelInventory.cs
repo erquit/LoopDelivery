@@ -7,6 +7,8 @@ public class ParcelInventory : MonoBehaviour
     
     public IReadOnlyList<ParcelDataSO> Parcels => parcels;
     public bool AllDelivered => parcels.Count == 0;
+    public int DeliveryCount { get; private set; }
+    public bool HasMorningDispatch { get; private set; }
 
     public void Add(ParcelDataSO parcel)
     {
@@ -14,13 +16,27 @@ public class ParcelInventory : MonoBehaviour
         parcels.Add(parcel);
     }
 
+    public void AddMorningDispatch(IEnumerable<ParcelDataSO> manifest)
+    {
+        if (HasMorningDispatch) return;
+        foreach (ParcelDataSO parcel in manifest)
+            Add(parcel);
+        HasMorningDispatch = true;
+    }
+
     public int DeliverTo(BuildingDataSO building)
     {
-        return parcels.RemoveAll(p => p.destination == building);
+        int delivered = parcels.RemoveAll(p => p.destination == building);
+        DeliveryCount += delivered;
+        return delivered;
     }
+
+    public bool HasDeliveryFor(BuildingDataSO building) => parcels.Exists(parcel => parcel.destination == building);
 
     public void ResetInventory()
     {
         parcels.Clear();
+        DeliveryCount = 0;
+        HasMorningDispatch = false;
     }
 }

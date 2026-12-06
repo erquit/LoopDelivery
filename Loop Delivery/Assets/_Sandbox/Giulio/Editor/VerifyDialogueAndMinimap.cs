@@ -144,7 +144,7 @@ public static class VerifyDialogueAndMinimap
         dialogue.Continue();
         CheckDialogueLayout(dialogue);
         await Press(Key.Enter);
-        Check(!dialogue.IsOpen && map.PinnedLandmark != null && map.PinnedLandmark.name == "TheBackery",
+        Check(!dialogue.IsOpen && map.PinnedLandmark != null && map.PinnedLandmark.name == "TheBakery",
             "Optional dialogue UnityEvent pins the Bakery");
 
         await Press(Key.M);
@@ -159,7 +159,7 @@ public static class VerifyDialogueAndMinimap
         Check(Time.timeScale == 1 && clock.IsClockRunning, "Closing map restores gameplay");
         CheckPortraitFallbacks(dialogue, player.gameObject);
 
-        MinimapLandmark bakery = map.Landmarks.First(l => l.name == "TheBackery");
+        MinimapLandmark bakery = map.Landmarks.First(l => l.name == "TheBakery");
         player.transform.position = bakery.transform.position;
         map.PinLandmark(bakery);
         Check(map.GetBearing() == "Here", "Pin bearing detects arrival");

@@ -100,7 +100,7 @@ namespace LoopDelivery.Giulio
             camera.backgroundColor = new Color32(24, 34, 39, 255);
             cameraObject.AddComponent<AudioListener>();
 
-            string[] parcelNames = { "PackageToBackery", "PackageToBookshop", "PackageToTownHall" };
+            string[] parcelNames = { "PackageToBakery", "PackageToBookshop", "PackageToTownHall" };
             ParcelDataSO[] parcels = parcelNames.Select(name =>
                 Load<ParcelDataSO>(Common + $"Data/Parcels/{name}.asset")).ToArray();
             GameObject systems = new("District 1 · session and HUD");

@@ -10,15 +10,14 @@ public class GameManager : MonoBehaviour
     private bool isGamePaused = false;
 
     [SerializeField] private GameTime loopResetTime = new GameTime(24, 0, 0);
-    [Tooltip("When false, GameManager only resets when triggered by events (e.g. PrototypeForcedNightEvent at 00:00).")]
-    [SerializeField] private bool autoResetAtLoopTime = false;
+    [SerializeField] private bool autoResetAtLoopTime;
     [SerializeField] private ScreenFader fader;
     [SerializeField] private PlayerLoopReset player;
     [SerializeField] private CameraFollow2D cameraFollow;
 
     public static bool isResetting = false;
 
-    void Awake()
+    private void Awake()
     {
         if (Instance != null && Instance != this) return;
         Instance = this;
@@ -26,11 +25,10 @@ public class GameManager : MonoBehaviour
 
     private void OnDestroy()
     {
-        if (Instance == this)
-            Instance = null;
+        if (Instance == this) Instance = null;
     }
 
-    void Start()
+    private void Start()
     {
         if (GlobalClockManager.Instance == null)
         {
@@ -42,9 +40,8 @@ public class GameManager : MonoBehaviour
 
     private void SubscribeToClock()
     {
-        if (!autoResetAtLoopTime) return;
-        if (FindFirstObjectByType<PrototypeForcedNightEvent>() != null) return;
-        if (GlobalClockManager.Instance != null)
+        if (autoResetAtLoopTime && FindFirstObjectByType<MorningShift>() == null &&
+            FindFirstObjectByType<PrototypeForcedNightEvent>() == null && GlobalClockManager.Instance != null)
             GlobalClockManager.Instance.SubscribeToGameTime(loopResetTime, ResetGameLoop);
     }
 
@@ -59,26 +56,40 @@ public class GameManager : MonoBehaviour
         Debug.Log("Resetting game loop...");
 
         isResetting = true;
-        ResumeGame();
+        if (GlobalClockManager.Instance != null)
+            GlobalClockManager.Instance.StopClock(false);
+        isGamePaused = false;
+        Time.timeScale = 0f;
 
-        if (fader == null) fader = ScreenFader.Instance;
-        if (fader != null) yield return fader.FadeOut();
-
-        yield return SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().buildIndex);
+        ScreenFader screen = fader != null ? fader : ScreenFader.Instance;
+        if (screen != null) yield return screen.FadeOut();
 
         if (player == null) player = FindFirstObjectByType<PlayerLoopReset>();
         if (cameraFollow == null) cameraFollow = FindFirstObjectByType<CameraFollow2D>();
+        if (player != null && player.TryGetComponent(out ParcelInventory inventory))
+            inventory.ResetInventory();
+        if (player != null && player.TryGetComponent(out CourierMemory memory))
+        {
+            memory.BeginNewMorning();
+            if (player.TryGetComponent(out PlayerController movement)) movement.DismountBike();
+        }
 
-        GameObject respawn = GameObject.FindWithTag("Respawn");
-        if (player != null && respawn != null)
-            player.ResetForNewLoop(respawn.transform.position);
-        if (cameraFollow != null)
-            cameraFollow.SnapToTarget();
+        // The camera survives the scene. The next post office needs the street settings to exit correctly.
+        var postOffice = FindFirstObjectByType<PostOffice>();
+        if (postOffice != null) postOffice.RestoreStreetCamera();
+        yield return SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().buildIndex);
 
-        SubscribeToClock();   // the reload created a brand-new clock
+        if (FindFirstObjectByType<PostOffice>() == null)
+        {
+            GameObject spawn = GameObject.FindWithTag("Respawn");
+            if (player != null && spawn != null) player.ResetForNewLoop(spawn.transform.position);
+            if (cameraFollow != null) cameraFollow.SnapToTarget();
+            SubscribeToClock();
+            Time.timeScale = 1f;
+        }
 
         yield return new WaitForSecondsRealtime(0.5f);
-        if (fader != null) yield return fader.FadeIn();
+        if (screen != null) yield return screen.FadeIn();
 
         isResetting = false;
     }

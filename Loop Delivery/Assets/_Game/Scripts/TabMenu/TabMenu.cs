@@ -1,6 +1,7 @@
 using System;
 using TMPro;
 using UnityEngine;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
@@ -19,10 +20,14 @@ public class TabMenu : MonoBehaviour
     private static readonly Color InactiveTabText = new Color32(247, 235, 207, 255);
 
     public GameObject NotebookPanel;
-    public bool IsOpen => NotebookPanel != null && NotebookPanel.activeSelf;
+    public bool IsOpen => NotebookPanel != null && NotebookPanel.activeInHierarchy;
 
     [SerializeField]
     private Tab[] tabs;
+    [SerializeField] private Button rewindButton;
+    [SerializeField] private GameObject rewindPrompt;
+    [SerializeField] private Button confirmRewindButton;
+    [SerializeField] private Button cancelRewindButton;
 
     public event Action<bool> OnNotebookToggled;
     public event Action<int> OnTabChanged;
@@ -32,6 +37,10 @@ public class TabMenu : MonoBehaviour
 
     private void Awake()
     {
+        if (rewindButton != null) rewindButton.onClick.AddListener(OpenRewindPrompt);
+        if (confirmRewindButton != null) confirmRewindButton.onClick.AddListener(ConfirmRewind);
+        if (cancelRewindButton != null) cancelRewindButton.onClick.AddListener(CloseRewindPrompt);
+
         if (tabs != null)
         {
             for (int i = 0; i < tabs.Length; i++)
@@ -47,6 +56,15 @@ public class TabMenu : MonoBehaviour
     {
         if (NotebookPanel != null)
             NotebookPanel.SetActive(false);
+        if (rewindButton != null)
+            rewindButton.gameObject.SetActive(FindFirstObjectByType<MorningShift>() != null);
+    }
+
+    private void OnDestroy()
+    {
+        if (rewindButton != null) rewindButton.onClick.RemoveListener(OpenRewindPrompt);
+        if (confirmRewindButton != null) confirmRewindButton.onClick.RemoveListener(ConfirmRewind);
+        if (cancelRewindButton != null) cancelRewindButton.onClick.RemoveListener(CloseRewindPrompt);
     }
 
     private void Update()
@@ -54,7 +72,8 @@ public class TabMenu : MonoBehaviour
         if (NotebookPanel != null && NotebookPanel.activeSelf &&
             Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
-            CloseNotebook();
+            if (rewindPrompt != null && rewindPrompt.activeSelf) CloseRewindPrompt();
+            else CloseNotebook();
         }
     }
 
@@ -77,7 +96,7 @@ public class TabMenu : MonoBehaviour
 
     public void OpenNotebook()
     {
-        if (NotebookPanel == null || NotebookPanel.activeSelf) return;
+        if (NotebookPanel == null || NotebookPanel.activeSelf || Time.timeScale <= 0f || GameManager.isResetting) return;
 
         resumeClock = GlobalClockManager.Instance != null && GlobalClockManager.Instance.IsClockRunning;
         if (resumeClock)
@@ -97,6 +116,7 @@ public class TabMenu : MonoBehaviour
     {
         if (NotebookPanel == null || !NotebookPanel.activeSelf) return;
 
+        if (rewindPrompt != null) rewindPrompt.SetActive(false);
         NotebookPanel.SetActive(false);
 
         if (GameManager.Instance != null)
@@ -108,6 +128,33 @@ public class TabMenu : MonoBehaviour
             GlobalClockManager.Instance.StartClock();
         resumeClock = false;
         OnNotebookToggled?.Invoke(false);
+    }
+
+    private void OpenRewindPrompt()
+    {
+        if (rewindPrompt == null || GameManager.Instance == null || GameManager.isResetting) return;
+        rewindPrompt.SetActive(true);
+        if (cancelRewindButton != null && EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(cancelRewindButton.gameObject);
+    }
+
+    private void CloseRewindPrompt()
+    {
+        rewindPrompt.SetActive(false);
+        if (rewindButton != null && EventSystem.current != null)
+            EventSystem.current.SetSelectedGameObject(rewindButton.gameObject);
+    }
+
+    private void ConfirmRewind()
+    {
+        var manager = GameManager.Instance;
+        if (manager == null || GameManager.isResetting || rewindPrompt == null || !rewindPrompt.activeInHierarchy)
+            return;
+
+        // Keep the old morning stopped until the replacement scene is loaded.
+        resumeClock = false;
+        CloseNotebook();
+        manager.ResetGameLoop();
     }
 
     private void SelectTab(int index, bool notifyUserSwitch)

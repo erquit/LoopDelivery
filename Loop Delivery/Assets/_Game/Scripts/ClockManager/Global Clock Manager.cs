@@ -59,7 +59,12 @@ public class GlobalClockManager : MonoBehaviour
 
         StartClock();
         Debug.Log("Global Clock Manager initialized.");
-        nextInGameSecondToProcess = 0; // Initialize the next second to process
+        nextInGameSecondToProcess = gameMorningStart.ToTotalSeconds();
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this) Instance = null;
     }
 
     void FixedUpdate()
@@ -86,10 +91,10 @@ public class GlobalClockManager : MonoBehaviour
 
             // Check for time of day changes and invoke the event if it has changed only at the start of a new time of day
             TimeOfDay currentTimeOfDay = GetCurrentTimeOfDay();
-            if (lastTimeOfDay < currentTimeOfDay)
+            if (lastTimeOfDay != currentTimeOfDay)
             {
                 OnTimeOfDayChanged?.Invoke(currentTimeOfDay);
-                lastTimeOfDay++;
+                lastTimeOfDay = currentTimeOfDay;
             }
 
         }
@@ -123,18 +128,16 @@ public class GlobalClockManager : MonoBehaviour
 
         // Keep the float conversion inside the requested second when the clock truncates it.
         realTime = (gameTimeInSeconds - gameClockStartHour * 3600 + 0.01f) / ConversionRate;
-
         if (skipIntermediateEvents)
         {
             nextInGameSecondToProcess = gameTimeInSeconds + 1;
-            TimeOfDay newPhase = GetCurrentTimeOfDay();
-            if (lastTimeOfDay != newPhase)
+            TimeOfDay currentTimeOfDay = GetCurrentTimeOfDay();
+            if (lastTimeOfDay != currentTimeOfDay)
             {
-                lastTimeOfDay = newPhase;
-                OnTimeOfDayChanged?.Invoke(newPhase);
+                lastTimeOfDay = currentTimeOfDay;
+                OnTimeOfDayChanged?.Invoke(currentTimeOfDay);
             }
         }
-
         return true;
     }
 
@@ -143,7 +146,7 @@ public class GlobalClockManager : MonoBehaviour
     public void ResetClock()
     {
         realTime = 0f;
-        nextInGameSecondToProcess = 0; // Reset the next second to process
+        nextInGameSecondToProcess = gameMorningStart.ToTotalSeconds();
         lastTimeOfDay = TimeOfDay.None; // Reset the last time of day
     }
 
@@ -154,16 +157,8 @@ public class GlobalClockManager : MonoBehaviour
 
     public uint GetCurrentGameTimeInSeconds()
     {
-        uint gameTimeInSeconds = (uint)(ConversionRate * realTime);
-
-        uint gameHours = gameClockStartHour + (gameTimeInSeconds / 3600) % 24;
-        uint gameMinutes = gameTimeInSeconds % 3600 / 60;
-
-        uint gameSeconds = gameTimeInSeconds % 60;
-
-        // Debug.Log("Current Game Time: " + gameHours + ":" + gameMinutes + ":" + gameSeconds);
-
-        return gameHours * 3600 + gameMinutes * 60 + gameSeconds; // Return total seconds since start of the game day
+        uint elapsedSeconds = (uint)(ConversionRate * realTime);
+        return Math.Min(gameClockStartHour * 3600 + elapsedSeconds, gameClockEndHour * 3600);
     }
 
     public TimeOfDay GetCurrentTimeOfDay()

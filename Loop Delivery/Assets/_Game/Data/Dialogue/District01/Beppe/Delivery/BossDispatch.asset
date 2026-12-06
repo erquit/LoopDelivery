@@ -17,10 +17,11 @@ MonoBehaviour:
   - speakerProfile: {fileID: 0}
     speaker: "Beppe \xB7 dispatch"
     portraitOverride: {fileID: 0}
-    text: Here are three parcels to deliver! Good luck!
+    text: Here are four parcels to deliver! Good luck!
   - speakerProfile: {fileID: 0}
     speaker: "Beppe \xB7 dispatch"
     portraitOverride: {fileID: 0}
-    text: Take them to the Bakery, Bookshop and Town Hall. Press M to open the map
-      and pin a destination.
+    text: Take them to the Bakery, Bookshop, Town Hall and Nico by the fountain. The
+      Bakery parcel is a shutoff valve for Rosa's oven; keep it on top. Press M to
+      open the map and pin a destination.
   optionalActionLabel: 

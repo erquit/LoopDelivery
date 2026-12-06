@@ -48,7 +48,7 @@ public class MinimapController : MonoBehaviour
 
         Transform helpTransform = expandedPanel.transform.Find("Help");
         if (helpTransform != null && helpTransform.TryGetComponent(out TMP_Text helpText))
-            helpText.text = "Click any stop or map icon to pin / unpin    M / Esc Close";
+            helpText.text = "Tan roads · Green footpaths    Click a stop to pin    M / Esc Close";
     }
 
     private void Start()
@@ -172,7 +172,8 @@ public class MinimapController : MonoBehaviour
         if (PinnedLandmark != null && !IsVisible(PinnedLandmark)) ClearPin();
         smallView.SetVerticesDirty();
         if (pinText != null)
-            pinText.text = string.Empty;
+            pinText.text = PinnedLandmark == null ? "Oakhaven  |  M Map" :
+                PinnedLandmark.displayName + " | " + GetBearing();
         if (!IsExpanded) return;
         expandedView.SetVerticesDirty();
         var legend = new StringBuilder("DELIVERY STOPS\n\n");

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 [RequireComponent(typeof(PlayerController))]
@@ -12,6 +13,8 @@ public class PlayerInteractor : MonoBehaviour
     [SerializeField] private LayerMask interactableLayer;
 
     private PlayerController player;
+    private readonly List<Collider2D> candidates = new();
+    private readonly List<IInteractable> candidateActions = new();
 
     public LayerMask InteractableLayer => interactableLayer;
     public float ProbeDistance => probeDistance;
@@ -24,8 +27,13 @@ public class PlayerInteractor : MonoBehaviour
 
     private void OnInteract()
     {
-        foreach (var interactable in FindInteractables())
-            interactable.Interact(gameObject);
+        if (Time.timeScale <= 0f || GameManager.isResetting) return;
+        Collider2D target = FindActiveTargetCollider();
+        if (target == null) return;
+
+        foreach (var interactable in target.GetComponents<IInteractable>())
+            if (IsAvailable(interactable))
+                interactable.Interact(gameObject);
     }
 
     private Vector2 GetProbeCenter(Vector2 facing)
@@ -36,19 +44,31 @@ public class PlayerInteractor : MonoBehaviour
     public Collider2D FindActiveTargetCollider()
     {
         if (player == null) return null;
+
         Vector2 probeCenter = GetProbeCenter(player.Facing);
-        return Physics2D.OverlapCircle(probeCenter, probeRadius, interactableLayer);
+        var filter = new ContactFilter2D { useTriggers = true };
+        filter.SetLayerMask(interactableLayer);
+        Physics2D.OverlapCircle(probeCenter, probeRadius, filter, candidates);
+
+        Collider2D nearest = null;
+        float nearestDistance = float.PositiveInfinity;
+        foreach (Collider2D candidate in candidates)
+        {
+            float distance = ((Vector2)candidate.bounds.center - probeCenter).sqrMagnitude;
+            if (distance >= nearestDistance) continue;
+
+            candidate.GetComponents(candidateActions);
+            if (!candidateActions.Exists(IsAvailable)) continue;
+
+            nearest = candidate;
+            nearestDistance = distance;
+        }
+
+        return nearest;
     }
 
-    private IInteractable[] FindInteractables()
-    {
-        Collider2D hit = FindActiveTargetCollider();
-
-        if (hit == null)
-            return System.Array.Empty<IInteractable>();
-
-        return hit.GetComponents<IInteractable>();
-    }
+    private static bool IsAvailable(IInteractable interactable) =>
+        interactable is not Behaviour behaviour || behaviour.isActiveAndEnabled;
 
     private void OnDrawGizmosSelected()
     {
