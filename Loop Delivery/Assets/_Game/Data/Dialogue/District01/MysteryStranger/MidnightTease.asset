@@ -22,11 +22,12 @@ MonoBehaviour:
   - speakerProfile: {fileID: 0}
     speaker: ???
     portraitOverride: {fileID: 0}
-    text: Feel that chill rolling down from the Hilltop Observatory?  A black fog
-      is coming...
+    text: Feel that chill rolling down from the <b><color=#8A4219>Hilltop Observatory</color></b>?
+      A <b><color=#8A4219>black fog</color></b> is coming...
   - speakerProfile: {fileID: 0}
     speaker: ???
     portraitOverride: {fileID: 0}
     text: ...you'll see what awaits you soon enough. I hope you're smart enough to
       figure out what's really going on with that little notebook you have.
   optionalActionLabel: 
+  hidePortrait: 0

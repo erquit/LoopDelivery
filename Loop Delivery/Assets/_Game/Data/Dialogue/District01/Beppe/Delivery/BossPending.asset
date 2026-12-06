@@ -17,6 +17,7 @@ MonoBehaviour:
   - speakerProfile: {fileID: 0}
     speaker: Beppe
     portraitOverride: {fileID: 0}
-    text: I already gave you the parcels. Collect the remaining signatures, then
-      come back to me.
+    text: I already gave you the parcels. Collect the <b><color=#8A4219>remaining
+      signatures</color></b>, then come back to me.
   optionalActionLabel: 
+  hidePortrait: 0

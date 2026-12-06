@@ -4,6 +4,7 @@ using UnityEngine;
 public class BossNPC : MonoBehaviour, IInteractable
 {
     [SerializeField] private ParcelDataSO[] parcelsToGive;
+    [SerializeField] private bool rememberDispatchOnCourier;
     private bool alreadyGave = false;
 
     public event Action<GameObject> OnParcelsGiven;
@@ -15,7 +16,7 @@ public class BossNPC : MonoBehaviour, IInteractable
         if (interactor == null || !interactor.TryGetComponent(out ParcelInventory inventory))
             return;
 
-        if (alreadyGave)
+        if (rememberDispatchOnCourier ? inventory.HasMorningDispatch : alreadyGave)
         {
             if (inventory.AllDelivered)
             {
@@ -30,8 +31,11 @@ public class BossNPC : MonoBehaviour, IInteractable
             return;
         }
 
-        foreach (ParcelDataSO parcel in parcelsToGive)
-            inventory.Add(parcel);
+        if (rememberDispatchOnCourier)
+            inventory.AddMorningDispatch(parcelsToGive);
+        else
+            foreach (ParcelDataSO parcel in parcelsToGive)
+                inventory.Add(parcel);
 
         alreadyGave = true;
         Debug.Log($"Boss: Here are {parcelsToGive.Length} parcels to deliver! Good luck!");

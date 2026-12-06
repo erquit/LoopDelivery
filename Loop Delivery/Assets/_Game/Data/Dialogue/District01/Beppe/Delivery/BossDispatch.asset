@@ -17,10 +17,16 @@ MonoBehaviour:
   - speakerProfile: {fileID: 0}
     speaker: "Beppe \xB7 dispatch"
     portraitOverride: {fileID: 0}
-    text: Here are three parcels to deliver! Good luck!
+    text: Here are four parcels to deliver! Good luck!
+    predictionText: Four parcels. Bakery, Bookshop, Town Hall, Nico. I'll keep <b><color=#8A4219>Rosa's
+      shutoff valve</color></b> on top. And M opens the map. Have I got it?
+    predictionSkipLines: 1
   - speakerProfile: {fileID: 0}
     speaker: "Beppe \xB7 dispatch"
     portraitOverride: {fileID: 0}
-    text: Take them to the Bakery, Bookshop and Town Hall. Press M to open the map
-      and pin a destination.
+    text: Take them to the <b><color=#8A4219>Bakery, Bookshop, Town Hall and Nico</color></b>
+      by the fountain. The Bakery parcel is a <b><color=#8A4219>shutoff valve for
+      Rosa's oven</color></b>; keep it on top. <b><color=#8A4219>Press M</color></b>
+      to open the map and pin a destination.
   optionalActionLabel: 
+  hidePortrait: 0

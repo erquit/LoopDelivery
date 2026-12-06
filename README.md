@@ -9,6 +9,8 @@ Developed for the **Videogame Design and Programming** course at **Politecnico d
 ## Game Design Document (GDD)
 The full Game Design Document can be found in this repo.
 
+District 1's post-office facade, mailbox, parcel props, and kiosks use [Modern Exteriors by LimeZu](https://limezu.itch.io/modernexteriors). The [District 1 texture-pack inventory](DISTRICT-1-TEXTURE-PACK.md) records the source files.
+
 ---
 
 ## Development Team

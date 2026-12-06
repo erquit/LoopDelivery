@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: Nico Delivery
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 55a8e8bdba9fa404cb1c63240f585ec2, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 55a8e8bdba9fa404cb1c63240f585ec2, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: My bearings! Thanks. I ordered them when I still had a board to put them
+      in.
+    predictionText: Your bearings, Nico. And I remember the board in <b><color=#8A4219>Lost
+      & Found</color></b>. Blue deck, three scratches, crooked sun. Pulls left, too.
+    predictionSkipLines: 1
+  - speakerProfile: {fileID: 11400000, guid: 55a8e8bdba9fa404cb1c63240f585ec2, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: <b><color=#8A4219>Blue deck, three scratches by the tail, crooked sun sticker</color></b>.
+      Beppe's got it in <b><color=#8A4219>Lost & Found</color></b>. I haven't been
+      to pick it up. If he lets you, ride it here. It pulls a little left.
+  optionalActionLabel: Return the board
+  hidePortrait: 0

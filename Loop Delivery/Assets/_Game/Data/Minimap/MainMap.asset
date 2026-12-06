@@ -18,4 +18,113 @@ MonoBehaviour:
     y: -29
     width: 71
     height: 58
-  paths: []
+  paths:
+  - name: West Avenue
+    points:
+    - {x: -24.5, y: -25.5}
+    - {x: -24.5, y: 27.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
+    dashed: 0
+  - name: Market Street
+    points:
+    - {x: -24.5, y: 13.5}
+    - {x: -2.5, y: 13.5}
+    - {x: -2.5, y: -5.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
+    dashed: 0
+  - name: Clock Steps Avenue
+    points:
+    - {x: -2.5, y: 13.5}
+    - {x: -2.5, y: 27.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
+    dashed: 0
+  - name: Canal Road and bridge
+    points:
+    - {x: -34, y: -5.5}
+    - {x: 34, y: -5.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
+    dashed: 0
+  - name: East Canal Avenue
+    points:
+    - {x: 10.5, y: -5.5}
+    - {x: 10.5, y: -25.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
+    dashed: 0
+  - name: South Loop
+    points:
+    - {x: -24.5, y: -23.5}
+    - {x: -24.5, y: -25.5}
+    - {x: 10.5, y: -25.5}
+    color: {r: 0.8862745, g: 0.7921569, b: 0.59607846, a: 1}
+    dashed: 0
+  - name: Post Office walk
+    points:
+    - {x: -2, y: -24.5}
+    - {x: -2, y: -22.55}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Post Office garden walk
+    points:
+    - {x: -2, y: -23.45}
+    - {x: -7.5, y: -23.45}
+    - {x: -7.5, y: -9.5}
+    - {x: -2.5, y: -9.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Market Plaza walk
+    points:
+    - {x: -24.5, y: 13.5}
+    - {x: -13.5, y: 13.5}
+    - {x: -13.5, y: 1.5}
+    - {x: -2.5, y: 1.5}
+    - {x: -2.5, y: -5.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: West Plaza court
+    points:
+    - {x: -13.5, y: 1.5}
+    - {x: -18.5, y: 1.5}
+    - {x: -18.5, y: 6.5}
+    - {x: -13.5, y: 6.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Plaza crossing and east court
+    points:
+    - {x: -2.5, y: -9.5}
+    - {x: -2.5, y: -0.5}
+    - {x: 1.5, y: -0.5}
+    - {x: 1.5, y: 6.5}
+    - {x: -2.5, y: 6.5}
+    - {x: -2.5, y: 13.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Bakery approach
+    points:
+    - {x: -14.5, y: 13.5}
+    - {x: -14.5, y: 15.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Bookshop approach
+    points:
+    - {x: -16.5, y: -5.5}
+    - {x: -16.5, y: -3.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Town Hall approach
+    points:
+    - {x: 18.5, y: -5.5}
+    - {x: 18.5, y: -3.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Canal delivery walk
+    points:
+    - {x: 21.5, y: -5.5}
+    - {x: 21.5, y: -4.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1
+  - name: Elia's lane
+    points:
+    - {x: -29.5, y: -5.5}
+    - {x: -29.5, y: -3.5}
+    color: {r: 0.5019608, g: 0.5686275, b: 0.4117647, a: 1}
+    dashed: 1

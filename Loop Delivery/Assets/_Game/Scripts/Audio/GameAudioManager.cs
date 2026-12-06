@@ -1,5 +1,7 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(AudioSource))]
 public class GameAudioManager : MonoBehaviour
@@ -40,7 +42,7 @@ public class GameAudioManager : MonoBehaviour
 
     private AudioSource sfxSource;
     private bool isPlayingNightTrack;
-    private BossNPC[] bosses;
+    private readonly HashSet<BossNPC> bosses = new();
     private BuildingDoor[] doors;
     private ClueInventory[] clueInventories;
     private PlayerController[] players;
@@ -87,13 +89,11 @@ public class GameAudioManager : MonoBehaviour
 
     private void OnEnable()
     {
-        bosses = FindObjectsByType<BossNPC>(FindObjectsInactive.Include, FindObjectsSortMode.None);
-        foreach (BossNPC boss in bosses)
-        {
-            boss.OnParcelsGiven += HandleParcelsGiven;
-            boss.OnDeliveriesPending += HandleDeliveriesPending;
-            boss.OnShiftCompleted += HandleShiftCompleted;
-        }
+        foreach (BossNPC boss in FindObjectsByType<BossNPC>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            SubscribeToBoss(boss);
+        SceneManager.sceneLoaded += HandleSceneLoaded;
+        SceneManager.sceneUnloaded += HandleSceneUnloaded;
+        PostOffice.DoorUsed += HandleDepotDoorUsed;
 
         doors = FindObjectsByType<BuildingDoor>(FindObjectsInactive.Include, FindObjectsSortMode.None);
         foreach (BuildingDoor door in doors)
@@ -138,16 +138,17 @@ public class GameAudioManager : MonoBehaviour
 
     private void OnDisable()
     {
-        if (bosses != null)
+        SceneManager.sceneLoaded -= HandleSceneLoaded;
+        SceneManager.sceneUnloaded -= HandleSceneUnloaded;
+        PostOffice.DoorUsed -= HandleDepotDoorUsed;
+        foreach (BossNPC boss in bosses)
         {
-            foreach (BossNPC boss in bosses)
-            {
-                if (boss == null) continue;
-                boss.OnParcelsGiven -= HandleParcelsGiven;
-                boss.OnDeliveriesPending -= HandleDeliveriesPending;
-                boss.OnShiftCompleted -= HandleShiftCompleted;
-            }
+            if (boss == null) continue;
+            boss.OnParcelsGiven -= HandleParcelsGiven;
+            boss.OnDeliveriesPending -= HandleDeliveriesPending;
+            boss.OnShiftCompleted -= HandleShiftCompleted;
         }
+        bosses.Clear();
 
         if (doors != null)
         {
@@ -215,6 +216,27 @@ public class GameAudioManager : MonoBehaviour
                 door.OnDoorUsed -= HandleDepotDoorUsed;
             }
         }
+    }
+
+    private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        if (mode != LoadSceneMode.Additive || scene.path != PostOffice.RoomPath) return;
+        foreach (GameObject root in scene.GetRootGameObjects())
+            foreach (BossNPC boss in root.GetComponentsInChildren<BossNPC>(true))
+                SubscribeToBoss(boss);
+    }
+
+    private void HandleSceneUnloaded(Scene scene)
+    {
+        if (scene.path == PostOffice.RoomPath) bosses.RemoveWhere(boss => boss == null);
+    }
+
+    private void SubscribeToBoss(BossNPC boss)
+    {
+        if (!bosses.Add(boss)) return;
+        boss.OnParcelsGiven += HandleParcelsGiven;
+        boss.OnDeliveriesPending += HandleDeliveriesPending;
+        boss.OnShiftCompleted += HandleShiftCompleted;
     }
 
     private void OnDestroy()

@@ -53,12 +53,7 @@ public class DialogueInteractable : MonoBehaviour, IInteractable
                 bool matchesDisplay = !string.IsNullOrWhiteSpace(landmark.displayName) &&
                     landmark.displayName.IndexOf(targetName, StringComparison.OrdinalIgnoreCase) >= 0;
                 bool matchesObject = landmark.gameObject.name.IndexOf(targetName, StringComparison.OrdinalIgnoreCase) >= 0;
-                bool matchesBakeryAlias = targetName.Equals("Bakery", StringComparison.OrdinalIgnoreCase) &&
-                    (landmark.gameObject.name.IndexOf("Backery", StringComparison.OrdinalIgnoreCase) >= 0 ||
-                     (!string.IsNullOrWhiteSpace(landmark.displayName) &&
-                      landmark.displayName.IndexOf("Backery", StringComparison.OrdinalIgnoreCase) >= 0));
-
-                if (matchesDisplay || matchesObject || matchesBakeryAlias)
+                if (matchesDisplay || matchesObject)
                 {
                     minimap.PinLandmark(landmark);
                     return;

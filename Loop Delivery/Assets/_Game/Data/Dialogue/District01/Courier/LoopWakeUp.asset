@@ -24,5 +24,11 @@ MonoBehaviour:
     portraitOverride: {fileID: 0}
     text: "Hold on\u2014my notebook! All my clues and memories are still here. The
       whole day just reset... I need to figure out what's causing this."
+  - speakerProfile: {fileID: 0}
+    speaker: Courier
+    portraitOverride: {fileID: 0}
+    text: Rosa's oven valve. I'll <b><color=#8A4219>get to the bakery first</color></b>,
+      as fast as I can. If I get that valve to her in time, maybe I can stop the
+      fire.
   optionalActionLabel: 
   hidePortrait: 1

@@ -127,8 +127,8 @@ RectTransform:
   - {fileID: 2044442674167592500}
   m_Father: {fileID: 7513332521864439069}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.37, y: 0.04}
-  m_AnchorMax: {x: 0.77, y: 0.21}
+  m_AnchorMin: {x: 0.23, y: 0.04}
+  m_AnchorMax: {x: 0.63, y: 0.21}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -653,8 +653,8 @@ RectTransform:
   - {fileID: 6789924357469117734}
   m_Father: {fileID: 7513332521864439069}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.79, y: 0.04}
-  m_AnchorMax: {x: 0.96, y: 0.21}
+  m_AnchorMin: {x: 0.04, y: 0.04}
+  m_AnchorMax: {x: 0.21, y: 0.21}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -1238,6 +1238,7 @@ MonoBehaviour:
   continueButton: {fileID: 2492304239518902210}
   optionalButton: {fileID: 5730777940674093578}
   optionalText: {fileID: 7687680270443602445}
+  courierSpeaker: {fileID: 11400000, guid: 186590135acdfa04bbc8580419f21d4f, type: 2}
   portraitImage: {fileID: 2166657593992750883}
   defaultPortrait: {fileID: 21300000, guid: b9ee362813372434c806020dee74fad0, type: 3}
 --- !u!1 &4918043465084086243
@@ -1351,8 +1352,8 @@ RectTransform:
   - {fileID: 4585679141863128483}
   m_Father: {fileID: 7513332521864439069}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.04, y: 0.04}
-  m_AnchorMax: {x: 0.3, y: 0.21}
+  m_AnchorMin: {x: 0.7, y: 0.04}
+  m_AnchorMax: {x: 0.96, y: 0.21}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}

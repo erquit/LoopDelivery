@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: Courier
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Courier
-  portrait: {fileID: 21300000, guid: b9ee362813372434c806020dee74fad0, type: 3}
+  portrait: {fileID: 21300000, guid: 335e89cadc7a5b14cafeaa0ad190c046, type: 3}

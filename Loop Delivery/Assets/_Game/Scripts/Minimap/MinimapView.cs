@@ -6,6 +6,7 @@ using UnityEngine;
 public class MinimapView : UnityEngine.UI.MaskableGraphic
 {
     [SerializeField] private MinimapController controller;
+    [SerializeField] private UnityEngine.UI.Image mapArtwork;
     [SerializeField, Min(1)] private float markerSize = 5f;
     [SerializeField, Min(1)] private float pathThickness = 2f;
     [SerializeField] private Color pinColor = new Color32(170, 68, 51, 255);
@@ -57,6 +58,34 @@ public class MinimapView : UnityEngine.UI.MaskableGraphic
         if (controller == null || controller.Data == null) return;
         Rect area = GetMapArea();
         MinimapDataSO data = controller.Data;
+        if (mapArtwork == null || !mapArtwork.isActiveAndEnabled || mapArtwork.sprite == null)
+            DrawSchematic(mesh, data, area);
+
+        foreach (MinimapLandmark landmark in controller.Landmarks)
+        {
+            if (!controller.IsVisible(landmark)) continue;
+            bool pinned = landmark == controller.PinnedLandmark;
+            bool selected = controller.IsExpanded && landmark == controller.SelectedLandmark;
+            Vector2 point = data.Project(landmark.transform.position, area);
+            if (selected && !pinned)
+                DrawDiamond(mesh, point, markerSize * 1.45f, inkColor);
+            DrawHouse(mesh, point, landmark.markerColor);
+            if (pinned)
+            {
+                DrawDiamond(mesh, point, markerSize * 1.3f, pinColor);
+                DrawHouse(mesh, point, paperColor);
+            }
+        }
+        if (controller.Player != null)
+        {
+            Vector2 point = data.Project(controller.Player.position, area);
+            DrawDiamond(mesh, point, markerSize, inkColor);
+            DrawDiamond(mesh, point, markerSize * .65f, paperColor);
+        }
+    }
+
+    private void DrawSchematic(UnityEngine.UI.VertexHelper mesh, MinimapDataSO data, Rect area)
+    {
         DrawGrid(mesh, data, area);
         if (data.paths != null)
         {
@@ -72,29 +101,6 @@ public class MinimapView : UnityEngine.UI.MaskableGraphic
                             path.dashed, pathThickness + (pass == 0 ? 2f : 0f));
                 }
             }
-        }
-
-        foreach (MinimapLandmark landmark in controller.Landmarks)
-        {
-            if (!controller.IsVisible(landmark)) continue;
-            bool pinned = landmark == controller.PinnedLandmark;
-            bool selected = controller.IsExpanded && landmark == controller.SelectedLandmark;
-            Vector2 point = data.Project(landmark.transform.position, area);
-            if (selected && !pinned)
-                DrawDiamond(mesh, point, markerSize * 1.45f, inkColor);
-            DrawHouse(mesh, point, landmark.markerColor);
-            if (pinned)
-            {
-                // A red postal seal behind the house, not a blinking modern GPS marker.
-                DrawDiamond(mesh, point, markerSize * 1.3f, pinColor);
-                DrawHouse(mesh, point, paperColor);
-            }
-        }
-        if (controller.Player != null)
-        {
-            Vector2 point = data.Project(controller.Player.position, area);
-            DrawDiamond(mesh, point, markerSize, inkColor);
-            DrawDiamond(mesh, point, markerSize * .65f, paperColor);
         }
     }
 

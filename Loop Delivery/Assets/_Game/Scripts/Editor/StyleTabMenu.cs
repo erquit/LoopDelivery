@@ -140,15 +140,7 @@ public static class StyleTabMenu
     private static void AttachMapArtBehindView(MinimapView view, Sprite mapArt)
     {
         var vso = new SerializedObject(view);
-        SerializedProperty gridProp = vso.FindProperty("gridColor");
-        if (gridProp != null)
-        {
-            Color gc = gridProp.colorValue;
-            gc.a = 0f;
-            gridProp.colorValue = gc;
-        }
         float markerSize = vso.FindProperty("markerSize")?.floatValue ?? 5f;
-        vso.ApplyModifiedPropertiesWithoutUndo();
 
         Transform parent = view.transform.parent;
         if (parent == null) return;
@@ -192,10 +184,13 @@ public static class StyleTabMenu
 
         var img = artObj.GetComponent<Image>();
         img.sprite = mapArt;
+        img.enabled = true;
         img.color = Color.white;
         img.type = Image.Type.Simple;
         img.preserveAspect = true;
         img.raycastTarget = false;
+        vso.FindProperty("mapArtwork").objectReferenceValue = img;
+        vso.ApplyModifiedPropertiesWithoutUndo();
 
         var fitter = artObj.GetComponent<AspectRatioFitter>();
         if (fitter == null) fitter = artObj.AddComponent<AspectRatioFitter>();

@@ -1409,7 +1409,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1721803202361236182, guid: b9361da8156919d498d07b3d0247fffc, type: 3}
       propertyPath: m_Name
-      value: TheBackery
+      value: TheBakery
       objectReference: {fileID: 0}
     - target: {fileID: 3830371605925115255, guid: b9361da8156919d498d07b3d0247fffc, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1483,7 +1483,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 94c090d286d576c4593324d8f1566f1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MinimapLandmark
-  displayName: The Backery
+  displayName: The Bakery
   markerColor: {r: 0.3137255, g: 0.43137255, b: 0.32156864, a: 1}
   requiredClue: {fileID: 0}
 --- !u!114 &1304676558

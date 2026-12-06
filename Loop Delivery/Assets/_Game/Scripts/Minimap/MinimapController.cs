@@ -172,7 +172,8 @@ public class MinimapController : MonoBehaviour
         if (PinnedLandmark != null && !IsVisible(PinnedLandmark)) ClearPin();
         smallView.SetVerticesDirty();
         if (pinText != null)
-            pinText.text = string.Empty;
+            pinText.text = PinnedLandmark == null ? string.Empty :
+                PinnedLandmark.displayName + " | " + GetBearing();
         if (!IsExpanded) return;
         expandedView.SetVerticesDirty();
         var legend = new StringBuilder("DELIVERY STOPS\n\n");

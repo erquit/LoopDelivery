@@ -13,6 +13,7 @@ public class DialogueController : MonoBehaviour
     [SerializeField] private UnityEngine.UI.Button continueButton;
     [SerializeField] private UnityEngine.UI.Button optionalButton;
     [SerializeField] private TMP_Text optionalText;
+    [SerializeField] private DialogueSpeakerSO courierSpeaker;
     [Header("Portrait")]
     [SerializeField] private UnityEngine.UI.Image portraitImage;
     [Tooltip("Used until a character portrait has been authored. Kept in the prefab, not copied into every dialogue.")]
@@ -23,8 +24,13 @@ public class DialogueController : MonoBehaviour
     private int lineIndex;
     private int openedFrame;
     private bool resumeClock;
+    private CourierMemory courierMemory;
+    private bool tracksPrediction;
+    private bool showingPrediction;
+    private int nextLineIndex;
     private Action completed;
     private Action optionalAction;
+    private GameObject portraitFrame;
     private float defaultSpeakerMinX = 0.24f;
     private float defaultBodyMinX = 0.24f;
     private const float NoPortraitLeftAnchorX = 0.04f;
@@ -37,6 +43,7 @@ public class DialogueController : MonoBehaviour
 
     private void Awake()
     {
+        portraitFrame = panel.transform.Find("PortraitFrame")?.gameObject;
         if (speakerText != null) defaultSpeakerMinX = speakerText.rectTransform.anchorMin.x;
         if (bodyText != null) defaultBodyMinX = bodyText.rectTransform.anchorMin.x;
         panel.SetActive(false);
@@ -66,6 +73,9 @@ public class DialogueController : MonoBehaviour
         dialogue = data;
         this.interactor = interactor;
         lineIndex = 0;
+        courierMemory = interactor != null && interactor.TryGetComponent(out CourierMemory memory) ? memory : null;
+        tracksPrediction = courierSpeaker != null && courierMemory != null &&
+            Array.Exists(data.lines, line => !string.IsNullOrWhiteSpace(line.predictionText));
         openedFrame = Time.frameCount;
         completed = onCompleted;
         optionalAction = onOptionalAction;
@@ -74,7 +84,7 @@ public class DialogueController : MonoBehaviour
         if (GameManager.Instance != null) GameManager.Instance.PauseGame();
         else Time.timeScale = 0f;
         panel.SetActive(true);
-        RefreshLine();
+        ShowLine();
         OnDialogueStarted?.Invoke(data, interactor);
         return true;
     }
@@ -85,51 +95,82 @@ public class DialogueController : MonoBehaviour
         if (!IsOpen || Time.frameCount == openedFrame || Keyboard.current == null) return;
         Keyboard keyboard = Keyboard.current;
         if (keyboard.escapeKey.wasPressedThisFrame) Cancel();
+        else if (keyboard.eKey.wasPressedThisFrame) Continue();
         else if (keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame)
         {
-            if (HasOptionalAction) ChooseOptionalAction();
+            if (CanPredict() || HasOptionalAction) ChooseOptionalAction();
             else Continue();
         }
-        else if (keyboard.eKey.wasPressedThisFrame) Continue();
     }
 
-    private bool HasOptionalAction => lineIndex == dialogue.lines.Length - 1 &&
+    private bool HasOptionalAction => nextLineIndex >= dialogue.lines.Length &&
         !string.IsNullOrWhiteSpace(dialogue.optionalActionLabel) && optionalAction != null;
+
+    private DialogueSpeakerSO SpeakerOf(DialogueDataSO.Line line) =>
+        line.speakerProfile != null ? line.speakerProfile : dialogue.defaultSpeaker;
+
+    private bool IsNpcLine(DialogueDataSO.Line line)
+    {
+        DialogueSpeakerSO speaker = SpeakerOf(line);
+        return speaker != null && speaker != courierSpeaker;
+    }
+
+    private int GetPredictionEnd() =>
+        lineIndex + Mathf.Clamp(dialogue.lines[lineIndex].predictionSkipLines, 0,
+            dialogue.lines.Length - lineIndex - 1);
+
+    private bool CanPredict()
+    {
+        if (!tracksPrediction || showingPrediction || HasOptionalAction ||
+            string.IsNullOrWhiteSpace(dialogue.lines[lineIndex].predictionText))
+            return false;
+
+        int end = GetPredictionEnd();
+        for (int i = lineIndex; i <= end; i++)
+        {
+            if (!IsNpcLine(dialogue.lines[i]) || !courierMemory.HeardOnEarlierMorning(dialogue, i))
+                return false;
+        }
+        return true;
+    }
+
+    private void ShowLine()
+    {
+        showingPrediction = false;
+        nextLineIndex = lineIndex + 1;
+        RefreshLine();
+    }
 
     private void RefreshLine()
     {
         DialogueDataSO.Line line = dialogue.lines[lineIndex];
-        DialogueSpeakerSO speaker = line.speakerProfile != null ? line.speakerProfile : dialogue.defaultSpeaker;
-        speakerText.text = !string.IsNullOrWhiteSpace(line.speaker) ? line.speaker :
-            speaker != null ? speaker.displayName : "";
-        // Explicit line expression > shared character portrait > prefab placeholder.
-        // Set this on every page, including fallback, so the previous speaker's face never leaks.
-        Transform portraitFrame = panel != null ? panel.transform.Find("PortraitFrame") : null;
-        if (dialogue.hidePortrait)
-        {
-            if (portraitFrame != null) portraitFrame.gameObject.SetActive(false);
-            if (portraitImage != null)
-            {
-                portraitImage.sprite = null;
-                portraitImage.enabled = false;
-            }
-            SetTextLeftAnchor(NoPortraitLeftAnchorX, NoPortraitLeftAnchorX);
-        }
-        else
-        {
-            if (portraitFrame != null) portraitFrame.gameObject.SetActive(true);
-            if (portraitImage != null)
-            {
-                portraitImage.sprite = line.portraitOverride != null ? line.portraitOverride :
-                    speaker != null && speaker.portrait != null ? speaker.portrait : defaultPortrait;
-                portraitImage.enabled = portraitImage.sprite != null;
-            }
-            SetTextLeftAnchor(defaultSpeakerMinX, defaultBodyMinX);
-        }
-        bodyText.text = line.text;
-        continueText.text = lineIndex == dialogue.lines.Length - 1 ? "E  Close" : "E  Continue";
-        optionalButton.gameObject.SetActive(HasOptionalAction);
-        optionalText.text = "Enter  " + dialogue.optionalActionLabel;
+        DialogueSpeakerSO speaker = showingPrediction ? courierSpeaker : SpeakerOf(line);
+        speakerText.text = !showingPrediction && !string.IsNullOrWhiteSpace(line.speaker)
+            ? line.speaker : speaker != null ? speaker.displayName : "";
+        Sprite portrait = !showingPrediction && line.portraitOverride != null
+            ? line.portraitOverride : speaker != null ? speaker.portrait : null;
+        SetPortrait(portrait, dialogue.hidePortrait);
+        bodyText.text = showingPrediction ? line.predictionText : line.text;
+        continueText.text = nextLineIndex >= dialogue.lines.Length ? "E  Close" : "E  Continue";
+        bool canPredict = CanPredict();
+        optionalButton.gameObject.SetActive(canPredict || HasOptionalAction);
+        optionalText.text = canPredict ? "Enter  Predict" : "Enter  " + dialogue.optionalActionLabel;
+    }
+
+    private void RememberCurrentLine()
+    {
+        if (tracksPrediction && !showingPrediction && IsNpcLine(dialogue.lines[lineIndex]))
+            courierMemory.RememberDialogueLine(dialogue, lineIndex);
+    }
+
+    private void SetPortrait(Sprite portrait, bool hidden = false)
+    {
+        if (portraitFrame != null) portraitFrame.SetActive(!hidden);
+        SetTextLeftAnchor(hidden ? NoPortraitLeftAnchorX : defaultSpeakerMinX,
+            hidden ? NoPortraitLeftAnchorX : defaultBodyMinX);
+        if (portraitImage == null) return;
+        portraitImage.sprite = hidden ? null : portrait != null ? portrait : defaultPortrait;
+        portraitImage.enabled = portraitImage.sprite != null;
     }
 
     private void SetTextLeftAnchor(float speakerMinX, float bodyMinX)
@@ -151,14 +192,25 @@ public class DialogueController : MonoBehaviour
     public void Continue()
     {
         if (!IsOpen) return;
+        RememberCurrentLine();
         OnLineAdvanced?.Invoke();
-        if (++lineIndex >= dialogue.lines.Length) Close(true);
-        else RefreshLine();
+        lineIndex = nextLineIndex;
+        if (lineIndex >= dialogue.lines.Length) Close(true);
+        else ShowLine();
     }
 
     public void ChooseOptionalAction()
     {
-        if (!IsOpen || !HasOptionalAction) return;
+        if (!IsOpen) return;
+        if (CanPredict())
+        {
+            showingPrediction = true;
+            nextLineIndex = GetPredictionEnd() + 1;
+            RefreshLine();
+            return;
+        }
+        if (!HasOptionalAction) return;
+        RememberCurrentLine();
         Action action = optionalAction;
         Close(true);
         action.Invoke();
@@ -178,6 +230,7 @@ public class DialogueController : MonoBehaviour
         interactor = null;
         completed = null;
         optionalAction = null;
+        courierMemory = null;
         panel.SetActive(false);
         if (GameManager.Instance != null) GameManager.Instance.ResumeGame();
         else Time.timeScale = 1f;

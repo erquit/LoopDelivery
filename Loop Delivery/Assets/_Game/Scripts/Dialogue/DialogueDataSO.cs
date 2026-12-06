@@ -15,6 +15,10 @@ public class DialogueDataSO : ScriptableObject
         [Tooltip("Optional expression portrait for this line. Otherwise uses the speaker/default portrait.")]
         public Sprite portraitOverride;
         [TextArea(3, 8)] public string text;
+        [Tooltip("Short courier paraphrase shown when predicting a line heard on an earlier morning. Leave empty to use the original line.")]
+        [TextArea(1, 3)] public string predictionText;
+        [Tooltip("Additional following lines covered by this prediction. Use only when the paraphrase includes their information.")]
+        [Min(0)] public int predictionSkipLines;
     }
 
     public DialogueSpeakerSO defaultSpeaker;

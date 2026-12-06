@@ -15,6 +15,10 @@ public class BuildingDoor : MonoBehaviour, IInteractable
         if (interactor == null || !interactor.TryGetComponent(out ParcelInventory inventory))
             return;
 
+        if (inventory.HasDeliveryFor(building) && TryGetComponent(out BakeryIncident incident) &&
+            !incident.CanHandOff(interactor))
+            return;
+
         int delivered = inventory.DeliverTo(building);
         if (delivered > 0)
         {
