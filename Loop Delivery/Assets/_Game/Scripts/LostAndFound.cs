@@ -26,6 +26,11 @@ public sealed class LostAndFound : MonoBehaviour, IInteractable
             {
                 playerMemory.BorrowBoard();
                 if (courier.TryGetComponent(out PlayerController movement)) movement.PrepareBorrowedSkateboard();
+                TaskManager tasks = TaskManager.EnsureInstance();
+                tasks.CompleteTask("borrow_skate", notify: true);
+                tasks.AddOrUpdateTask("return_skate",
+                    "Return skateboard to Nico",
+                    "Ride Nico's board back to him by the plaza bench (press C to hop on/off).");
                 UpdateDisplay();
             });
         else

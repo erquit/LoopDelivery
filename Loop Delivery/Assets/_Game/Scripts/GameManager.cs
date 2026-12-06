@@ -17,9 +17,19 @@ public class GameManager : MonoBehaviour
 
     public static bool isResetting = false;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+        isResetting = false;
+    }
+
     private void Awake()
     {
-        if (Instance != null && Instance != this) return;
+        if (Instance != null && Instance != this)
+        {
+            if (Instance.gameObject.scene == gameObject.scene) return;
+        }
         Instance = this;
     }
 
@@ -72,6 +82,8 @@ public class GameManager : MonoBehaviour
             memory.BeginNewMorning();
         if (player != null && player.TryGetComponent(out PlayerController movement))
             movement.ResetTransportForMorning();
+        if (TaskManager.Instance != null)
+            TaskManager.Instance.ResetForNewLoop();
 
         // The camera survives the scene. The next post office needs the street settings to exit correctly.
         var postOffice = FindFirstObjectByType<PostOffice>();

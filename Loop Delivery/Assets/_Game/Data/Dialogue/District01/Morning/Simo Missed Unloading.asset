@@ -17,7 +17,8 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 5f7104cfd0cd8024595211e267f919f6, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Sorry, you missed the lift. The plate's facing away now. Catch it tomorrow
-      <b><color=#8A4219>between ten and 10:35</color></b>.
+    text: Too late, courier, we already finished unloading the barge and moved that
+      crate out of sight. Catch me between <b><color=#8A4219>10:00 and 10:35</color></b>
+      next time if you want to read its address plate.
   optionalActionLabel: 
   hidePortrait: 0

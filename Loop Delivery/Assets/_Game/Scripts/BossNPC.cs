@@ -21,6 +21,9 @@ public class BossNPC : MonoBehaviour, IInteractable
             if (inventory.AllDelivered)
             {
                 Debug.Log("Boss: Congratulations! Your shift is over, no other deliveries for today.");
+                TaskManager tasks = TaskManager.EnsureInstance();
+                tasks.CompleteTask("deliver_parcels", notify: false);
+                tasks.CompleteTask("return_to_boss", notify: true);
                 OnShiftCompleted?.Invoke(interactor);
             }
             else
@@ -39,6 +42,11 @@ public class BossNPC : MonoBehaviour, IInteractable
 
         alreadyGave = true;
         Debug.Log($"Boss: Here are {parcelsToGive.Length} parcels to deliver! Good luck!");
+        TaskManager taskManager = TaskManager.EnsureInstance();
+        taskManager.CompleteTask("talk_to_boss", notify: false);
+        taskManager.AddOrUpdateTask("deliver_parcels",
+            $"Deliver morning parcels ({inventory.Parcels.Count} left)",
+            "Check your Packages tab for delivery stops, then report back to Beppe.");
         OnParcelsGiven?.Invoke(interactor);
     }
 }

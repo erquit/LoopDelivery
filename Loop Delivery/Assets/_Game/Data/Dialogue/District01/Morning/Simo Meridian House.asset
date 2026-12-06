@@ -17,15 +17,16 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 5f7104cfd0cd8024595211e267f919f6, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: There, watch the crate turn. You can still read the old name.
-    predictionText: 'I remember: <b><color=#8A4219>Meridian House</color></b>, with
-      a sun over three waves. Here, I''ve got it in my notebook.'
+    text: Right on time! Look down at the crate we're lifting off the barge, you
+      can read the brass address plate clearly from here.
+    predictionText: 'I remember that crate: <b><color=#8A4219>Meridian House</color></b>,
+      marked with a sun over three waves. Already got it down in my notebook.'
     predictionSkipLines: 1
   - speakerProfile: {fileID: 11400000, guid: 5f7104cfd0cd8024595211e267f919f6, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: <b><color=#8A4219>Meridian House</color></b>. See the <b><color=#8A4219>sun
-      over the three waves</color></b>? Draw it quick. It's facing the far bank on
-      the way back.
+    text: It says <b><color=#8A4219>Meridian House</color></b>, right under a <b><color=#8A4219>sun
+      over three waves</color></b>. Better jot that down, once we haul it across
+      the canal, you won't see that mark again today.
   optionalActionLabel: 
   hidePortrait: 0

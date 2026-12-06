@@ -43,17 +43,25 @@ public class GlobalClockManager : MonoBehaviour
 
     private uint nextInGameSecondToProcess = 0; // Track the next second to process for event triggering
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStaticState()
+    {
+        Instance = null;
+    }
+
     void Awake()
     {
-        if (Instance == null)
+        if (Instance != null && Instance != this)
         {
-            Instance = this;
-            // DontDestroyOnLoad(gameObject);
+            if (Instance.gameObject.scene == gameObject.scene)
+            {
+                Destroy(gameObject);
+                return;
+            }
+            Destroy(Instance.gameObject);
         }
-        else
-        {
-            Destroy(gameObject); // Destroy the duplicate
-        }
+
+        Instance = this;
 
         gameMorningStart = new GameTime(gameClockStartHour, 0, 0); // Initialize morning start time based on gameClockStartHour
 

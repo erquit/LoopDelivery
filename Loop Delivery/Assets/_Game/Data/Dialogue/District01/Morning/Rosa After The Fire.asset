@@ -17,8 +17,8 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 800589b016bd49243afce7529c4dbd1e, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Mind the step. The awning came down, and my front oven is gone. Everyone's
-      outside, thank goodness.
+    text: Watch your step—the front oven just caught fire and wrecked the awning.
+      Thank goodness everyone made it outside safe.
     predictionText: Everyone got out? Here's the <b><color=#8A4219>shutoff valve</color></b>,
       Rosa. I know I should've come sooner. Can I still get your signature?
     predictionSkipLines: 1

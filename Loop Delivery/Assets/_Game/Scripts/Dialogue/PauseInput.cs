@@ -15,6 +15,7 @@ public class PauseInput : MonoBehaviour
 
     private BlockedAction interact;
     private BlockedAction bike;
+    private BlockedAction skateboard;
     private BlockedAction notebook;
 
     private void OnEnable()
@@ -54,12 +55,14 @@ public class PauseInput : MonoBehaviour
             if (tabMenu != null) notebookInput = tabMenu.GetComponent<PlayerInput>();
         }
 
-        if (interact == null && bike == null && gameplayInput != null && gameplayInput.actions != null)
+        if (interact == null && bike == null && skateboard == null && gameplayInput != null && gameplayInput.actions != null)
         {
             var interactAction = gameplayInput.actions.FindAction("Interact", false);
             var bikeAction = gameplayInput.actions.FindAction("ToggleBike", false);
+            var skateAction = gameplayInput.actions.FindAction("ToggleSkateboard", false);
             if (interactAction != null) interact = new BlockedAction(interactAction);
             if (bikeAction != null) bike = new BlockedAction(bikeAction);
+            if (skateAction != null) skateboard = new BlockedAction(skateAction);
         }
         if (notebook == null && notebookInput != null && notebookInput.actions != null)
         {
@@ -76,6 +79,7 @@ public class PauseInput : MonoBehaviour
         bool paused = Time.timeScale <= 0f;
         interact?.SetBlocked(paused);
         bike?.SetBlocked(paused);
+        skateboard?.SetBlocked(paused);
         bool modalOpen = (dialogue != null && dialogue.IsOpen) ||
                          (minimap != null && minimap.IsExpanded) ||
                          (pauseMenu != null && pauseMenu.IsOpen);
@@ -87,6 +91,7 @@ public class PauseInput : MonoBehaviour
         SceneManager.sceneLoaded -= HandleSceneLoaded;
         interact?.SetBlocked(false);
         bike?.SetBlocked(false);
+        skateboard?.SetBlocked(false);
         notebook?.SetBlocked(false);
     }
 

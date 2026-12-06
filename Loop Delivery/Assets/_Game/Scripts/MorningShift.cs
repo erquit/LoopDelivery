@@ -30,6 +30,14 @@ public sealed class MorningShift : MonoBehaviour
         }
         closingTime = clock.gameMiddayStartTime;
         clock.SubscribeToGameTime(closingTime, EndMorning);
+
+        TaskManager tasks = TaskManager.EnsureInstance();
+        if (!parcels.HasMorningDispatch)
+            tasks.AddOrUpdateTask("talk_to_boss", "Talk to Beppe at the counter",
+                "Pick up your morning delivery parcels inside the Post Office.", notify: false);
+        if (memory.Morning > 0 && memory.KnowsBakeryFire)
+            tasks.AddOrUpdateTask("bakery_save", "Save Rosa's bakery before 07:30",
+                "Rush the oven valve straight to The Bakery before the fire starts!", persistAcrossLoops: true, notify: false);
     }
 
     private void OnDestroy()
@@ -41,7 +49,12 @@ public sealed class MorningShift : MonoBehaviour
     private void EndMorning()
     {
         clock.StopClock(false);
-        // A finished route can still be signed off at the post office after closing.
+
+        PrototypeForcedNightEvent nightEvent = FindFirstObjectByType<PrototypeForcedNightEvent>();
+        if (nightEvent != null && parcels != null && nightEvent.TriggerNightSkip(parcels.gameObject))
+            return;
+
+        // Fallback recap only when no night event is present in the scene.
         if (parcels.HasMorningDispatch && parcels.AllDelivered) return;
 
         ended = true;

@@ -12,7 +12,8 @@ public class ClueGiverInteractible : MonoBehaviour, IInteractable
     private bool ShouldDisappear =>
         disappearAfterCollect &&
         GetComponent<BossNPC>() == null &&
-        GetComponent<BuildingDoor>() == null;
+        GetComponent<BuildingDoor>() == null &&
+        GetComponent<CanalWitness>() == null;
 
     private void Start()
     {

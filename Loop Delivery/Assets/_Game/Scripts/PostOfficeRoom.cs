@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 public sealed class PostOfficeRoom : MonoBehaviour
 {
@@ -13,4 +14,11 @@ public sealed class PostOfficeRoom : MonoBehaviour
     public Rect CameraBounds => new((Vector2)transform.position - viewSize / 2f, viewSize);
     public Vector2Int ReferenceResolution => referenceResolution;
     public Color Backdrop => backdrop;
+
+    private void Awake()
+    {
+        Transform collision = transform.Find("CollisionGrid/Collision");
+        if (collision != null && collision.TryGetComponent(out TilemapRenderer renderer))
+            renderer.enabled = false;
+    }
 }

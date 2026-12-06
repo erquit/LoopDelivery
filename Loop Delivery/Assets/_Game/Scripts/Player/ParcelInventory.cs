@@ -28,6 +28,22 @@ public class ParcelInventory : MonoBehaviour
     {
         int delivered = parcels.RemoveAll(p => p.destination == building);
         DeliveryCount += delivered;
+        if (delivered > 0 && HasMorningDispatch)
+        {
+            TaskManager tasks = TaskManager.EnsureInstance();
+            if (AllDelivered)
+            {
+                tasks.CompleteTask("deliver_parcels", notify: true);
+                tasks.AddOrUpdateTask("return_to_boss", "Report back to Beppe",
+                    "All parcels delivered! Head back to the Post Office counter. (This will jump the game to nighttime, complete as your last task)");
+            }
+            else
+            {
+                tasks.AddOrUpdateTask("deliver_parcels",
+                    $"Deliver morning parcels ({parcels.Count} left)",
+                    "Check your Packages tab for remaining stops, then return to Beppe.", notify: false);
+            }
+        }
         return delivered;
     }
 
