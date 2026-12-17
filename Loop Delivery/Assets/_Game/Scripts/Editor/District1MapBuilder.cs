@@ -20,7 +20,10 @@ public static class District1MapBuilder
     private const string TileFolder = "Assets/_Game/Tiles/District1";
     private const string ArtPrefabFolder = "Assets/_Game/Prefabs/Art/FigmaImports";
     private static readonly string[] SpriteSheetFolders =
-        { "Assets/_Game/Sprites/FigmaImports", "Assets/_Game/Sprites/Props", "Assets/_Game/Sprites/Tiles" };
+    {
+        "Assets/_Game/Sprites/FigmaImports", "Assets/_Game/Sprites/Props", "Assets/_Game/Sprites/Props/FountainSquare",
+        "Assets/_Game/Sprites/Tiles"
+    };
     private const string TownSheet = "Assets/_Game/Sprites/Tiles/TownGround_16x16.png";
     private const string RoadMarkingSprites = "Assets/_Game/Sprites/Tiles/RoadMarkings";
     private const string CanalSheet = "Assets/_Game/Sprites/Tiles/MuddyCanal_16x16.png";
@@ -201,7 +204,7 @@ public static class District1MapBuilder
         public char[,] Cells;
         public Vector2 Origin;
         public readonly List<(string name, Vector2 cell, float scale)> Prefabs = new();
-        public readonly List<(string sheet, string sprite, Vector2 cell, float scale, bool decal)> Sprites = new();
+        public readonly List<(string sheet, string sprite, Vector2 cell, float scale, bool decal, int order)> Sprites = new();
         public readonly List<(string name, Vector2Int cell)> Markers = new();
         public readonly List<(string name, RectInt rect)> Zones = new();
 
@@ -248,7 +251,8 @@ public static class District1MapBuilder
                         break;
                     case "@SPRITE":
                     case "@DECAL":
-                        layout.Sprites.Add((p[1], p[2], Point(p, 3), p.Length > 5 ? F(p[5]) : 1f, p[0] == "@DECAL"));
+                        layout.Sprites.Add((p[1], p[2], Point(p, 3), p.Length > 5 ? F(p[5]) : 1f, p[0] == "@DECAL",
+                            p.Length > 6 ? I(p[6]) : 0));
                         break;
                     case "@MARKER":
                         // marker names may contain spaces: the last two fields are the cell
@@ -561,7 +565,7 @@ public static class District1MapBuilder
 
         Transform props = Child(root, "Props");
         var sheets = new Dictionary<string, Dictionary<string, Sprite>>();
-        foreach ((string sheet, string spriteName, Vector2 cell, float scale, bool decal) in layout.Sprites)
+        foreach ((string sheet, string spriteName, Vector2 cell, float scale, bool decal, int order) in layout.Sprites)
         {
             if (!sheets.TryGetValue(sheet, out Dictionary<string, Sprite> sprites))
             {
@@ -581,8 +585,9 @@ public static class District1MapBuilder
             go.transform.SetParent(props, false);
             go.AddComponent<SpriteRenderer>().sprite = sprite;
             PlaceBottomLeft(go, cell, scale);
-            if (decal)
-                go.GetComponent<SpriteRenderer>().sortingOrder = DecalOrder;
+            // decals lie flat under everything; a positive order puts facade details (awnings, hanging
+            // flowers) over the building they hang on, which would otherwise draw in front of them
+            go.GetComponent<SpriteRenderer>().sortingOrder = (decal ? DecalOrder : ArtOrder) + order;
         }
 
         Transform markers = Child(root, "Markers");
