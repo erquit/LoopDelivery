@@ -1,0 +1,117 @@
+{
+  "title": "The post office", "width": 384, "height": 224,
+  "layers": [
+    { "name": "Floor and walls", "offset": [0, 0],
+      "items": [
+        {"fill":"#252237","x":0,"y":0,"width":384,"height":224},
+        {"tile":"Floors","x":16,"y":60,"width":352,"height":158,"crop":[64,96,48,32]},
+        {"fill":"#2d284e44","x":16,"y":62,"width":352,"height":15},
+        {"fill":"#2d284e39","x":16,"y":64,"width":7,"height":152},
+        {"fill":"#2d284e25","x":361,"y":64,"width":7,"height":152},
+        {"tile":"Walls","x":16,"y":8,"width":352,"height":24,"crop":[352,198,32,24]},
+        {"tile":"Walls","x":16,"y":32,"width":352,"height":32,"crop":[352,384,32,32]},
+        {"tile":"Walls","x":6,"y":8,"width":10,"height":208,"crop":[185,295,10,19]},
+        {"fill":"#2d284e6c","x":6,"y":8,"width":10,"height":208},
+        {"fill":"#2d284eb0","x":16,"y":8,"width":1,"height":208},
+        {"tile":"Walls","x":368,"y":8,"width":10,"height":208,"crop":[185,295,10,19]},
+        {"fill":"#2d284e6c","x":368,"y":8,"width":10,"height":208},
+        {"fill":"#2d284eb0","x":367,"y":8,"width":1,"height":208},
+        {"tile":"Walls","x":6,"y":207,"width":160,"height":13,"crop":[352,384,32,13]},
+        {"fill":"#2d284e66","x":6,"y":210,"width":160,"height":10},
+        {"tile":"Walls","x":218,"y":207,"width":160,"height":13,"crop":[352,384,32,13]},
+        {"fill":"#2d284e66","x":218,"y":210,"width":160,"height":10},
+        {"fill":"#2d284ecf","x":6,"y":4,"width":372,"height":5}
+      ]
+    },
+    { "name": "Postboxes and clock", "offset": [0, 0],
+      "items": [
+        {"tile":"Walls","x":76,"y":8,"width":5,"height":55,"crop":[186,298,5,18]},
+        {"fill":"#2d284eaa","x":75,"y":8,"width":1,"height":55},
+        {"fill":"#2d284eaa","x":81,"y":8,"width":1,"height":55},
+        {"tile":"Walls","x":303,"y":8,"width":5,"height":55,"crop":[186,298,5,18]},
+        {"fill":"#2d284eaa","x":302,"y":8,"width":1,"height":55},
+        {"fill":"#2d284eaa","x":308,"y":8,"width":1,"height":55},
+        {"sprite":"m5:31","x":31,"y":13},
+        {"sprite":"m5:33","x":319,"y":19},
+        {"sprite":"m26:79","x":95,"y":11},
+        {"sprite":"m26:81","x":95,"y":31},
+        {"sprite":"m26:79","x":255,"y":11},
+        {"sprite":"m26:81","x":255,"y":31},
+        {"sprite":"13:Clock_Tower_2","x":180,"y":21,"crop":[40,79,48,48],"width":24,"height":24},
+        {"sprite":"ani:School_Clock_Tower_Hand_Hours","x":176,"y":21,"crop":[384,0,64,48],"width":32,"height":24},
+        {"sprite":"ani:School_Clock_Tower_Hand_Minutes","x":176,"y":21,"crop":[704,0,64,48],"width":32,"height":24}
+      ]
+    },
+    { "name": "Back shelves", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:54","x":31,"y":35},
+        {"sprite":"m2:57","x":318,"y":52},
+        {"sprite":"m26:74","x":106,"y":7},
+        {"sprite":"m26:75","x":263,"y":7},
+        {"sprite":"m2:18","x":70,"y":40},
+        {"sprite":"m2:18","x":283,"y":40},
+        {"sprite":"22:Multiple_Packages_1","x":318,"y":33}
+      ]
+    },
+    { "name": "Front desk", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:93","x":185,"y":55},
+        {"sprite":"m2:57","x":114,"y":81},
+        {"sprite":"m2:57","x":145,"y":81},
+        {"sprite":"m2:57","x":176,"y":81},
+        {"sprite":"m2:57","x":207,"y":81},
+        {"sprite":"m2:57","x":238,"y":81},
+        {"sprite":"22:Single_Package_1","x":126,"y":83},
+        {"sprite":"m2:73","x":113,"y":67},
+        {"sprite":"Furniture","x":231,"y":81,"crop":[198,664,18,16]},
+        {"sprite":"22:Letter_1","x":174,"y":81},
+        {"sprite":"m2:64","x":93,"y":71},
+        {"sprite":"m2:66","x":274,"y":71}
+      ]
+    },
+    { "name": "Parcel stand", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:30","x":30,"y":105}
+      ]
+    },
+    { "name": "Lost and Found shelf", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:30","x":323,"y":105}
+      ]
+    },
+    { "name": "Parcel 0000", "offset": [0, 0],
+      "items": [
+        {"sprite":"22:Big_Single_Package_2","x":29,"y":91}
+      ]
+    },
+    { "name": "Blue skateboard", "offset": [0, 0],
+      "items": [
+        {"sprite":"Skateboard","x":325,"y":108,"palette":{"#b30000":"#408fd7","#9b0000":"#3167bf","#830000":"#264d91"}}
+      ]
+    },
+    { "name": "Reading table and rug", "offset": [0, 0],
+      "items": [
+        {"sprite":"Furniture","x":168,"y":187,"crop":[0,704,48,32]},
+        {"tile":"Furniture","x":136,"y":125,"width":112,"height":58,"crop":[97,354,15,28]},
+        {"fill":"#2d284e32","x":135,"y":124,"width":114,"height":60},
+        {"tile":"Furniture","x":136,"y":125,"width":112,"height":3,"crop":[118,352,32,3]},
+        {"tile":"Furniture","x":136,"y":180,"width":112,"height":3,"crop":[118,380,32,3]},
+        {"tile":"Furniture","x":136,"y":125,"width":3,"height":58,"crop":[112,357,3,16]},
+        {"tile":"Furniture","x":245,"y":125,"width":3,"height":58,"crop":[173,357,3,16]},
+        {"sprite":"Furniture","x":160,"y":138,"crop":[112,352,64,32]},
+        {"sprite":"m2:2","x":324,"y":146},
+        {"sprite":"22:Multiple_Packages_2","x":50,"y":158},
+        {"sprite":"22:Single_Package_2","x":75,"y":187},
+        {"sprite":"m2:13","x":18,"y":156},
+        {"sprite":"m2:13","x":340,"y":159},
+        {"sprite":"m2:7","x":286,"y":161},
+        {"sprite":"m5:25","x":278,"y":142}
+      ]
+    },
+    { "name": "Light", "offset": [0, 0],
+      "items": [
+        {"fill":"#faab4d09","x":0,"y":0,"width":384,"height":224}
+      ]
+    }
+  ]
+}

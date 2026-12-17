@@ -1,0 +1,135 @@
+{
+  "title": "Gino’s flat", "width": 384, "height": 224,
+  "layers": [
+    { "name": "Floor and walls", "offset": [0, 0],
+      "items": [
+        {"fill":"#261c25","x":0,"y":0,"width":384,"height":224},
+        {"tile":"Floors","x":16,"y":60,"width":352,"height":158,"crop":[0,384,48,32]},
+        {"fill":"#2d284e44","x":16,"y":62,"width":352,"height":15},
+        {"fill":"#2d284e39","x":16,"y":64,"width":7,"height":152},
+        {"fill":"#2d284e25","x":361,"y":64,"width":7,"height":152},
+        {"tile":"Walls","x":16,"y":8,"width":352,"height":24,"crop":[176,288,32,24]},
+        {"tile":"Walls","x":16,"y":32,"width":352,"height":32,"crop":[176,224,32,32]},
+        {"tile":"Walls","x":6,"y":8,"width":10,"height":208,"crop":[185,359,10,19]},
+        {"fill":"#2d284e6c","x":6,"y":8,"width":10,"height":208},
+        {"fill":"#2d284eb0","x":16,"y":8,"width":1,"height":208},
+        {"tile":"Walls","x":368,"y":8,"width":10,"height":208,"crop":[185,359,10,19]},
+        {"fill":"#2d284e6c","x":368,"y":8,"width":10,"height":208},
+        {"fill":"#2d284eb0","x":367,"y":8,"width":1,"height":208},
+        {"tile":"Walls","x":6,"y":207,"width":160,"height":13,"crop":[176,224,32,13]},
+        {"fill":"#2d284e66","x":6,"y":210,"width":160,"height":10},
+        {"tile":"Walls","x":218,"y":207,"width":160,"height":13,"crop":[176,224,32,13]},
+        {"fill":"#2d284e66","x":218,"y":210,"width":160,"height":10},
+        {"fill":"#2d284ecf","x":6,"y":4,"width":372,"height":5}
+      ]
+    },
+    { "name": "Windows, picture and postboxes", "offset": [0, 0],
+      "items": [
+        {"sprite":"Furniture","x":79,"y":19,"crop":[96,686,32,28]},
+        {"sprite":"Furniture","x":78,"y":18,"crop":[85,765,34,32]},
+        {"sprite":"Furniture","x":141,"y":19,"crop":[96,686,32,28]},
+        {"sprite":"Furniture","x":140,"y":18,"crop":[85,765,34,32]},
+        {"sprite":"Furniture","x":242,"y":19,"crop":[96,686,32,28]},
+        {"sprite":"Furniture","x":241,"y":18,"crop":[85,765,34,32]},
+        {"sprite":"m22:114","x":189,"y":6},
+        {"sprite":"m5:31","x":33,"y":7},
+        {"sprite":"m5:33","x":303,"y":21},
+        {"sprite":"m26:79","x":308,"y":30}
+      ]
+    },
+    { "name": "Fishing gear and stove", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:91","x":26,"y":33},
+        {"sprite":"m2:40","x":62,"y":31},
+        {"sprite":"m2:18","x":99,"y":33},
+        {"sprite":"m2:54","x":142,"y":33},
+        {"sprite":"m2:105","x":348,"y":47},
+        {"sprite":"m9:68","x":268,"y":34},
+        {"sprite":"m9:31","x":290,"y":63},
+        {"sprite":"m9:13","x":306,"y":41},
+        {"sprite":"m9:73","x":325,"y":63},
+        {"sprite":"Furniture","x":185,"y":45,"crop":[198,664,18,16]},
+        {"sprite":"m2:69","x":186,"y":44},
+        {"sprite":"Furniture","x":185,"y":41,"crop":[198,664,18,16]},
+        {"sprite":"m2:107","x":210,"y":32},
+        {"sprite":"m2:17","x":247,"y":38}
+      ]
+    },
+    { "name": "Breakfast", "offset": [0, 0],
+      "items": [
+        {"sprite":"m12:277","x":59,"y":104},
+        {"sprite":"m12:277","x":78,"y":104},
+        {"sprite":"m12:310","x":59,"y":114},
+        {"sprite":"EN25:bread_loaf_brown","x":67,"y":123},
+        {"sprite":"m12:396","x":66,"y":115}
+      ]
+    },
+    { "name": "Sofa and coffee table", "offset": [0, 0],
+      "items": [
+        {"tile":"Furniture","x":197,"y":110,"width":110,"height":70,"crop":[97,354,15,28]},
+        {"fill":"#2d284e32","x":196,"y":109,"width":112,"height":72},
+        {"tile":"Furniture","x":197,"y":110,"width":110,"height":3,"crop":[118,352,32,3]},
+        {"tile":"Furniture","x":197,"y":177,"width":110,"height":3,"crop":[118,380,32,3]},
+        {"tile":"Furniture","x":197,"y":110,"width":3,"height":70,"crop":[112,357,3,16]},
+        {"tile":"Furniture","x":304,"y":110,"width":3,"height":70,"crop":[173,357,3,16]},
+        {"sprite":"Furniture","x":220,"y":129,"crop":[112,352,64,32]},
+        {"sprite":"m14:16","x":221,"y":101},
+        {"sprite":"m14:17","x":237,"y":101},
+        {"sprite":"m14:17","x":253,"y":101},
+        {"sprite":"m14:18","x":269,"y":101},
+        {"sprite":"m14:1","x":239,"y":132},
+        {"sprite":"m14:202","x":311,"y":133}
+      ]
+    },
+    { "name": "Front wall and plants", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:16","x":347,"y":165},
+        {"sprite":"m9:7","x":299,"y":169},
+        {"sprite":"m9:27","x":313,"y":174},
+        {"sprite":"m2:13","x":25,"y":151},
+        {"sprite":"m5:44","x":63,"y":161},
+        {"sprite":"m5:45","x":95,"y":161},
+        {"sprite":"m2:14","x":123,"y":171},
+        {"sprite":"Furniture","x":168,"y":187,"crop":[0,736,48,32]}
+      ]
+    },
+    { "name": "Letter on the table", "offset": [0, 0],
+      "items": [
+        {"sprite":"22:Letter_1","x":243,"y":135}
+      ]
+    },
+    { "name": "Sunlight", "offset": [0, 0],
+      "items": [
+        {"fill":"#fff6b51e","x":98,"y":66,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":100,"y":70,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":102,"y":74,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":104,"y":78,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":106,"y":82,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":108,"y":86,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":110,"y":90,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":112,"y":94,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":114,"y":98,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":116,"y":102,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":118,"y":106,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":120,"y":110,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":122,"y":114,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":124,"y":118,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":126,"y":122,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":128,"y":126,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":130,"y":130,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":132,"y":134,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":134,"y":138,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":136,"y":142,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":138,"y":146,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":140,"y":150,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":142,"y":154,"width":32,"height":4},
+        {"fill":"#fff6b51e","x":144,"y":158,"width":32,"height":4}
+      ]
+    },
+    { "name": "Light", "offset": [0, 0],
+      "items": [
+        {"fill":"#fa984313","x":0,"y":0,"width":384,"height":224}
+      ]
+    }
+  ]
+}

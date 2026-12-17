@@ -1,0 +1,107 @@
+{
+  "title": "Meridian House", "width": 384, "height": 224,
+  "layers": [
+    { "name": "Floor and walls", "offset": [0, 0],
+      "items": [
+        {"fill":"#2e2430","x":0,"y":0,"width":384,"height":224},
+        {"tile":"Floors","x":16,"y":60,"width":352,"height":158,"crop":[64,192,48,32]},
+        {"fill":"#2d284e44","x":16,"y":62,"width":352,"height":15},
+        {"fill":"#2d284e39","x":16,"y":64,"width":7,"height":152},
+        {"fill":"#2d284e25","x":361,"y":64,"width":7,"height":152},
+        {"tile":"Walls","x":16,"y":8,"width":352,"height":24,"crop":[352,354,32,24]},
+        {"tile":"Walls","x":16,"y":32,"width":352,"height":32,"crop":[176,288,32,32]},
+        {"tile":"Walls","x":6,"y":8,"width":10,"height":208,"crop":[185,359,10,19]},
+        {"fill":"#2d284e6c","x":6,"y":8,"width":10,"height":208},
+        {"fill":"#2d284eb0","x":16,"y":8,"width":1,"height":208},
+        {"tile":"Walls","x":368,"y":8,"width":10,"height":208,"crop":[185,359,10,19]},
+        {"fill":"#2d284e6c","x":368,"y":8,"width":10,"height":208},
+        {"fill":"#2d284eb0","x":367,"y":8,"width":1,"height":208},
+        {"tile":"Walls","x":6,"y":207,"width":160,"height":13,"crop":[176,288,32,13]},
+        {"fill":"#2d284e66","x":6,"y":210,"width":160,"height":10},
+        {"tile":"Walls","x":218,"y":207,"width":160,"height":13,"crop":[176,288,32,13]},
+        {"fill":"#2d284e66","x":218,"y":210,"width":160,"height":10},
+        {"fill":"#2d284ecf","x":6,"y":4,"width":372,"height":5}
+      ]
+    },
+    { "name": "Wall pictures", "offset": [0, 0],
+      "items": [
+        {"sprite":"Furniture","x":73,"y":24,"crop":[128,686,32,28]},
+        {"sprite":"Furniture","x":72,"y":23,"crop":[117,765,34,32]},
+        {"sprite":"Furniture","x":281,"y":24,"crop":[128,686,32,28]},
+        {"sprite":"Furniture","x":280,"y":23,"crop":[117,765,34,32]},
+        {"sprite":"m22:118","x":114,"y":6},
+        {"sprite":"m22:113","x":153,"y":6},
+        {"sprite":"m22:109","x":195,"y":6},
+        {"sprite":"m22:121","x":236,"y":6}
+      ]
+    },
+    { "name": "Toolbox, books and parcels", "offset": [0, 0],
+      "items": [
+        {"sprite":"m22:195","x":74,"y":56},
+        {"sprite":"m2:54","x":28,"y":29},
+        {"sprite":"8:Tool_Box_1","x":55,"y":68},
+        {"sprite":"m5:45","x":116,"y":28},
+        {"sprite":"m5:46","x":148,"y":28},
+        {"sprite":"m5:47","x":211,"y":28},
+        {"sprite":"m5:48","x":243,"y":28},
+        {"sprite":"m22:197","x":253,"y":40},
+        {"sprite":"m2:40","x":323,"y":31},
+        {"sprite":"22:Multiple_Packages_1","x":291,"y":54},
+        {"sprite":"22:Single_Package_1","x":314,"y":79}
+      ]
+    },
+    { "name": "Worktable", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:92","x":182,"y":71},
+        {"sprite":"m13:1","x":135,"y":69},
+        {"sprite":"m13:2","x":157,"y":69},
+        {"sprite":"m13:2","x":173,"y":69},
+        {"sprite":"m13:2","x":189,"y":69},
+        {"sprite":"m13:2","x":205,"y":69},
+        {"sprite":"m13:6","x":215,"y":69},
+        {"sprite":"m7:20","x":139,"y":70},
+        {"sprite":"22:Letter_1","x":178,"y":86},
+        {"sprite":"22:Letter_2","x":182,"y":80},
+        {"sprite":"m5:34","x":213,"y":76},
+        {"sprite":"m2:82","x":108,"y":70},
+        {"sprite":"m22:131","x":255,"y":84},
+        {"sprite":"m22:397","x":255,"y":92}
+      ]
+    },
+    { "name": "Repair work", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:53","x":37,"y":124},
+        {"sprite":"m2:14","x":36,"y":109},
+        {"sprite":"m7:34","x":74,"y":102},
+        {"sprite":"m7:30","x":91,"y":117},
+        {"sprite":"8:Tool_Box_2","x":270,"y":109},
+        {"sprite":"m22:137","x":300,"y":109},
+        {"sprite":"m22:139","x":332,"y":109},
+        {"sprite":"m22:190","x":334,"y":5}
+      ]
+    },
+    { "name": "Rug and doorway", "offset": [0, 0],
+      "items": [
+        {"sprite":"m2:17","x":18,"y":154},
+        {"sprite":"Furniture","x":160,"y":128,"crop":[195,336,60,62]},
+        {"sprite":"Furniture","x":168,"y":187,"crop":[0,704,48,32]}
+      ]
+    },
+    { "name": "Order book and furniture", "offset": [0, 0],
+      "items": [
+        {"sprite":"m22:129","x":105,"y":151},
+        {"sprite":"22:Big_Single_Package_2","x":244,"y":160},
+        {"sprite":"m2:13","x":338,"y":157},
+        {"sprite":"m22:197","x":63,"y":152},
+        {"sprite":"m2:96","x":317,"y":175},
+        {"sprite":"m2:97","x":296,"y":191},
+        {"sprite":"m2:98","x":280,"y":175}
+      ]
+    },
+    { "name": "Light", "offset": [0, 0],
+      "items": [
+        {"fill":"#ffd78b10","x":0,"y":0,"width":384,"height":224}
+      ]
+    }
+  ]
+}
