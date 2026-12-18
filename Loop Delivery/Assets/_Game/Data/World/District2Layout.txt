@@ -117,7 +117,7 @@
 @SPRITE D2_Container_2 D2_Container_2 55.25 39.5
 @SPRITE D2_Container_3 D2_Container_3 53 36.5
 @SPRITE D2_Container_3 D2_Container_3 51.125 28.875
-@SPRITE D2_Container_4 D2_Container_4 43.6875 27.9375
+@SPRITE D2_Container_4 D2_Container_4 40.5625 27.9375
 @SPRITE D2_Stacked_Material_3 D2_Stacked_Material_3 35.0625 27.9375
 @SPRITE D2_Barrel_3 D2_Barrel_3 53.3125 27.5
 @SPRITE D2_Pier_Crates_1 D2_Pier_Crates_1 33.6875 29.375
@@ -133,20 +133,20 @@
 @SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 12.6875 19.3125
 @SPRITE D2_Pier_Barrel_4 D2_Pier_Barrel_4 14 19.1875
 @SPRITE D2_Life_Buoy_1 D2_Life_Buoy_1 15.9375 18.9375
-@SPRITE D2_Street_Lamp_5 D2_Street_Lamp_5 2.375 20.3125
+@SPRITE D2_Street_Lamp_5 D2_Street_Lamp_5 7.25 20.3125
 @SPRITE D2_Traffic_Barrier_1 D2_Traffic_Barrier_1 9.25 19.75
 @SPRITE D2_Stacked_Material_4 D2_Stacked_Material_4 39.875 18.3125
 @SPRITE D2_Scissor_Lifter_1 D2_Scissor_Lifter_1 34.5 17.75
 @SPRITE D2_Container_3 D2_Container_3 41.8125 18.25
 @SPRITE D2_Pier_Crates_4 D2_Pier_Crates_4 37.0625 17.8125
-@SPRITE D2_Fish_Crate_3 D2_Fish_Crate_3 4.5 18.1875
+@SPRITE D2_Fish_Crate_3 D2_Fish_Crate_3 5.5625 18.1875
 @SPRITE D2_Fish_Crate_4 D2_Fish_Crate_4 7.4375 17
-@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 1.8125 18.5625
-@SPRITE D2_Pier_Crates_5 D2_Pier_Crates_5 2.6875 17.375
-@SPRITE D2_Buoy_3 D2_Buoy_3 6.625 18.6875
+@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 4.375 18.5
+@SPRITE D2_Pier_Crates_5 D2_Pier_Crates_5 4.125 17.125
+@SPRITE D2_Buoy_3 D2_Buoy_3 8 18.875
 @SPRITE D2_Fishing_Spot_1 D2_Fishing_Spot_1 9.6875 14.9375
 @SPRITE D2_Rope_1 D2_Rope_1 9.125 16.1875
-@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 1.25 14.5625
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 3.625 14.5625
 @SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 5.125 14.5625
 @SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 9.75 14.5625
 @SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 29.25 14.25
@@ -171,6 +171,8 @@
 @SPRITE D2_Pigeon_1 D2_Pigeon_1 7.75 26.875
 @SPRITE D2_Street_Lamp_2 D2_Street_Lamp_2 38.125 19.625
 @SPRITE D2_Info_Sign_3 D2_Info_Sign_3 12.3125 26.1875
+@SPRITE D2_Market_Sign D2_Market_Sign 57 20.5
+@SPRITE D2_Market_Sign D2_Market_Sign 4 20
 @SPRITE D2_Tree_50 D2_Tree_50 0.5 44.5
 @SPRITE D2_Tree_51 D2_Tree_51 4.25 48
 @SPRITE D2_Tree_50 D2_Tree_50 11 49.5
@@ -269,13 +271,13 @@
 @SPRITE D2_Container_2 D2_Container_2 45.5 18.5
 @SPRITE D2_Barrel_3 D2_Barrel_3 49.5 18.75
 @SPRITE D2_Stacked_Material_2 D2_Stacked_Material_2 51.5 17.75
-@SPRITE D2_Container_4 D2_Container_4 55.5 18.75
-@SPRITE D2_Stacked_Material_3 D2_Stacked_Material_3 60.5 17.5
-@SPRITE D2_Scissor_Lifter_2 D2_Scissor_Lifter_2 59 14.25
-@SPRITE D2_Pier_Crates_1 D2_Pier_Crates_1 48.5 14.5
-@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 49.5 14.25
-@SPRITE D2_Tool_Box_1 D2_Tool_Box_1 53 14.5
-@SPRITE D2_Pier_Barrel_1 D2_Pier_Barrel_1 56.5 14.25
+@SPRITE D2_Container_4 D2_Container_4 55.5 17.625
+@SPRITE D2_Stacked_Material_3 D2_Stacked_Material_3 45.5 26.75
+@SPRITE D2_Scissor_Lifter_2 D2_Scissor_Lifter_2 53.1875 15.25
+@SPRITE D2_Pier_Crates_1 D2_Pier_Crates_1 48.5 15.5625
+@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 49.5 15.25
+@SPRITE D2_Tool_Box_1 D2_Tool_Box_1 57.25 15.4375
+@SPRITE D2_Pier_Barrel_1 D2_Pier_Barrel_1 56.5 15.3125
 
 @MARKER Simo 33 18
 @MARKER Gino_Door 7 29
@@ -285,8 +287,8 @@
 
 GRID
 ################################################################
-_________________xxxxxxxxxxxx___xxxxx___________________________
-_________________xxxxxxxxxxxx___xxxxx_______xxxxx_______xxxx____
+________________________________xxxxx___________________________
+________________________________xxxxx_______xxxxx_______xxxx____
 _________________xxxxxxxxxxxx_xxxx__________xxxxx_______xxxx____
 ________x________xxxxxxxxxxxx_xxxx_______xxx_________________xxx
 ________x________xxxxxxxxxxxx___________________________________
@@ -312,25 +314,25 @@ ___xxxxxxxxxx_x__xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
 _x_xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
 ___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
 ___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
-__x_______xxxx___xxxxxxxxxxxxxxx_xx________xxxxx___xxxxx________
-_______________xxxxxxxxxxxxxxxxx___xxx_____xxxxx________________
+__x_______xxxx___xxxxxxxxxxxxxxx_xx______xxxx______xxxxx________
+_______________xxxxxxxxxxxxxxxxx___xxx___xxxx___________________
 ____xxxx_________xxxxxxxxxxxxxxx__x__________________xxx________
-__x_________x____xxxxxxxxxxxx_____xxx_____xxx__________xxxxxxx__
+__x_________x____xxxxxxxxxxxx_____xxx_____xxxxxx_______xxxxxxx__
 ________________________________________________________________
 ===============________________=================================
 ---------------________________---------------------------------
 ===============________________=================================
 _______________xxxxxxxxxxxxxxxx_________________________________
-__x______xxx_____xxxxxxxxxxxx__________________________xxxxx____
+_____x_x_xxx_____xxxxxxxxxxxx_____________________________x_____
 ____________xxxxxxxxxxxxxxxxx_____xxxx_x_xxxxxxxxxxx___xxxxx____
-_xx_xxx____xxxx_xxxxxxxxxxxxx_____xxxxxxxxxxxxxxxx_xxx__________
-___xx__xxx_xxxxxxxxxxxxxxxxxx____________xxx________________xxxx
+____xxxxx__xxxx_xxxxxxxxxxxxx_____xxxxxxxxxxxxxxxx_xxx_xxxxx____
+____xx_xxx_xxxxxxxxxxxxxxxxxx____________xxx____________________
 ___________xxxxxxxxxxxxxxxxxxxxxxx______________________________
-__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_______xxx______________xxx__
-_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
-__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
-__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
-__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
+____xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_______xxx___xxx__xxxxxx_____
+____xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____
+____xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____
+____xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____
+____xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____
 ________________________________________________________________
 ________________________________________________________________
 _______________________________________xxxx_____________________

@@ -14,9 +14,18 @@ public class CameraFollow2D : MonoBehaviour
     [Tooltip("World-space rectangle the camera view stays inside. Leave width or height at 0 to disable.")]
     [SerializeField] private Rect bounds;
 
+    [Header("Look zones")]
+    [Tooltip("Seconds the view takes to rise inside a CameraLookZone and to settle back outside it.")]
+    [SerializeField] private float lookTime = 0.6f;
+    [Tooltip("The target always stays at least this far above the bottom edge of the view.")]
+    [SerializeField] private float lookBottomMargin = 2.5f;
+
     private Camera _camera;
     private Vector3 _velocity;
     private Vector3 _smoothPosition;                 // NEW: unrounded position used for smoothing
+
+    private float _lift;                             // how far the view is currently raised by a look zone
+    private float _liftVelocity;
 
     public Rect WorldBounds => bounds;
 
@@ -36,6 +45,7 @@ public class CameraFollow2D : MonoBehaviour
     {
         if (target != null)
         {                                            // NEW: braces, there are two lines now
+            _lift = DesiredLift();
             transform.position = Goal();
             _smoothPosition = transform.position;
         }
@@ -45,6 +55,9 @@ public class CameraFollow2D : MonoBehaviour
     {
         if (target == null)
             return;
+
+        if (Time.deltaTime > 0f)                     // SmoothDamp returns NaN while the game is paused
+            _lift = Mathf.SmoothDamp(_lift, DesiredLift(), ref _liftVelocity, lookTime);
 
         Vector3 goal = Goal();
         _smoothPosition = Vector3.SmoothDamp(_smoothPosition, goal, ref _velocity, smoothTime);
@@ -66,7 +79,7 @@ public class CameraFollow2D : MonoBehaviour
 
     private Vector3 Goal()
     {
-        Vector3 goal = new Vector3(target.position.x, target.position.y, transform.position.z);
+        Vector3 goal = new Vector3(target.position.x, target.position.y + _lift, transform.position.z);
         if (bounds.width <= 0f || bounds.height <= 0f)
             return goal;
 
@@ -82,9 +95,23 @@ public class CameraFollow2D : MonoBehaviour
         return goal;
     }
 
+    /// <summary>How far the view has to rise to show what the target's look zone points at.</summary>
+    private float DesiredLift()
+    {
+        CameraLookZone zone = CameraLookZone.At(target.position);
+        if (zone == null)
+            return 0f;
+
+        float halfHeight = _camera.orthographicSize;
+        float needed = zone.ViewTop - halfHeight - target.position.y;
+        return Mathf.Clamp(needed, 0f, Mathf.Max(0f, halfHeight - lookBottomMargin));
+    }
+
     public void SnapToTarget()
     {
         if (target == null) return;
+        _lift = DesiredLift();
+        _liftVelocity = 0f;
         _smoothPosition = Goal();
         _velocity = Vector3.zero;
         transform.position = Snap(_smoothPosition);

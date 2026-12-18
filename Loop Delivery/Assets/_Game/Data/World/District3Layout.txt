@@ -17,18 +17,18 @@
 @SPRITE D3_Victorian_House_2 D3_Victorian_House_2 55.5 26
 @SPRITE D3_Hanging_Clothes_5 D3_Hanging_Clothes_5 13.4375 27.375
 @SPRITE D3_Hanging_Clothes_7 D3_Hanging_Clothes_7 44.25 29.5
-@SPRITE D3_Potted_Flowers_5 D3_Potted_Flowers_5 22.25 21.6875
-@SPRITE D3_Potted_Flowers_6 D3_Potted_Flowers_6 37 21.75
+@SPRITE D3_Potted_Flowers_5 D3_Potted_Flowers_5 22.25 21.0625
+@SPRITE D3_Potted_Flowers_6 D3_Potted_Flowers_6 37 21.0625
 @SPRITE D3_Bush_Potted_9 D3_Bush_Potted_9 43.375 25
 @SPRITE D3_Red_Mailbox_1_Side_1 D3_Red_Mailbox_1_Side_1 14.125 25.9375
-@SPRITE D3_Tree_4 D3_Tree_4 6.0625 26
+@SPRITE D3_Tree_4 D3_Tree_4 51.25 6.25
 @SPRITE D3_Terraced_House_Potted_Plant D3_Terraced_House_Potted_Plant 13.75 25
 @SPRITE D3_Street_Lamp_1 D3_Street_Lamp_1 16.5 25
 @SPRITE D3_Street_Lamp_2 D3_Street_Lamp_2 41.75 25
 @SPRITE D3_Terraced_House_Potted_Plant_2 D3_Terraced_House_Potted_Plant_2 46.6875 24.875
 @SPRITE D3_Grass_Arch_2 D3_Grass_Arch_2 39.25 15
 @SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 33.0625 16
-@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 41.8125 16
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 44.75 19.25
 @SPRITE D3_Tree_4 D3_Tree_4 35.375 13.75
 @SPRITE D3_Tree_4 D3_Tree_4 39.9375 13.75
 @SPRITE D3_Tree_4 D3_Tree_4 46 13.75
@@ -42,16 +42,16 @@
 @SPRITE D3_Red_Flower_Bench D3_Red_Flower_Bench 24.5625 18
 @SPRITE D3_Sunflower_Bench D3_Sunflower_Bench 34.5625 17.8125
 @SPRITE D3_Tree_11 D3_Tree_11 17.25 26
-@SPRITE D3_Tree_4 D3_Tree_4 47.9375 26
+@SPRITE D3_Tree_4 D3_Tree_4 51.25 29
 @SPRITE D3_Hanging_Flowers_11 D3_Hanging_Flowers_11 27.25 29.625
 @SPRITE D3_Hanging_Flowers_11 D3_Hanging_Flowers_11 30.625 29.625
-@SPRITE D3_Bush_Potted_9 D3_Bush_Potted_9 10.4375 25
+@SPRITE D3_Bush_Potted_9 D3_Bush_Potted_9 7.9375 25
 @SPRITE D3_Bush_Potted_9 D3_Bush_Potted_9 46.375 25
 @SPRITE D3_Tree_4 D3_Tree_4 34 11.9375
 @SPRITE D3_Tree_4 D3_Tree_4 38.1875 11.9375
 @SPRITE D3_Tree_4 D3_Tree_4 42.375 11.9375
 @SPRITE D3_Tree_4 D3_Tree_4 47.75 11.9375
-@SPRITE D3_Grass_Arch_4 D3_Grass_Arch_4 37.3125 26.9375
+@SPRITE D3_Grass_Arch_4 D3_Grass_Arch_4 37.5 26.9375
 @SPRITE D3_Tree_206 D3_Tree_206 35 31
 @SPRITE D3_Tree_206 D3_Tree_206 43 31
 @SPRITE D3_Tree_206 D3_Tree_206 35 33
@@ -120,7 +120,7 @@
 @SPRITE D3_IvyGate D3_IvyGate 38 26.6 1 1
 @SPRITE D3_IvyGate_Keypad D3_IvyGate_Keypad 36.1 26
 @SPRITE D3_Villa_1 D3_Villa_1 1.5 46
-@SPRITE D3_Potted_Flowers_2 D3_Potted_Flowers_2 8 46
+@SPRITE D3_Potted_Flowers_2 D3_Potted_Flowers_2 8 45.875
 @SPRITE D3_Mailbox_1 D3_Mailbox_1 10.5 45.75
 @SPRITE D3_Blue_White_Wood_Storage D3_Blue_White_Wood_Storage 12.5 49.5
 @SPRITE D3_Brown_Wood_Storage D3_Brown_Wood_Storage 20.5 49.5
@@ -246,16 +246,16 @@ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____xxxxxxxxxxxxxxxxxxxxx#
 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____xxxxxxxxxxxxxxxxxxxxx#
-___________x__xx_x__x_____x______xx__x____x_x_xxxx_____________#
+________x_____xx_x__x_____x______xx__x____x_x_xxxx_____________#
 ===============================================================#
 ---------------------------------------------------------------#
 ===============================================================#
 _______________________________________________________________#
 _______________________________________________________________#
-_x______________________xx________xx___________________________#
+_x______________________xx________xx_________x_________________#
 ________________________xx________xx______________x____________#
 ___xxxxxxxx___x________________________________________________#
-___xxxxxxxx______________________x________x_________________x__#
+___xxxxxxxx______________________x__________________________x__#
 ___xxxxxxxx_____xxxxxxxxxx_____________x_x_____________________#
 ___xxxxxxxx_____xxxxxxxxxx____________x___x______xx____________#
 ___xxxxxxxx_x___xxxxxxxxxx_____________________________x_______#
@@ -265,7 +265,7 @@ _______xxx______xxxxxxxxxx_____________________________________#
 _x___________x__xxxxxxxxxx_____________________________________#
 ________________xxxxxxxxxx_______________xxxx__________________#
 ________________xxxxxxxxxx_____________________________________#
-______________________________________________________________x#
+______________________________________________________x_______x#
 _x_______________xx____________________________________________#
 _____________________________________xxx________xxx____________#
 ___xx___________xxx_____x_x______x___xxxxxxxxx__xxxxxxxxxxxxxx_#

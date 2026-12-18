@@ -678,6 +678,8 @@ public static class District1MapBuilder
             var box = go.AddComponent<BoxCollider2D>();
             box.isTrigger = true;
             box.size = new Vector2(rect.width, rect.height);
+            if (name.StartsWith("CameraLook"))
+                go.AddComponent<CameraLookZone>();
         }
 
         AssetDatabase.SaveAssets();
