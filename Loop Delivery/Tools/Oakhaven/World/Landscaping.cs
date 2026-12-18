@@ -4,7 +4,7 @@ using System.Linq;
 
 partial class Town {
     const string Grass = "Grass paving", Cream = "Cream paving", Tan = "Plaza paving",
-        Cobble = "Cobbles", Slate = "Dock paving", Road = "Asphalt", Brick = "Brick paving", Pine = "Cliff paving";
+        Cobble = "Cobbles", Slate = "Dock paving", Road = "Asphalt", Pine = "Cliff paving";
     void Materials() {
         images[Grass] = Piece("Terrain",16,112,16,16);
         images[Cream] = Piece("Paving",144,0,64,64);
@@ -12,7 +12,6 @@ partial class Town {
         images[Cobble] = Piece("Terrain",400,144,32,32);
         images[Slate] = Piece("Paving",624,368,64,64);
         images[Road] = Piece("Paving",0,64,64,64);
-        images[Brick] = Piece("Paving",624,736,32,32);
         images[Pine] = Piece("Paving",624,0,32,32);
         images["Crossing"] = Piece("Paving",112,64,32,32);
         images["White Dash"] = Piece("Paving",448,1120,16,16);
@@ -39,9 +38,35 @@ partial class Town {
             Blit(detail,Art(key),P(x+(width-.55)*dice.NextDouble()),P(y+(height-.55)*dice.NextDouble()));
         }
     }
-    void Oval(string key,double x,double y,double radiusX,double radiusY) {
-        using(var g=Ink(ground)) using(var b=new TextureBrush(Art(key)))
-            g.FillEllipse(b,P(x-radiusX),P(y-radiusY),P(radiusX*2),P(radiusY*2));
+    // Narrow bands of cut stone. Keep the grout and lit edge on whole pixels.
+    void Border(double x,double y,double length,bool vertical=false,string stone="#b3967d") {
+        int left=P(x), top=P(y), size=P(length);
+        void Strip(int offset,int thickness,string color) {
+            if(vertical) Fill(ground,color,left+offset,top,thickness,size);
+            else Fill(ground,color,left,top+offset,size,thickness);
+        }
+        Strip(-3,6,"#837571");
+        Strip(-2,4,stone);
+        Strip(-2,1,"#fff1c58a");
+        Strip(3,1,"#fff6dfb0");
+        for(int i=8;i<size;i+=16) {
+            if(vertical) Fill(ground,"#574d604a",left-2,top+i,4,1);
+            else Fill(ground,"#574d604a",left+i,top-2,1,4);
+        }
+    }
+
+    void InlaidTile(double x,double y,string stone) {
+        int cx=P(x), cy=P(y);
+        void Diamond(int radius,string color) {
+            for(int j=-radius;j<=radius;j++) {
+                int span=radius-Math.Abs(j);
+                Fill(ground,color,cx-span,cy+j,span*2+1,1);
+            }
+        }
+        Diamond(9,"#897671");
+        Diamond(8,"#f7e3be");
+        Diamond(6,stone);
+        Diamond(2,"#ffe3a2");
     }
     void Street(int x,int y,int length,int size=5, bool vertical=false) {
         Surface(Cream,x-1,y-1,vertical?size+2:length+2,vertical?length+2:size+2);
@@ -69,8 +94,9 @@ partial class Town {
     void Edge(double a,double b,double y, int style=0) {
         for(double x=a;x<b;x+=1.55+dice.NextDouble()*1.14) Tree(x,y+dice.NextDouble()*1.6,style);
     }
-    void Pair(string key,double x,double y,double space,double bw=.7,double bh=.45) {
-        Prop(key,x-space,y,bw,bh); Prop(key,x+space,y,bw,bh);
+    void Pair(string key,double x,double y,double space,double bw=.7,double bh=.45,int padding=0) {
+        Prop(key,x-space,y,bw,bh,padding:padding);
+        Prop(key,x+space,y,bw,bh,padding:padding);
     }
     void Bench(double x,double y,bool flowers=true) {
         Prop("3:Bench_2",x,y,2.7,.74);

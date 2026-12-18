@@ -2,6 +2,8 @@
 
 Start with the saved Unity scenes in `Assets/_Game/Scenes`. Play the complete game from **TitleScreen** or **Main**. Each street or room has one root with a **Town Zone** component. The extra objects in Main belong to the shared gameplay session.
 
+If the depot appears on top of the street in Scene view, open **Main** on its own. Rooms and streets share coordinates. Play Mode hides any other open zones and reuses a room if it was already loaded.
+
 ## Move a building and keep its connections
 
 1. Open a district in Edit Mode. Choose **Tools → Loop Delivery → Layout and travel**.
@@ -29,3 +31,5 @@ For a new extent, adjust the **Town Zone → Bounds** rectangle, paint the new g
 ## Source art and recovery
 
 The `Tools/Oakhaven` scripts turn the local asset packs into sprite pieces and first-pass design manifests. The stored scenes are self-contained after import. A map refresh only reads the current scene and updates the minimap data and PNG. Running `TownBuilder.Import` explicitly replaces a whole scene from its starting manifest and would overwrite later placement edits. Keep that operation for a deliberate source-art rebuild.
+
+To preview the source art on Windows, run `.\Tools\Oakhaven\World\BuildWorld.ps1 -District Main -Preview` from the Unity project folder. This writes the image and layout to `Library/Oakhaven` and leaves `Assets` untouched. Omit `-District Main` to preview all four exteriors. The script can use Unity Hub's bundled compiler when the .NET SDK is absent.

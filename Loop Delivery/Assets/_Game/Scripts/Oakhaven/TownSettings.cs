@@ -7,9 +7,9 @@ namespace Oakhaven
     public sealed class TownSettings : ScriptableObject
     {
         [Header("Street speeds in tiles per second")]
-        [Min(.1f)] public float walk = 2.85f;
-        [Min(.1f)] public float skate = 4f;
-        [Min(.1f)] public float cycle = 5.25f;
+        [Min(.1f)] public float walk = 3.5f;
+        [Min(.1f)] public float skate = 4.75f;
+        [Min(.1f)] public float cycle = 6f;
         [Header("Tuesday clock • minutes since midnight")]
         [Min(.1f)] public float gameMinutesPerSecond = 1.14f;
         [Range(0, 1439)] public int start = 420;

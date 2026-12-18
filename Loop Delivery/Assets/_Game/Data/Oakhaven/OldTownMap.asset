@@ -39,7 +39,7 @@ MonoBehaviour:
   - id: Elia
     label: "Elia \xB7 Garden"
     leadsTo: 
-    position: {x: -13.0625, y: -5.625}
+    position: {x: -15.25, y: -5.25}
     hidden: 0
   - id: Gate
     label: Hill gate

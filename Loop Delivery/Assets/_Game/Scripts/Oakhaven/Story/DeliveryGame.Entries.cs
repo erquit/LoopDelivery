@@ -73,9 +73,9 @@ namespace Oakhaven
                 {
                     Parcel.Valve when Today.savedOven => "Oven safe. The bakery window is full of warm bread.",
                     Parcel.Valve when Fire => "Smoke in the window. Everyone is safe. Rosa can still sign.",
-                    Parcel.Valve => "Bakery, left of the post office. Get there before " + TimeText(Times.fire) + ".",
+                    Parcel.Valve => "Rosa's bakery is northwest of the fountain. Get there before " + TimeText(Times.fire) + ".",
                     Parcel.Maps when Today.delegated => "Nico took the maps to Ivo for me.",
-                    Parcel.Maps => "Ivo's bookshop in Fountain Square.",
+                    Parcel.Maps => "Ivo's bookshop is southwest of the fountain, near the flower market.",
                     Parcel.Wheel => "Marta's desk at Town Hall, Fountain Square.",
                     Parcel.Bearings => "Nico is by the fountain in the square.",
                     _ => "Gino's house on the west bank at Canal Docks."

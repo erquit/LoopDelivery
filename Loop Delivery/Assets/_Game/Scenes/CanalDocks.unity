@@ -3666,6 +3666,7 @@ MonoBehaviour:
   verb: Talk to Fisherman
   radius: 1.78
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 1
@@ -4838,7 +4839,7 @@ Transform:
   m_GameObject: {fileID: 176717054}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 30.5, y: -15.3125, z: 0}
+  m_LocalPosition: {x: 30.5, y: -15.8125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -4858,7 +4859,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 365c24ff51d93774bb343832380c3587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.StreetDepth
-  footOffset: -1
+  footOffset: -0.5
   bias: 0
 --- !u!212 &176717057
 SpriteRenderer:
@@ -5955,7 +5956,7 @@ Transform:
   m_GameObject: {fileID: 206207072}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 27.625, y: 21.4375, z: 0}
+  m_LocalPosition: {x: 27.625, y: 22, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5973,7 +5974,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 365c24ff51d93774bb343832380c3587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.StreetDepth
-  footOffset: -2
+  footOffset: -6.25
   bias: 0
 --- !u!212 &206207075
 SpriteRenderer:
@@ -6022,7 +6023,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 201
+  m_SortingOrder: 260
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: cfeac3d39318d41419af86b5e0e3d80e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -6627,7 +6628,7 @@ Transform:
   m_GameObject: {fileID: 233250717}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.1487503, y: -0.81545067, z: 0}
+  m_LocalPosition: {x: 0.1487503, y: -0.31545067, z: 0}
   m_LocalScale: {x: 1.8625, y: 0.915, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -8786,7 +8787,7 @@ Transform:
   m_GameObject: {fileID: 321814487}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8.8125, y: -18, z: 0}
+  m_LocalPosition: {x: -9.75, y: -18, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -9169,7 +9170,7 @@ Transform:
   m_GameObject: {fileID: 333293326}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -19.5625, y: -18.5, z: 0}
+  m_LocalPosition: {x: -19.5625, y: -17.4375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -9238,7 +9239,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 824
+  m_SortingOrder: 807
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: fcb07152884627a4b83d8eddb063ef79, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -9736,7 +9737,7 @@ GameObject:
   - component: {fileID: 347200600}
   - component: {fileID: 347200599}
   m_Layer: 0
-  m_Name: Info Sign 6
+  m_Name: Sign 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -9751,7 +9752,7 @@ Transform:
   m_GameObject: {fileID: 347200597}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 32.875, y: 3.1875, z: 0}
+  m_LocalPosition: {x: 32.875, y: 4.5625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -9820,9 +9821,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 477
+  m_SortingOrder: 455
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 2b553a262276d7b46a0a3d91f7f093d9, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 2dfe9e1e28afbea48a4ce9bd2c29278e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -11000,7 +11001,7 @@ Transform:
   m_GameObject: {fileID: 391974792}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.03125, y: -0.5, z: 0}
+  m_LocalPosition: {x: -0.03125, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11101,6 +11102,7 @@ MonoBehaviour:
   verb: 
   radius: 1.65
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -11209,7 +11211,7 @@ Transform:
   m_GameObject: {fileID: 402060076}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.2112503, y: -0.75295067, z: 0}
+  m_LocalPosition: {x: 0.2112503, y: -0.81545067, z: 0}
   m_LocalScale: {x: 1.8625, y: 0.915, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -11407,7 +11409,7 @@ Transform:
   m_GameObject: {fileID: 408401409}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 9.75, y: -2.75, z: 0}
+  m_LocalPosition: {x: 9.75, y: -3.125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -11427,7 +11429,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 365c24ff51d93774bb343832380c3587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.StreetDepth
-  footOffset: -1
+  footOffset: -0.625
   bias: 0
 --- !u!212 &408401412
 SpriteRenderer:
@@ -12287,7 +12289,7 @@ Transform:
   m_GameObject: {fileID: 450697123}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 23.75, y: -15.9375, z: 0}
+  m_LocalPosition: {x: 25, y: -15.9375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -13253,7 +13255,7 @@ Transform:
   m_GameObject: {fileID: 481701137}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.1487503, y: -0.81667495, z: 0}
+  m_LocalPosition: {x: 0.1487503, y: -0.44167495, z: 0}
   m_LocalScale: {x: 0.9875, y: 0.44750002, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13735,6 +13737,7 @@ MonoBehaviour:
   verb: South to Fountain Square
   radius: 2.65
   interactable: 1
+  promptHeight: 0
   leadsTo: Main
   arrival: FromDocks
   showOnMap: 1
@@ -13972,6 +13975,7 @@ MonoBehaviour:
   verb: Talk to Simo
   radius: 1.78
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 1
@@ -14894,7 +14898,7 @@ Transform:
   m_GameObject: {fileID: 557417567}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.1800003, y: -0.81667495, z: 0}
+  m_LocalPosition: {x: 0.1800003, y: -0.87917495, z: 0}
   m_LocalScale: {x: 1.05, y: 0.44750002, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16460,7 +16464,7 @@ Transform:
   m_GameObject: {fileID: 612964173}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.03125, y: -0.1875, z: 0}
+  m_LocalPosition: {x: -0.03125, y: -0.25, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -57384,7 +57388,7 @@ Transform:
   m_GameObject: {fileID: 665632799}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.03125, y: -0.71875, z: 0}
+  m_LocalPosition: {x: -0.03125, y: -0.34375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -59400,7 +59404,7 @@ Transform:
   m_GameObject: {fileID: 726946662}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.71875, z: 0}
+  m_LocalPosition: {x: 0, y: -0.78125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -61733,6 +61737,7 @@ MonoBehaviour:
   verb: 
   radius: 1.65
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -64159,6 +64164,7 @@ MonoBehaviour:
   verb: Read the crossing times
   radius: 1.3
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -64371,7 +64377,7 @@ Transform:
   m_GameObject: {fileID: 936182148}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.03125, y: -0.71875, z: 0}
+  m_LocalPosition: {x: 0.03125, y: -0.34375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -65319,7 +65325,7 @@ Transform:
   m_GameObject: {fileID: 995477011}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.78125, z: 0}
+  m_LocalPosition: {x: 0, y: -0.40625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -66474,7 +66480,7 @@ Transform:
   m_GameObject: {fileID: 1043151433}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 28.875, y: 5.25, z: 0}
+  m_LocalPosition: {x: 27.625, y: 5.25, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -67643,7 +67649,7 @@ GameObject:
   - component: {fileID: 1112799508}
   - component: {fileID: 1112799507}
   m_Layer: 0
-  m_Name: Info Sign 6
+  m_Name: Sign 5
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -67729,7 +67735,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 919
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 2b553a262276d7b46a0a3d91f7f093d9, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 2dfe9e1e28afbea48a4ce9bd2c29278e, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -68779,7 +68785,7 @@ Transform:
   m_GameObject: {fileID: 1140736129}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.17999983, y: -0.8791752, z: 0}
+  m_LocalPosition: {x: 0.17999983, y: -0.5041752, z: 0}
   m_LocalScale: {x: 1.05, y: 0.44750002, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -69056,7 +69062,7 @@ Transform:
   m_GameObject: {fileID: 1142945751}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.2112503, y: -0.81667495, z: 0}
+  m_LocalPosition: {x: 0.2112503, y: -0.44167495, z: 0}
   m_LocalScale: {x: 0.9875, y: 0.44750002, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -70033,6 +70039,7 @@ MonoBehaviour:
   verb: East to Old Town
   radius: 2.65
   interactable: 1
+  promptHeight: 0
   leadsTo: OldTown
   arrival: FromCanal
   showOnMap: 1
@@ -71021,7 +71028,7 @@ Transform:
   m_GameObject: {fileID: 1214173713}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.03125, y: -1.8125, z: 0}
+  m_LocalPosition: {x: -0.03125, y: -1.8125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -72537,6 +72544,7 @@ MonoBehaviour:
   verb: Enter Gino's Canal House
   radius: 1.95
   interactable: 1
+  promptHeight: 0
   leadsTo: GinoHouseInterior
   arrival: Arrival
   showOnMap: 1
@@ -73130,6 +73138,7 @@ MonoBehaviour:
   verb: Check the flask
   radius: 1.45
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -74107,6 +74116,7 @@ MonoBehaviour:
   verb: Read the pier notice
   radius: 1.8
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -76927,6 +76937,7 @@ MonoBehaviour:
   verb: 
   radius: 1.65
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -77073,6 +77084,7 @@ MonoBehaviour:
   verb: Read the clipboard
   radius: 1.65
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 1
@@ -80480,6 +80492,7 @@ MonoBehaviour:
   verb: Read the crossing times
   radius: 1.3
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -80533,6 +80546,7 @@ MonoBehaviour:
   verb: 
   radius: 1.65
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -81133,7 +81147,7 @@ Transform:
   m_GameObject: {fileID: 1658569107}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.25, y: -24, z: 0}
+  m_LocalPosition: {x: 7.25, y: -25.75, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -81200,7 +81214,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 912
+  m_SortingOrder: 940
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 20cc11328e1ab534c8089762310d37ce, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -81893,7 +81907,7 @@ Transform:
   m_GameObject: {fileID: 1687974197}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.5, y: -18.5625, z: 0}
+  m_LocalPosition: {x: -7.5, y: -18.9375, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -81913,7 +81927,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 365c24ff51d93774bb343832380c3587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.StreetDepth
-  footOffset: -1
+  footOffset: -0.625
   bias: 0
 --- !u!212 &1687974200
 SpriteRenderer:
@@ -82000,7 +82014,7 @@ Transform:
   m_GameObject: {fileID: 1691597477}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.03125, y: -1.8125, z: 0}
+  m_LocalPosition: {x: -0.03125, y: -1.8125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -83088,7 +83102,7 @@ Transform:
   m_GameObject: {fileID: 1720939769}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -0.78125, z: 0}
+  m_LocalPosition: {x: 0, y: -0.40625, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -85336,6 +85350,7 @@ MonoBehaviour:
   verb: 
   radius: 1.65
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -85660,7 +85675,7 @@ Transform:
   m_GameObject: {fileID: 1838195079}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.1487503, y: -0.30520058, z: 0}
+  m_LocalPosition: {x: 0.1487503, y: -0.36770058, z: 0}
   m_LocalScale: {x: 1.1125, y: 0.49, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -88351,7 +88366,7 @@ Transform:
   m_GameObject: {fileID: 1916342593}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.25, y: 5.25, z: 0}
+  m_LocalPosition: {x: 15.125, y: 5.25, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -88705,7 +88720,7 @@ Transform:
   m_GameObject: {fileID: 1941293614}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.2112503, y: -1.89065, z: 0}
+  m_LocalPosition: {x: 0.1487503, y: -1.89065, z: 0}
   m_LocalScale: {x: 0.7375, y: 0.405, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -89568,6 +89583,7 @@ MonoBehaviour:
   verb: 
   radius: 1.65
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 1
@@ -90760,7 +90776,7 @@ Transform:
   m_GameObject: {fileID: 1995861054}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.1800003, y: -0.8791752, z: 0}
+  m_LocalPosition: {x: 0.1800003, y: -0.5041752, z: 0}
   m_LocalScale: {x: 1.05, y: 0.44750002, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -91157,7 +91173,7 @@ Transform:
   m_GameObject: {fileID: 2016556111}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -9.75, y: -2.75, z: 0}
+  m_LocalPosition: {x: -9.75, y: -3.125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -91177,7 +91193,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 365c24ff51d93774bb343832380c3587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.StreetDepth
-  footOffset: -1
+  footOffset: -0.625
   bias: 0
 --- !u!212 &2016556114
 SpriteRenderer:
@@ -91597,7 +91613,7 @@ Transform:
   m_GameObject: {fileID: 2038034752}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -18.1875, y: -19.1875, z: 0}
+  m_LocalPosition: {x: -18.1875, y: -18.125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -91666,7 +91682,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 827
+  m_SortingOrder: 810
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 58df76e803937cf47bc22d50db5a57c2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -92810,7 +92826,7 @@ Transform:
   m_GameObject: {fileID: 2092034725}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.2112503, y: -1.8906498, z: 0}
+  m_LocalPosition: {x: 0.1487503, y: -1.8906498, z: 0}
   m_LocalScale: {x: 0.7375, y: 0.405, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -92902,7 +92918,7 @@ Transform:
   m_GameObject: {fileID: 2093059811}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.8125, y: 9.5, z: 0}
+  m_LocalPosition: {x: 8.8125, y: 9.125, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -92922,7 +92938,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 365c24ff51d93774bb343832380c3587, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.StreetDepth
-  footOffset: -1
+  footOffset: -0.625
   bias: 0
 --- !u!212 &2093059814
 SpriteRenderer:
@@ -94049,7 +94065,7 @@ Transform:
   m_GameObject: {fileID: 2139288780}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.03125, y: -0.4375, z: 0}
+  m_LocalPosition: {x: 0.03125, y: -0.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

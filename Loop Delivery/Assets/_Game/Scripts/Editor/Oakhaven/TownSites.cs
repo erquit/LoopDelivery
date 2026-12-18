@@ -140,7 +140,7 @@ namespace Oakhaven.EditorTools
         {
             Site("Atelier","Meridian House","MeridianDoor","MeridianArrival","SunSign","Vera");
             Door("MeridianDoor","Meridian House","MeridianAtelierInterior","Arrival");
-            Detail("SignSun","SunSign",Vector2.zero,points["Vera"].Position.y + .1f);
+            Detail("SignSun","SunSign",Vector2.zero,points["Vera"].Position.y);
             Person("Vera","Vera · Atelier");
             Site("Studio","Marco's studio","Marco");
             Person("Marco","Marco · Studio");

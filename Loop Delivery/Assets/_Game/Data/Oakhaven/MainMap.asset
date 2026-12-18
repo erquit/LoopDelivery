@@ -34,12 +34,12 @@ MonoBehaviour:
   - id: Rosa
     label: "Rosa \xB7 Bakery"
     leadsTo: 
-    position: {x: -10.5, y: -6.875}
+    position: {x: -10.125, y: 15.375}
     hidden: 0
   - id: Ivo
     label: "Ivo \xB7 Bookshop"
     leadsTo: 
-    position: {x: -9.8125, y: 16.0625}
+    position: {x: -10.1875, y: -6.9375}
     hidden: 0
   - id: Marta
     label: "Marta \xB7 Town Hall"

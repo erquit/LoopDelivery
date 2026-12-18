@@ -2,8 +2,8 @@ id	speaker	text	prediction	reply	skip
 opening	You	Who were you meant for?
 opening	Torn label	#0000 — … House. A sun rising over three waves in the top-left corner.
 wake.first	You	Seven? Wait—I was just closing up.
-briefing	Beppe	First-day jitters, new kid? Take a breath. Monday's temp quit before dinner, so expect a few mix-ups out there.	Four parcels. Valve on top. Bakery on the left.	Look at you—been practicing in the mirror? Here you go.	1
-briefing	Beppe	Four parcels for the square. Valve on top, bakery on the left <b>before {fire}</b>. Plus a fishing reel for Gino at Canal Docks.
+briefing	Beppe	First-day jitters, new kid? Take a breath. Monday's temp quit before dinner, so expect a few mix-ups out there.	Four parcels. Valve on top. Bakery past the fountain.	Look at you—been practicing in the mirror? Here you go.	1
+briefing	Beppe	Four parcels for the square. Get that valve to Rosa <b>before {fire}</b>. Her bakery's <b>past the fountain, on the left</b>. The fishing reel's for Gino at Canal Docks.
 parcel.look	You	The whole name's ripped off. Just this sun mark in the corner.
 parcel.look	Beppe	Been sitting there since yesterday afternoon. Can't send it out until someone figures out whose it is.
 board.unknown	Beppe	The blue skateboard? Monday's temp left the tag blank. Bring me the owner's name and a description.

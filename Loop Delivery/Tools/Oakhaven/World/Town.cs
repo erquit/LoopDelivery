@@ -41,9 +41,15 @@ partial class Town
     static void Main(string[] args) {
         project = args[0];
         kit = Path.GetFullPath(Path.Combine(project, "../astra_persistent/Scene_Kit"));
-        pack = Path.Combine(project, "../asset_packs/modernexteriors-win/Modern_Exteriors_16x16");
-        output = Path.Combine(project, "Assets/_Game/Sprites/Oakhaven/Streets");
+        var assets = Path.GetFullPath(Path.Combine(project, "../Asset_Packs"));
+        pack = Path.Combine(assets, "Modern_Exteriors_16x16");
+        if (!Directory.Exists(pack))
+            pack = Path.Combine(assets, "modernexteriors-win/Modern_Exteriors_16x16");
+        if (!Directory.Exists(pack)) throw new DirectoryNotFoundException("Missing Modern Exteriors in " + assets);
         preview = Path.Combine(project, "Library/Oakhaven");
+        output = args.Length > 2 && args[2] == "preview"
+            ? Path.Combine(preview, "Streets")
+            : Path.Combine(project, "Assets/_Game/Sprites/Oakhaven/Streets");
         Directory.CreateDirectory(output);
         Directory.CreateDirectory(Path.Combine(output,"Pieces"));
         paths = json.Deserialize<Dictionary<string,string>>(File.ReadAllText(Path.Combine(kit,"Sources.json")));
@@ -104,7 +110,7 @@ partial class Town
     }
 
     // Reuse a concept layer's original component crops to build a single movable landmark.
-    static Bitmap KitLayer(string view, string title,int x0,int y0,int width,int height) {
+    static Bitmap KitLayer(string view, string title,int x0,int y0,int width,int height,bool includeShadows=true) {
         if (!recipes.TryGetValue(view,out var recipe)) {
             var jsonText = File.ReadAllText(Path.Combine(kit, "Layouts", view+".json"));
             recipe = recipes[view] = (object[])json.DeserializeObject(jsonText).AsDict()["layers"];
@@ -115,7 +121,10 @@ partial class Town
             var item=raw.AsDict();
             int I(string key) => item.TryGetValue(key,out var v)?Convert.ToInt32(v):0;
             int x=I("x")-x0, y=I("y")-y0;
-            if(item.ContainsKey("fill")) { Fill(result,(string)item["fill"],x,y,I("width"),I("height")); continue; }
+            if(item.ContainsKey("fill")) {
+                if(includeShadows) Fill(result,(string)item["fill"],x,y,I("width"),I("height"));
+                continue;
+            }
             bool tile=item.ContainsKey("tile");
             string id=(string)item[tile?"tile":"sprite"];
             Bitmap sprite=Art(id);
@@ -148,13 +157,18 @@ partial class Town
     void At(string name,double x,double y) => anchors.Add(new {name,x=P(x),y=P(y)});
     void Block(double x,double y,double width,double height,int owner=0,int shadow=0) =>
         Solid(x-width/2,y-height,width,height,owner,shadow);
-    void Prop(string key,double x,double y,double bw=.72,double bh=.46,string label=null) {
-        Put(key,x,y,label);
+    // Some original sprites include empty rows below their feet. Keep their
+    // shadows, sorting and collision on the ground even when the image is padded.
+    void Prop(string key,double x,double y,double bw=.72,double bh=.46,string label=null,int padding=0) {
+        double extra=padding/16.0;
+        Put(key,x,y+extra,label,footOffset:-extra);
         if(bw<=0) return;
         Block(x,y,bw,bh,layers.Count,1);
     }
-    void Building(string id,double x,double y,double width,double depth,string label) {
-        Put(id,x,y,label); Block(x,y,width,depth,layers.Count,2);
+    void Building(string id,double x,double y,double width,double depth,string label,int padding=0) {
+        double extra=padding/16.0;
+        Put(id,x,y+extra,label,footOffset:-extra);
+        Block(x,y,width,depth,layers.Count,2);
     }
     void End() {
         var root=Path.Combine(output,scene);

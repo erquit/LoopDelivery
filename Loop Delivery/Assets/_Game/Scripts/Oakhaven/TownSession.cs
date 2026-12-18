@@ -81,6 +81,14 @@ namespace Oakhaven
 
         void Start()
         {
+            // Unity can restore Main and one or more rooms together. They share the
+            // same coordinates, so hide both the art and collisions until we enter.
+            if (SceneManager.sceneCount > 1)
+            {
+                SceneManager.SetActiveScene(gameObject.scene);
+                foreach (var zone in FindObjectsByType<TownZone>(FindObjectsSortMode.None))
+                    if (zone != square) zone.gameObject.SetActive(false);
+            }
             clock.StopClock(false);
             Activate(square, "DepotArrival");
         }
@@ -191,17 +199,21 @@ namespace Oakhaven
                 var old = Zone;
                 if (old == square) square.gameObject.SetActive(false);
                 else yield return SceneManager.UnloadSceneAsync(old.gameObject.scene);
-                if (destination == square.id)
-                {
-                    square.gameObject.SetActive(true);
-                    Zone = square;
-                }
+                if (destination == square.id) Zone = square;
                 else
                 {
-                    yield return SceneManager.LoadSceneAsync(destination, LoadSceneMode.Additive);
-                    Zone = SceneManager.GetSceneByName(destination).GetRootGameObjects()
+                    // Reuse a room already open at startup. Loading a second copy
+                    // would leave the first one on the street when we unload it.
+                    var scene = SceneManager.GetSceneByName(destination);
+                    if (!scene.IsValid() || !scene.isLoaded)
+                    {
+                        yield return SceneManager.LoadSceneAsync(destination, LoadSceneMode.Additive);
+                        scene = SceneManager.GetSceneByName(destination);
+                    }
+                    Zone = scene.GetRootGameObjects()
                         .Select(obj => obj.GetComponent<TownZone>()).First(obj => obj);
                 }
+                Zone.gameObject.SetActive(true);
             }
             Activate(Zone, arrival);
             onArrival?.Invoke();
