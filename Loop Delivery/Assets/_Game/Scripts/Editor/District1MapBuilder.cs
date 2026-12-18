@@ -11,25 +11,66 @@ using UnityEngine.Tilemaps;
 using Object = UnityEngine.Object;
 
 /// <summary>
-/// Builds the District 1 map prefab from Data/World/District1Layout.txt and places it in the open scene.
+/// Builds a district map prefab from its Data/World/District*Layout.txt and places it in the open scene.
+/// District 1 (Fountain Square) and District 2 (Canal Docks) sit side by side in Main.unity; each layout's
+/// @ORIGIN puts it in the shared world and the camera bounds cover every district in the scene.
 /// </summary>
 public static class District1MapBuilder
 {
-    private const string LayoutPath = "Assets/_Game/Data/World/District1Layout.txt";
-    private const string PrefabPath = "Assets/_Game/Prefabs/World/District1.prefab";
-    private const string TileFolder = "Assets/_Game/Tiles/District1";
+    private sealed class District
+    {
+        public string Label;
+        public string LayoutPath;
+        public string PrefabPath;
+        public string RootName;
+    }
+
+    private static readonly District FountainSquare = new()
+    {
+        Label = "District 1", RootName = "District1",
+        LayoutPath = "Assets/_Game/Data/World/District1Layout.txt",
+        PrefabPath = "Assets/_Game/Prefabs/World/District1.prefab"
+    };
+    private static readonly District CanalDocks = new()
+    {
+        Label = "District 2", RootName = "District2",
+        LayoutPath = "Assets/_Game/Data/World/District2Layout.txt",
+        PrefabPath = "Assets/_Game/Prefabs/World/District2.prefab"
+    };
+    private static readonly District OldTown = new()
+    {
+        Label = "District 3", RootName = "District3",
+        LayoutPath = "Assets/_Game/Data/World/District3Layout.txt",
+        PrefabPath = "Assets/_Game/Prefabs/World/District3.prefab"
+    };
+    private static readonly District ClockTower = new()
+    {
+        Label = "District 4", RootName = "District4",
+        LayoutPath = "Assets/_Game/Data/World/District4Layout.txt",
+        PrefabPath = "Assets/_Game/Prefabs/World/District4.prefab"
+    };
+    private static readonly District[] AllDistricts = { FountainSquare, CanalDocks, OldTown, ClockTower };
+
+    // The district being built; the sync and overlay tools always work on District 1.
+    private static District current = FountainSquare;
+    private static string LayoutPath => current.LayoutPath;
+    private static string PrefabPath => current.PrefabPath;
+    private static string RootName => current.RootName;
+    private static string Label => current.Label;
+
+    private const string TileFolder = "Assets/_Game/Tiles/District1";   // tiles are shared by all districts
     private const string ArtPrefabFolder = "Assets/_Game/Prefabs/Art/FigmaImports";
     private static readonly string[] SpriteSheetFolders =
     {
         "Assets/_Game/Sprites/FigmaImports", "Assets/_Game/Sprites/Props", "Assets/_Game/Sprites/Props/FountainSquare",
-        "Assets/_Game/Sprites/Tiles"
+        "Assets/_Game/Sprites/Props/CanalDocks", "Assets/_Game/Sprites/Props/OldTown",
+        "Assets/_Game/Sprites/Props/ClockTower", "Assets/_Game/Sprites/Tiles"
     };
     private const string TownSheet = "Assets/_Game/Sprites/Tiles/TownGround_16x16.png";
     private const string RoadMarkingSprites = "Assets/_Game/Sprites/Tiles/RoadMarkings";
     private const string CanalSheet = "Assets/_Game/Sprites/Tiles/MuddyCanal_16x16.png";
     private const string BridgeSheet = "Assets/_Game/Sprites/Tiles/CanalBridge_16x16.png";
     private const string MainScenePath = "Assets/_Game/Scenes/Main.unity";
-    private const string RootName = "District1";
     private const string CourierPrefabName = "Player_Figma_Courier";
 
     private const int GroundOrder = -30;
@@ -39,22 +80,48 @@ public static class District1MapBuilder
     private const float CameraSize = 8f;
 
     [MenuItem("Tools/Loop Delivery/Build District 1 Map")]
-    public static void BuildAndPlace()
+    public static void BuildAndPlace() => BuildAndPlace(FountainSquare);
+
+    [MenuItem("Tools/Loop Delivery/Build District 2 Map")]
+    public static void BuildAndPlaceDistrict2() => BuildAndPlace(CanalDocks);
+
+    [MenuItem("Tools/Loop Delivery/Build District 3 Map")]
+    public static void BuildAndPlaceDistrict3() => BuildAndPlace(OldTown);
+
+    [MenuItem("Tools/Loop Delivery/Build District 4 Map")]
+    public static void BuildAndPlaceDistrict4() => BuildAndPlace(ClockTower);
+
+    [MenuItem("Tools/Loop Delivery/Build All District Maps")]
+    public static void BuildAndPlaceAll()
+    {
+        foreach (District district in AllDistricts)
+            BuildAndPlace(district);
+    }
+
+    [MenuItem("Tools/Loop Delivery/Rebuild District 1 Prefab Only")]
+    public static void BuildPrefabOnly() => Using(FountainSquare, () => BuildPrefab());
+
+    private static void BuildAndPlace(District district) => Using(district, () =>
     {
         GameObject prefab = BuildPrefab();
         if (prefab != null)
             PlaceInScene(SceneManager.GetActiveScene(), prefab);
-    }
+    });
 
-    [MenuItem("Tools/Loop Delivery/Rebuild District 1 Prefab Only")]
-    public static void BuildPrefabOnly() => BuildPrefab();
+    private static void Using(District district, Action action)
+    {
+        District previous = current;
+        current = district;
+        try { action(); }
+        finally { current = previous; }
+    }
 
     [MenuItem("Tools/Loop Delivery/Useful Scripts/Sync Collisions to District1Layout.txt")]
     public static void SyncCollisionsToLayout()
     {
         if (!File.Exists(LayoutPath))
         {
-            Debug.LogError($"District 1 map: layout not found at {LayoutPath}.");
+            Debug.LogError($"{Label} map: layout not found at {LayoutPath}.");
             return;
         }
 
@@ -64,7 +131,7 @@ public static class District1MapBuilder
             Tilemap collision = FindCollisionTilemap(out loadedPrefab);
             if (collision == null)
             {
-                Debug.LogError("District 1 map: could not find 'Collision' tilemap in open Prefab, active scene, or District1.prefab.");
+                Debug.LogError($"{Label} map: could not find 'Collision' tilemap in open Prefab, active scene, or District1.prefab.");
                 return;
             }
 
@@ -73,7 +140,7 @@ public static class District1MapBuilder
             int gridStart = Array.FindIndex(lines, l => l.Trim() == "GRID");
             if (gridStart < 0)
             {
-                Debug.LogError("District 1 map: GRID section not found in District1Layout.txt.");
+                Debug.LogError($"{Label} map: GRID section not found in District1Layout.txt.");
                 return;
             }
 
@@ -112,7 +179,7 @@ public static class District1MapBuilder
 
             File.WriteAllLines(LayoutPath, lines);
             AssetDatabase.ImportAsset(LayoutPath);
-            Debug.Log($"District 1 map: synced collisions to {LayoutPath} (+{added} solid, -{removed} cleared).");
+            Debug.Log($"{Label} map: synced collisions to {LayoutPath} (+{added} solid, -{removed} cleared).");
         }
         finally
         {
@@ -128,12 +195,12 @@ public static class District1MapBuilder
         if (loadedPrefab != null)
         {
             PrefabUtility.UnloadPrefabContents(loadedPrefab);
-            Debug.LogWarning("District 1 map: open Main.unity or District1.prefab in Prefab Mode to toggle collision visibility.");
+            Debug.LogWarning($"{Label} map: open Main.unity or District1.prefab in Prefab Mode to toggle collision visibility.");
             return;
         }
         if (collision == null)
         {
-            Debug.LogWarning("District 1 map: no 'District1/Collision' tilemap found in the active scene or Prefab Mode.");
+            Debug.LogWarning($"{Label} map: no 'District1/Collision' tilemap found in the active scene or Prefab Mode.");
             return;
         }
 
@@ -184,14 +251,18 @@ public static class District1MapBuilder
         return null;
     }
 
-    /// <summary>Batch-mode entry: rebuilds the prefab and places it in Main.unity.</summary>
+    /// <summary>Batch-mode entry: rebuilds every district prefab and places them in Main.unity.</summary>
     public static void BuildForMainScene()
     {
         Scene scene = EditorSceneManager.OpenScene(MainScenePath, OpenSceneMode.Single);
-        GameObject prefab = BuildPrefab();
-        if (prefab == null)
-            throw new Exception("District 1 prefab was not built.");
-        PlaceInScene(scene, prefab);
+        foreach (District district in AllDistricts)
+            Using(district, () =>
+            {
+                GameObject prefab = BuildPrefab();
+                if (prefab == null)
+                    throw new Exception($"{Label} prefab was not built.");
+                PlaceInScene(scene, prefab);
+            });
         EditorSceneManager.SaveScene(scene);
     }
 
@@ -309,7 +380,7 @@ public static class District1MapBuilder
                 return tile;
             if (!_sprites.TryGetValue(spriteName, out Sprite sprite))
             {
-                Debug.LogError($"District 1 map: sprite '{spriteName}' not found.");
+                Debug.LogError($"{Label} map: sprite '{spriteName}' not found.");
                 return null;
             }
 
@@ -511,7 +582,7 @@ public static class District1MapBuilder
     {
         if (!File.Exists(LayoutPath))
         {
-            Debug.LogError($"District 1 map: layout not found at {LayoutPath}.");
+            Debug.LogError($"{Label} map: layout not found at {LayoutPath}.");
             return null;
         }
 
@@ -556,7 +627,7 @@ public static class District1MapBuilder
             var art = AssetDatabase.LoadAssetAtPath<GameObject>($"{ArtPrefabFolder}/{name}.prefab");
             if (art == null)
             {
-                Debug.LogError($"District 1 map: prefab '{name}' not found in {ArtPrefabFolder}.");
+                Debug.LogError($"{Label} map: prefab '{name}' not found in {ArtPrefabFolder}.");
                 continue;
             }
             var instance = (GameObject)PrefabUtility.InstantiatePrefab(art, buildings);
@@ -578,7 +649,7 @@ public static class District1MapBuilder
             }
             if (!sprites.TryGetValue(spriteName, out Sprite sprite))
             {
-                Debug.LogError($"District 1 map: sprite '{spriteName}' not found in {sheet}.");
+                Debug.LogError($"{Label} map: sprite '{spriteName}' not found in {sheet}.");
                 continue;
             }
             var go = new GameObject(spriteName);
@@ -612,7 +683,7 @@ public static class District1MapBuilder
         AssetDatabase.SaveAssets();
         GameObject prefab = PrefabUtility.SaveAsPrefabAsset(root, PrefabPath);
         Object.DestroyImmediate(root);
-        Debug.Log($"District 1 map: built {layout.Width}x{layout.Height} cells into {PrefabPath}.");
+        Debug.Log($"{Label} map: built {layout.Width}x{layout.Height} cells into {PrefabPath}.");
         return prefab;
     }
 
@@ -666,12 +737,13 @@ public static class District1MapBuilder
         if (map == null)
         {
             map = (GameObject)PrefabUtility.InstantiatePrefab(prefab, scene);
-            Undo.RegisterCreatedObjectUndo(map, "Place District 1");
+            Undo.RegisterCreatedObjectUndo(map, $"Place {Label}");
         }
 
         // Move scene objects that share a marker's name onto that marker.
         Transform markers = map.transform.Find("Markers");
-        var candidates = roots.Where(r => r != map)
+        // (never another district's own markers, which share names like "Player")
+        var candidates = roots.Where(r => r != map && AllDistricts.All(d => d.RootName != r.name))
             .SelectMany(r => r.GetComponentsInChildren<Transform>(true))
             .ToList();
         Transform player = null;
@@ -680,7 +752,7 @@ public static class District1MapBuilder
             Transform target = candidates.FirstOrDefault(t => t.name == marker.name);
             if (target == null)
                 continue;
-            Undo.RecordObject(target, "Move to District 1 marker");
+            Undo.RecordObject(target, $"Move to {Label} marker");
             target.position = new Vector3(marker.position.x, marker.position.y, target.position.z);
             if (marker.name == "Player")
                 player = target;
@@ -703,28 +775,52 @@ public static class District1MapBuilder
             }
             if (player != null)
             {
-                Undo.RecordObject(player, "Move to District 1 marker");
+                Undo.RecordObject(player, $"Move to {Label} marker");
                 player.position = new Vector3(spawn.position.x, spawn.position.y, player.position.z);
             }
         }
 
         Camera camera = roots.SelectMany(r => r.GetComponentsInChildren<Camera>(true))
             .FirstOrDefault(c => c.CompareTag("MainCamera"));
-        if (camera != null && player != null)
+        CameraFollow2D existingFollow = camera != null ? camera.GetComponent<CameraFollow2D>() : null;
+        if (camera != null && player == null && existingFollow != null)
         {
-            Undo.RecordObject(camera, "Set up District 1 camera");
+            // A district without a spawn (District 2): keep the camera's target, grow its bounds.
+            Undo.RecordObject(existingFollow, $"Set up {Label} camera");
+            var target = new SerializedObject(existingFollow).FindProperty("target").objectReferenceValue as Transform;
+            existingFollow.Configure(target, AllMapBounds(scene));
+            EditorUtility.SetDirty(existingFollow);
+        }
+        else if (camera != null && player != null)
+        {
+            Undo.RecordObject(camera, $"Set up {Label} camera");
             camera.orthographicSize = CameraSize;
             var follow = camera.GetComponent<CameraFollow2D>();
             if (follow == null)
                 follow = Undo.AddComponent<CameraFollow2D>(camera.gameObject);
-            Undo.RecordObject(follow, "Set up District 1 camera");
-            follow.Configure(player, MapBounds(map));
-            Undo.RecordObject(camera.transform, "Set up District 1 camera");
+            Undo.RecordObject(follow, $"Set up {Label} camera");
+            follow.Configure(player, AllMapBounds(scene));
+            Undo.RecordObject(camera.transform, $"Set up {Label} camera");
             camera.transform.position = new Vector3(player.position.x, player.position.y, camera.transform.position.z);
             EditorUtility.SetDirty(follow);
         }
 
         EditorSceneManager.MarkSceneDirty(scene);
+    }
+
+    /// <summary>The rectangle around every district map placed in the scene.</summary>
+    private static Rect AllMapBounds(Scene scene)
+    {
+        Rect? all = null;
+        foreach (GameObject root in scene.GetRootGameObjects())
+        {
+            if (AllDistricts.All(d => d.RootName != root.name) || root.transform.Find("Ground") == null)
+                continue;
+            Rect r = MapBounds(root);
+            all = all == null ? r : Rect.MinMaxRect(Mathf.Min(all.Value.xMin, r.xMin), Mathf.Min(all.Value.yMin, r.yMin),
+                Mathf.Max(all.Value.xMax, r.xMax), Mathf.Max(all.Value.yMax, r.yMax));
+        }
+        return all ?? Rect.zero;
     }
 
     private static Rect MapBounds(GameObject map)

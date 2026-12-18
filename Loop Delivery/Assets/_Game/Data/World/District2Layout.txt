@@ -1,0 +1,344 @@
+# District 2 - Canal Docks (follows the astra_persistent Field Guide concept, Scene_Kit/Layouts/quay.json).
+# Generated from the concept; edit the grid and the @ lines, then run Tools > Loop Delivery > Build District 2 Map.
+# Same legend as District1Layout.txt. D2_Ground is the whole painted ground (water, boardwalks, bridge deck);
+# it is transparent on the road band and the hedges so those tiles show through.
+
+@ORIGIN 36 -29
+
+@DECAL D2_Ground D2_Ground 0 0
+@SPRITE D2_GinoHouse D2_GinoHouse 3.125 29.9375
+@SPRITE D2_Flowers_3 D2_Flowers_3 5.0625 35.25
+@SPRITE D2_Flowers_2 D2_Flowers_2 12.25 31.125
+@SPRITE D2_Flowers_3 D2_Flowers_3 8.9375 36.1875
+@SPRITE D2_Flowers_1 D2_Flowers_1 8.0625 29.5
+@SPRITE D2_Flowers_1 D2_Flowers_1 5.25 36.875
+@SPRITE D2_Flowers_2 D2_Flowers_2 0.9375 29.5625
+@SPRITE D2_Flowers_3 D2_Flowers_3 7.125 38
+@SPRITE D2_Flowers_3 D2_Flowers_3 6.75 29.3125
+@SPRITE D2_Flowers_3 D2_Flowers_3 13.3125 35.6875
+@SPRITE D2_Flowers_1 D2_Flowers_1 10.6875 38.0625
+@SPRITE D2_Flowers_3 D2_Flowers_3 4.4375 31.5
+@SPRITE D2_Flowers_1 D2_Flowers_1 10.4375 37.875
+@SPRITE D2_Flowers_1 D2_Flowers_1 1.625 34.8125
+@SPRITE D2_Flowers_3 D2_Flowers_3 10.3125 35.1875
+@SPRITE D2_Flowers_2 D2_Flowers_2 2.6875 32.6875
+@SPRITE D2_Flowers_3 D2_Flowers_3 1.625 37.8125
+@SPRITE D2_Flowers_1 D2_Flowers_1 4.625 31.625
+@SPRITE D2_Flowers_3 D2_Flowers_3 1.25 38.375
+@SPRITE D2_Flowers_1 D2_Flowers_1 2.3125 30.6875
+@SPRITE D2_Flowers_3 D2_Flowers_3 11.75 34.5625
+@SPRITE D2_Flowers_2 D2_Flowers_2 8.375 34
+@SPRITE D2_Flowers_2 D2_Flowers_2 11.875 35.5
+@SPRITE D2_Flowers_1 D2_Flowers_1 5.875 32.1875
+@SPRITE D2_Flowers_2 D2_Flowers_2 9.875 31.3125
+@SPRITE D2_Flowers_1 D2_Flowers_1 5.4375 31.4375
+@SPRITE D2_Flowers_2 D2_Flowers_2 7.3125 33.5
+@SPRITE D2_Flowers_2 D2_Flowers_2 11.1875 29.875
+@SPRITE D2_Flowers_1 D2_Flowers_1 0.3125 34.6875
+@SPRITE D2_Flowers_1 D2_Flowers_1 3 37.0625
+@SPRITE D2_Flowers_2 D2_Flowers_2 9.375 38.0625
+@SPRITE D2_Flowers_1 D2_Flowers_1 13.25 33.125
+@SPRITE D2_Flowers_1 D2_Flowers_1 4.625 31.5
+@SPRITE D2_Flowers_1 D2_Flowers_1 5.5625 32.125
+@SPRITE D2_Flowers_2 D2_Flowers_2 0.5 33.5
+@SPRITE D2_Flowers_2 D2_Flowers_2 12.3125 32.9375
+@SPRITE D2_Flowers_2 D2_Flowers_2 1.1875 36.4375
+@SPRITE D2_Flowers_2 D2_Flowers_2 11.4375 36.0625
+@SPRITE D2_Flowers_3 D2_Flowers_3 8.3125 34.25
+@SPRITE D2_Flowers_1 D2_Flowers_1 13.5 35.625
+@SPRITE D2_Flowers_1 D2_Flowers_1 9.75 34.25
+@SPRITE D2_Flowers_3 D2_Flowers_3 10.625 36.8125
+@SPRITE D2_Flowers_2 D2_Flowers_2 6.25 30.0625
+@SPRITE D2_Flowers_1 D2_Flowers_1 8.375 32.1875
+@SPRITE D2_Flowers_1 D2_Flowers_1 5.5 32.0625
+@SPRITE D2_Flowers_1 D2_Flowers_1 3 36.1875
+@SPRITE D2_Flowers_2 D2_Flowers_2 6.1875 29.8125
+@SPRITE D2_Flowers_2 D2_Flowers_2 11.875 32.8125
+@SPRITE D2_Flowers_3 D2_Flowers_3 6.125 33.1875
+@SPRITE D2_Flowers_3 D2_Flowers_3 3.6875 34
+@SPRITE D2_Flowers_1 D2_Flowers_1 12.75 33.0625
+@SPRITE D2_Flowers_1 D2_Flowers_1 2.75 29.875
+@SPRITE D2_Flowers_3 D2_Flowers_3 10.3125 29.625
+@SPRITE D2_Flowers_3 D2_Flowers_3 7.0625 32.875
+@SPRITE D2_Flowers_3 D2_Flowers_3 3.9375 34.9375
+@SPRITE D2_Flowers_3 D2_Flowers_3 11.0625 31.9375
+@SPRITE D2_Flowers_1 D2_Flowers_1 1.9375 35.5625
+@SPRITE D2_Flowers_1 D2_Flowers_1 6 32.5625
+@SPRITE D2_Flowers_3 D2_Flowers_3 10.0625 38.125
+@SPRITE D2_Flowers_3 D2_Flowers_3 2.6875 36.5
+@SPRITE D2_Flowers_3 D2_Flowers_3 4 30.1875
+@SPRITE D2_Flowers_3 D2_Flowers_3 2.625 34.5625
+@SPRITE D2_Flowers_3 D2_Flowers_3 11.875 33.1875
+@SPRITE D2_Flowers_2 D2_Flowers_2 3 33.8125
+@SPRITE D2_Flowers_2 D2_Flowers_2 9 32.875
+@SPRITE D2_Flowers_3 D2_Flowers_3 6.3125 30.5625
+@SPRITE D2_Flowers_3 D2_Flowers_3 10.1875 38.125
+@SPRITE D2_Tree_50 D2_Tree_50 2.1875 33.625
+@SPRITE D2_Tree_50 D2_Tree_50 10.375 33.625
+@SPRITE D2_Tree_50 D2_Tree_50 12.875 33.625
+@SPRITE D2_Hanging_Clothes_7 D2_Hanging_Clothes_7 10.875 31
+@SPRITE D2_Bush_Potted_3 D2_Bush_Potted_3 2.375 29.375
+@SPRITE D2_Flowers_Bench_Horizontal D2_Flowers_Bench_Horizontal 10.8125 28.875
+@SPRITE D2_Rope_1 D2_Rope_1 12.375 27.625
+@SPRITE D2_Red_Mailbox_1_Front D2_Red_Mailbox_1_Front 9.125 29.875
+@SPRITE D2_Bench_2 D2_Bench_2 4.8125 27.4375
+@SPRITE D2_Tree_52 D2_Tree_52 0 26.625
+@SPRITE D2_Tree_51 D2_Tree_51 -1 32.125
+@SPRITE D2_Pier_Barrel_4 D2_Pier_Barrel_4 15.1875 28.5625
+@SPRITE D2_Life_Buoy_1 D2_Life_Buoy_1 16.5 26.625
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 35.6875
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 47.1875
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 35.5
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 47
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 32.8125
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 44.3125
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 32.625
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 44.125
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 29.9375
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 41.4375
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 52.9375
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 29.75
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 41.25
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 52.75
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 27.0625
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 38.5625
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 16.25 50.0625
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 26.875
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 38.375
+@SPRITE D2_Pier_Pole_2 D2_Pier_Pole_2 28.875 49.875
+@SPRITE D2_Boat_2_Left_2 D2_Boat_2_Left_2 18.0625 31.3125
+@SPRITE D2_Boat_1_Right_2 D2_Boat_1_Right_2 17.0625 28.8125
+@SPRITE D2_floatingbranch_32 D2_floatingbranch_32 22.1875 34.6875
+@SPRITE D2_tireidle_32 D2_tireidle_32 22.375 26.75
+@SPRITE D2_Warehouse_1 D2_Warehouse_1 28.875 30.125
+@SPRITE D2_Warehouse_2 D2_Warehouse_2 40.4375 30.125
+@SPRITE D2_Warehouse_3 D2_Warehouse_3 51.25 30.125
+@SPRITE D2_Container_4 D2_Container_4 51.5 39.25
+@SPRITE D2_Container_2 D2_Container_2 55.25 39.5
+@SPRITE D2_Container_3 D2_Container_3 53 36.5
+@SPRITE D2_Container_3 D2_Container_3 51.125 28.875
+@SPRITE D2_Container_4 D2_Container_4 43.6875 27.9375
+@SPRITE D2_Stacked_Material_3 D2_Stacked_Material_3 35.0625 27.9375
+@SPRITE D2_Barrel_3 D2_Barrel_3 53.3125 27.5
+@SPRITE D2_Pier_Crates_1 D2_Pier_Crates_1 33.6875 29.375
+@SPRITE D2_Pier_Barrel_4 D2_Pier_Barrel_4 29.1875 26.9375
+@SPRITE D2_Danger_Sign_15 D2_Danger_Sign_15 33.5 26.9375
+@SPRITE D2_Crane D2_Crane 24.125 28.5
+@SPRITE D2_BridgeRail D2_BridgeRail 15.375 25.75
+@SPRITE D2_BridgeRail D2_BridgeRail 15.375 21
+@SPRITE D2_Stop_Barrier_Up_Front D2_Stop_Barrier_Up_Front 13.4375 25
+@SPRITE D2_Stop_Barrier_Up_Back D2_Stop_Barrier_Up_Back 31 21
+@SPRITE D2_Traffic_Barrier_1 D2_Traffic_Barrier_1 15 21
+@SPRITE D2_Traffic_Barrier_1 D2_Traffic_Barrier_1 29 25
+@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 12.6875 19.3125
+@SPRITE D2_Pier_Barrel_4 D2_Pier_Barrel_4 14 19.1875
+@SPRITE D2_Life_Buoy_1 D2_Life_Buoy_1 15.9375 18.9375
+@SPRITE D2_Street_Lamp_5 D2_Street_Lamp_5 2.375 20.3125
+@SPRITE D2_Traffic_Barrier_1 D2_Traffic_Barrier_1 9.25 19.75
+@SPRITE D2_Stacked_Material_4 D2_Stacked_Material_4 39.875 18.3125
+@SPRITE D2_Scissor_Lifter_1 D2_Scissor_Lifter_1 34.5 17.75
+@SPRITE D2_Container_3 D2_Container_3 41.8125 18.25
+@SPRITE D2_Pier_Crates_4 D2_Pier_Crates_4 37.0625 17.8125
+@SPRITE D2_Fish_Crate_3 D2_Fish_Crate_3 4.5 18.1875
+@SPRITE D2_Fish_Crate_4 D2_Fish_Crate_4 7.4375 17
+@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 1.8125 18.5625
+@SPRITE D2_Pier_Crates_5 D2_Pier_Crates_5 2.6875 17.375
+@SPRITE D2_Buoy_3 D2_Buoy_3 6.625 18.6875
+@SPRITE D2_Fishing_Spot_1 D2_Fishing_Spot_1 9.6875 14.9375
+@SPRITE D2_Rope_1 D2_Rope_1 9.125 16.1875
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 1.25 14.5625
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 5.125 14.5625
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 9.75 14.5625
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 29.25 14.25
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 33.125 14.25
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 38.75 14.25
+@SPRITE D2_Pier_Pole_1 D2_Pier_Pole_1 44.3125 14.25
+@SPRITE D2_Boat_3_Left_1 D2_Boat_3_Left_1 11.375 12.8125
+@SPRITE D2_Boat_1_Right_1 D2_Boat_1_Right_1 33.6875 12.25
+@SPRITE D2_tireidle_64 D2_tireidle_64 31.1875 12.625
+@SPRITE D2_tireidle_0 D2_tireidle_0 37.375 12.625
+@SPRITE D2_tireidle_96 D2_tireidle_96 4.625 13.0625
+@SPRITE D2_Life_Buoy_2 D2_Life_Buoy_2 5.3125 15.5
+@SPRITE D2_Life_Buoy_1 D2_Life_Buoy_1 39 14.625
+@SPRITE D2_Container_2 D2_Container_2 29.1875 15.1875
+@SPRITE D2_Pier_Crates_4 D2_Pier_Crates_4 33.3125 14.9375
+@SPRITE D2_Barrel_3 D2_Barrel_3 41.4375 16.75
+@SPRITE D2_Rope_1 D2_Rope_1 39.75 15.375
+@SPRITE D2_Pier_Barrel_3 D2_Pier_Barrel_3 42.5 15.625
+@SPRITE D2_ripples_64 D2_ripples_64 25.875 15.5625
+@SPRITE D2_Traffic_Barrier_5 D2_Traffic_Barrier_5 34.875 25.9375
+@SPRITE D2_Traffic_Barrier_1 D2_Traffic_Barrier_1 42.375 26.4375
+@SPRITE D2_Pigeon_1 D2_Pigeon_1 7.75 26.875
+@SPRITE D2_Street_Lamp_2 D2_Street_Lamp_2 38.125 19.625
+@SPRITE D2_Info_Sign_3 D2_Info_Sign_3 12.3125 26.1875
+@SPRITE D2_Tree_50 D2_Tree_50 0.5 44.5
+@SPRITE D2_Tree_51 D2_Tree_51 4.25 48
+@SPRITE D2_Tree_50 D2_Tree_50 11 49.5
+@SPRITE D2_Tree_50 D2_Tree_50 1 51.5
+@SPRITE D2_Tree_51 D2_Tree_51 6 53
+@SPRITE D2_Brown_Wood_Storage D2_Brown_Wood_Storage 9.5 41
+@SPRITE D2_Picnic_1 D2_Picnic_1 6 41.25
+@SPRITE D2_Small_Wood_Cart_Full_1 D2_Small_Wood_Cart_Full_1 9 47
+@SPRITE D2_Fish_Bucket_3 D2_Fish_Bucket_3 8.75 41.25
+@SPRITE D2_Flowers_Bench_Horizontal D2_Flowers_Bench_Horizontal 1 41
+@SPRITE D2_Brown_Big_Bird_House D2_Brown_Big_Bird_House 8 52
+@SPRITE D2_Big_Wood_Cart_Full_2 D2_Big_Wood_Cart_Full_2 2.5 47
+@SPRITE D2_Big_Pink_Flower_Vase D2_Big_Pink_Flower_Vase 12.75 46
+@SPRITE D2_Big_Sunflower_Vase D2_Big_Sunflower_Vase 12.75 44
+@SPRITE D2_Car_Down_1 D2_Car_Down_1 60.5 34
+@SPRITE D2_Car_Up_3 D2_Car_Up_3 60.5 38.5
+@SPRITE D2_Bus_Stop_1 D2_Bus_Stop_1 55.5 26
+@SPRITE D2_Bus_Stop_Sign_1 D2_Bus_Stop_Sign_1 61 26
+@SPRITE D2_Cone_1 D2_Cone_1 48.25 28
+@SPRITE D2_Cone_1 D2_Cone_1 49.5 28
+@SPRITE D2_Container_3 D2_Container_3 29.5 50
+@SPRITE D2_Container_2 D2_Container_2 30 52.75
+@SPRITE D2_Barrel_3 D2_Barrel_3 33.75 50.25
+@SPRITE D2_Container_4 D2_Container_4 32.5 55
+@SPRITE D2_Barrel_3 D2_Barrel_3 41.5 53.25
+@SPRITE D2_Container_House_1 D2_Container_House_1 37 49.5
+@SPRITE D2_Flower_Bush_1 D2_Flower_Bush_1 37.5 48.75
+@SPRITE D2_Scrap_Metal_Pile_1 D2_Scrap_Metal_Pile_1 44 53.75
+@SPRITE D2_Stacked_Material_1 D2_Stacked_Material_1 45.5 46.75
+@SPRITE D2_Stacked_Material_5 D2_Stacked_Material_5 47.75 47.25
+@SPRITE D2_Tool_Box_1 D2_Tool_Box_1 50 46.5
+@SPRITE D2_Light_Tower_1 D2_Light_Tower_1 52.5 50.5
+@SPRITE D2_Container_4 D2_Container_4 56 53.75
+@SPRITE D2_Container_3 D2_Container_3 58.5 49.25
+@SPRITE D2_Barrel_3 D2_Barrel_3 61 46.5
+@SPRITE D2_Portable_Toilet_1 D2_Portable_Toilet_1 61.5 53.5
+@SPRITE D2_Dumpster_1 D2_Dumpster_1 56.25 46.25
+@SPRITE D2_Cone_1 D2_Cone_1 42.5 46.25
+@SPRITE D2_Cone_1 D2_Cone_1 43.25 45
+@SPRITE D2_Props_7 D2_Props_7 54 44.75
+@SPRITE D2_Red_White_Wood_Storage D2_Red_White_Wood_Storage 1 5
+@SPRITE D2_Cut_Wood_1 D2_Cut_Wood_1 4.5 5
+@SPRITE D2_Cut_Wood_1 D2_Cut_Wood_1 5.25 5.25
+@SPRITE D2_Big_Wood_Cart_Full_2 D2_Big_Wood_Cart_Full_2 6.5 5.5
+@SPRITE D2_Tire_1 D2_Tire_1 5 8
+@SPRITE D2_Rope_1 D2_Rope_1 7.25 7.5
+@SPRITE D2_Blue_Brown_Wood_Storage D2_Blue_Brown_Wood_Storage 9.5 6.25
+@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 13 5
+@SPRITE D2_Pier_Crates_1 D2_Pier_Crates_1 13.5 6.25
+@SPRITE D2_Pier_Props_2 D2_Pier_Props_2 12.5 8.25
+@SPRITE D2_Street_Food_Cart_1 D2_Street_Food_Cart_1 15.5 6.25
+@SPRITE D2_Fish_Crate_1 D2_Fish_Crate_1 15.25 5
+@SPRITE D2_Fish_Crate_2 D2_Fish_Crate_2 17 5
+@SPRITE D2_Street_Food_Cart_3 D2_Street_Food_Cart_3 19.75 5.5
+@SPRITE D2_Fish_Crate_3 D2_Fish_Crate_3 19.5 4.25
+@SPRITE D2_Fish_Crate_6 D2_Fish_Crate_6 21.25 4.25
+@SPRITE D2_Fish_Bucket_1 D2_Fish_Bucket_1 18.5 7.75
+@SPRITE D2_Fruit_Flowers_Cart_2 D2_Fruit_Flowers_Cart_2 23.75 5
+@SPRITE D2_Benched_Table_2 D2_Benched_Table_2 27 6
+@SPRITE D2_Drinking_Fountain_1 D2_Drinking_Fountain_1 29.25 4.75
+@SPRITE D2_Hot_Dog_Cart_1 D2_Hot_Dog_Cart_1 32 4.25
+@SPRITE D2_Umbrella_1 D2_Umbrella_1 39.25 5.25
+@SPRITE D2_Street_Food_Chair_1 D2_Street_Food_Chair_1 39.25 5.25
+@SPRITE D2_Street_Food_Chair_1 D2_Street_Food_Chair_1 41.25 5.25
+@SPRITE D2_Umbrella_3 D2_Umbrella_3 42.75 4
+@SPRITE D2_Street_Food_Chair_1 D2_Street_Food_Chair_1 42.75 4
+@SPRITE D2_Street_Food_Chair_1 D2_Street_Food_Chair_1 44.75 4
+@SPRITE D2_Shrub_11 D2_Shrub_11 39.5 7.75
+@SPRITE D2_Street_Food_Cart_5 D2_Street_Food_Cart_5 47 6
+@SPRITE D2_Fish_Crate_5 D2_Fish_Crate_5 46.75 4.75
+@SPRITE D2_Fish_Crate_8 D2_Fish_Crate_8 48.5 4.75
+@SPRITE D2_Bench_3 D2_Bench_3 51.5 4.5
+@SPRITE D2_Shrub_11 D2_Shrub_11 52.75 4.75
+@SPRITE D2_Bench_5 D2_Bench_5 56 4.5
+@SPRITE D2_Flower_Bush_6 D2_Flower_Bush_6 52.75 7.75
+@SPRITE D2_Street_Lamp_2 D2_Street_Lamp_2 58 6.5
+@SPRITE D2_Dumpster_4 D2_Dumpster_4 61 5
+@SPRITE D2_Tree_50 D2_Tree_50 0.25 1
+@SPRITE D2_Tree_52 D2_Tree_52 7.5 1.25
+@SPRITE D2_Tree_51 D2_Tree_51 15 0.75
+@SPRITE D2_Tree_50 D2_Tree_50 22.5 1.25
+@SPRITE D2_Tree_52 D2_Tree_52 31 1
+@SPRITE D2_Tree_51 D2_Tree_51 37.5 1.5
+@SPRITE D2_Tree_50 D2_Tree_50 46 1
+@SPRITE D2_Tree_52 D2_Tree_52 52 1.25
+@SPRITE D2_Tree_51 D2_Tree_51 59.5 0.75
+@SPRITE D2_Shrub_11 D2_Shrub_11 4.5 1.5
+@SPRITE D2_Shrub_10 D2_Shrub_10 12 1.25
+@SPRITE D2_Shrub_10 D2_Shrub_10 12.75 1.5
+@SPRITE D2_Shrub_11 D2_Shrub_11 27.5 1.25
+@SPRITE D2_Shrub_10 D2_Shrub_10 43 1.5
+@SPRITE D2_Shrub_11 D2_Shrub_11 56 1.25
+@SPRITE D2_Flower_Bush_1 D2_Flower_Bush_1 19.5 2.5
+@SPRITE D2_Flower_Bush_6 D2_Flower_Bush_6 34.5 2.75
+@SPRITE D2_Flower_Bush_1 D2_Flower_Bush_1 49.5 2.5
+@SPRITE D2_Container_2 D2_Container_2 45.5 18.5
+@SPRITE D2_Barrel_3 D2_Barrel_3 49.5 18.75
+@SPRITE D2_Stacked_Material_2 D2_Stacked_Material_2 51.5 17.75
+@SPRITE D2_Container_4 D2_Container_4 55.5 18.75
+@SPRITE D2_Stacked_Material_3 D2_Stacked_Material_3 60.5 17.5
+@SPRITE D2_Scissor_Lifter_2 D2_Scissor_Lifter_2 59 14.25
+@SPRITE D2_Pier_Crates_1 D2_Pier_Crates_1 48.5 14.5
+@SPRITE D2_Pier_Crates_2 D2_Pier_Crates_2 49.5 14.25
+@SPRITE D2_Tool_Box_1 D2_Tool_Box_1 53 14.5
+@SPRITE D2_Pier_Barrel_1 D2_Pier_Barrel_1 56.5 14.25
+
+@MARKER Simo 33 18
+@MARKER Gino_Door 7 29
+@MARKER Fisherman 8 16
+@MARKER Exit_ToDistrict3 62 23
+@ZONE Drawbridge 15 21 16 5
+
+GRID
+################################################################
+_________________xxxxxxxxxxxx___xxxxx___________________________
+_________________xxxxxxxxxxxx___xxxxx_______xxxxx_______xxxx____
+_________________xxxxxxxxxxxx_xxxx__________xxxxx_______xxxx____
+________x________xxxxxxxxxxxx_xxxx_______xxx_________________xxx
+________x________xxxxxxxxxxxx___________________________________
+___x_____________xxxxxxxxxxxxxxxxx______________________________
+_________________xxxxxxxxxxxxxxxxxxx_xxxxx____________x___xxxxxx
+_____________x___xxxxxxxxxxxx________xxxxx________________xxxxxx
+______x__________xxxxxxxxxxxx___________________________________
+__xxx____xxx_____xxxxxxxxxxxx________________xxxxx______________
+_____________x___xxxxxxxxxxxx_____________________xx____xxx__xxx
+_________________xxxxxxxxxxxx___________________________________
+__x__________x___xxxxxxxxxxxx___________________________________
+_________________xxxxxxxxxxxx___________________________________
+_________xxxx____xxxxxxxxxxxx___________________________________
+_xxx__xx_xxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
+_________________xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx__xxxx
+_________________xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx__xxxx
+___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx__xxxx
+___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
+___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx__xxxx
+___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx__xxxx
+___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx__xxxx
+___xxxxxxxxxx_x__xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
+_x_xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
+___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
+___xxxxxxxxxx____xxxxxxxxxxxxxxxxxxxx___xxxxxxxx___xxxxxxx______
+__x_______xxxx___xxxxxxxxxxxxxxx_xx________xxxxx___xxxxx________
+_______________xxxxxxxxxxxxxxxxx___xxx_____xxxxx________________
+____xxxx_________xxxxxxxxxxxxxxx__x__________________xxx________
+__x_________x____xxxxxxxxxxxx_____xxx_____xxx__________xxxxxxx__
+________________________________________________________________
+===============________________=================================
+---------------________________---------------------------------
+===============________________=================================
+_______________xxxxxxxxxxxxxxxx_________________________________
+__x______xxx_____xxxxxxxxxxxx__________________________xxxxx____
+____________xxxxxxxxxxxxxxxxx_____xxxx_x_xxxxxxxxxxx___xxxxx____
+_xx_xxx____xxxx_xxxxxxxxxxxxx_____xxxxxxxxxxxxxxxx_xxx__________
+___xx__xxx_xxxxxxxxxxxxxxxxxx____________xxx________________xxxx
+___________xxxxxxxxxxxxxxxxxxxxxxx______________________________
+__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_______xxx______________xxx__
+_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
+__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
+__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
+__xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx__
+________________________________________________________________
+________________________________________________________________
+_______________________________________xxxx_____________________
+_________xxxx___________________________________________________
+_xxx_____xxxxxxxxxx________xx__________________xxx_________x____
+_xxxxxxxx____x_____xxxxxxxx__xxxxxxxxxx_x___________xxxx_____xxx
+________________________________xxxxxxx_____x______xx___x_______
+________________________________________________________________
+________________________________________________________________
+__x______x_______x______x________x_____x________x_____x______x__
+################################################################

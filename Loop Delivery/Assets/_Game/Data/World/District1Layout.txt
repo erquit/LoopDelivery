@@ -30,7 +30,7 @@
 @SPRITE TownDressing_16x16 Trashbin_Street 38 21
 @SPRITE TownDressing_16x16 Phone_Booth 23.75 5
 @SPRITE TownDressing_16x16 Mailbox_Red 43.6 6
-@SPRITE TownDressing_16x16 Info_Sign 66 26
+@SPRITE TownDressing_16x16 Info_Sign 57.5 26
 @SPRITE TownDressing_16x16 Bench_Long 4 2
 @SPRITE TownDressing_16x16 Planter_White 2 41
 @SPRITE TownDressing_16x16 Planter_White 7 41
@@ -38,35 +38,17 @@
 @DECAL TownDressing_16x16 Manhole 45 12
 @DECAL TownDressing_16x16 Manhole 10 32
 @DECAL TownDressing_16x16 Manhole 35 4
-@DECAL TownDressing_16x16 Flowers_B 66 3
-@DECAL TownDressing_16x16 Flowers_C 66 5
-@DECAL TownDressing_16x16 Grass_Tuft_A 49 6
-@DECAL TownDressing_16x16 Grass_Tuft_B 69 7
-@DECAL TownDressing_16x16 Grass_Tuft_A 66 13
-@DECAL TownDressing_16x16 Grass_Tuft_A 55 15
-@DECAL TownDressing_16x16 Grass_Tuft_A 49 17
-@DECAL TownDressing_16x16 Grass_Tuft_B 53 17
-@DECAL TownDressing_16x16 Grass_Tuft_A 67 18
-@DECAL TownDressing_16x16 Grass_Tuft_A 68 18
-@DECAL TownDressing_16x16 Grass_Tuft_A 49 19
-@DECAL TownDressing_16x16 Grass_Tuft_B 66 19
-@DECAL TownDressing_16x16 Grass_Tuft_B 69 19
-@DECAL TownDressing_16x16 Grass_Tuft_B 51 20
-@DECAL TownDressing_16x16 Grass_Tuft_B 67 26
-@DECAL TownDressing_16x16 Grass_Tuft_B 68 26
-@DECAL TownDressing_16x16 Flowers_A 69 28
-@DECAL TownDressing_16x16 Grass_Tuft_A 69 29
-@DECAL TownDressing_16x16 Grass_Tuft_B 66 39
 @DECAL TownDressing_16x16 Flowers_B 1 47
 @DECAL TownDressing_16x16 Grass_Tuft_A 4 55
 @DECAL TownDressing_16x16 Flowers_C 6 55
 @DECAL TownDressing_16x16 Grass_Tuft_B 8 55
-@DECAL TownDressing_16x16 Flowers_A 67 55
 
 # Fountain Square (Sprites/Props/FountainSquare, made from the LimeZu Modern Exteriors pack)
 @DECAL FS_Ground FS_Ground 13 25
 @DECAL FS_Crosswalk FS_Crosswalk 25 22
 @DECAL FS_Crosswalk FS_Crosswalk 41 22
+@DECAL FS_EastPark_North FS_EastPark_North 58 26
+@DECAL FS_EastPark_South FS_EastPark_South 48 1
 # trees behind the shops (not in the concept picture, which stops at the rooftops)
 @SPRITE FS_Villa_Tree_4 FS_Villa_Tree_4 13 46.5
 @SPRITE FS_City_Tree_11 FS_City_Tree_11 19.5 45.5
@@ -159,9 +141,8 @@
 @SPRITE FS_Garden_Bush_Potted_9 FS_Garden_Bush_Potted_9 17 5
 @SPRITE FS_City_Street_Lamp_1 FS_City_Street_Lamp_1 8 30
 @SPRITE FS_City_Tree_12 FS_City_Tree_12 1 3
-# edge trees (south-east lawn and east bank)
+# edge trees (south-east lawn and the east park where the canal used to run; the canal is in District 2 now)
 @SPRITE FS_Villa_Tree_4 FS_Villa_Tree_4 48.25 15.5
-@SPRITE FS_Villa_Tree_3 FS_Villa_Tree_3 52.25 17.75
 @SPRITE FS_City_Tree_11 FS_City_Tree_11 48.25 11
 @SPRITE FS_City_Tree_7 FS_City_Tree_7 51.5 12.5
 @SPRITE FS_City_Tree_12 FS_City_Tree_12 48 6.5
@@ -171,15 +152,30 @@
 @SPRITE FS_City_Tree_7 FS_City_Tree_7 67.5 9.5
 @SPRITE FS_City_Tree_11 FS_City_Tree_11 66 12.5
 @SPRITE FS_Villa_Tree_3 FS_Villa_Tree_3 65.75 15.75
-@SPRITE FS_City_Tree_7 FS_City_Tree_7 68 26.5
-@SPRITE FS_Villa_Tree_3 FS_Villa_Tree_3 65.5 29.5
-@SPRITE FS_City_Tree_11 FS_City_Tree_11 67 34
-@SPRITE FS_City_Tree_12 FS_City_Tree_12 65.75 37.5
 @SPRITE FS_Villa_Tree_3 FS_Villa_Tree_3 65.5 41.5
 @SPRITE FS_City_Tree_7 FS_City_Tree_7 68 45
 @SPRITE FS_City_Tree_11 FS_City_Tree_11 66 48
 @SPRITE FS_Villa_Tree_3 FS_Villa_Tree_3 65.5 51.5
 @SPRITE FS_City_Tree_7 FS_City_Tree_7 68.25 54
+@SPRITE FS_Villa_Tree_3 FS_Villa_Tree_3 58 43
+@SPRITE FS_Villa_Tree_4 FS_Villa_Tree_4 61 46.5
+@SPRITE FS_City_Tree_11 FS_City_Tree_11 58.5 50.5
+@SPRITE FS_Villa_Tree_3 FS_Villa_Tree_3 60.5 53
+@SPRITE FS_City_Tree_11 FS_City_Tree_11 57.5 4.5
+@SPRITE FS_Villa_Tree_4 FS_Villa_Tree_4 61.25 1.5
+# canal-side house on the old canal plot, and a small playground south of the road
+@SPRITE FS_House_Villa_2 FS_House_Villa_2 59 27
+@SPRITE FS_City_Flower_Bush_4 FS_City_Flower_Bush_4 59.5 26.25
+@SPRITE FS_City_Flower_Bush_4 FS_City_Flower_Bush_4 65 26.25
+@SPRITE FS_Villa_Potted_Flowers_5 FS_Villa_Potted_Flowers_5 68.25 27
+@SPRITE FS_Villa_Yard_Toy_Sand_Box_1 FS_Villa_Yard_Toy_Sand_Box_1 54.5 15
+@SPRITE FS_Villa_Yard_Toy_Trampoline_1 FS_Villa_Yard_Toy_Trampoline_1 60 13
+@SPRITE FS_Villa_Yard_Toy_Rocking_1 FS_Villa_Yard_Toy_Rocking_1 55 11
+@SPRITE FS_Villa_Picnic_1 FS_Villa_Picnic_1 59.5 8.5
+@SPRITE FS_Villa_Lemonade_Stand_1 FS_Villa_Lemonade_Stand_1 62.5 18
+@SPRITE FS_City_Bench_2 FS_City_Bench_2 55 18.5
+@SPRITE FS_City_Street_Lamp_2 FS_City_Street_Lamp_2 58.5 18.5
+
 @MARKER Player 33 12
 @MARKER Boss 25 13
 @MARKER Locker0000 38 5
@@ -188,75 +184,66 @@
 @MARKER TheBookshop 44 39
 @MARKER TownHall 37 38
 @MARKER House 5 25
-@MARKER Simo 56 24
-@MARKER Keypad_Drawbridge 57 26
-@MARKER Keypad_District3Shortcut 13 49
-@MARKER Gate_District3Shortcut 11 50
-@MARKER Roadworks 11 46
-@MARKER Exit_ToDistrict2 69 23
-@MARKER Exit_ToDistrict3 1 23
-@MARKER Exit_ToDistrict3_Shortcut 11 56
 @MARKER Nico 31 29
 @MARKER Teo's kiosk 17 32
 @MARKER Ada's kiosk 52 32
-@ZONE Drawbridge 58 21 8 4
 
 GRID
 #######################################################################
-#........_=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#........_=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm...x#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm..x.#
-#.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm.x..#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm....#
-#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxmmwwwwmm...x#
-#.xxxxxx._=|=PPPPPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPPPPP_mmwwwwmm....#
-#_________=|=PPxPPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPPxPP_mmwwwwmm....#
-#_________=|=PPPPPPPxPxxxxxxxxxxxxxxxxxxxxxxxxxxPxPPPPPPP_mmwwwwmm....#
-#_xx___xx_=|=PPxxPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPxxPP_mmwwwwmm..x.#
-#_________=|=PPPPPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPPPPP_mmwwwwmm....#
-#_________=|=PPPPxPPPPPxPPxPPxxxxxxxxxxxxxPPPPPPxPPPPxPPP_mmwwwwmm....#
-#_________=|=PPPPPPPPxPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_mmwwwwmm....#
-#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_mmwwwwmm.x..#
-#__xxxxx__=|=xPPPPPPPPPxxxPPPPPPPPPPPPPPPPPPxxxPPPPPPPPxP_mmwwwwmm....#
-#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_mmwwwwmm....#
-#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_mmwwwwmm..x.#
-#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_mmwwwwmm....#
-#__xxxxx__=|=PPPPPPPPPxPPPPPPPPPPxxxxPPPPPPPPPxPPPPPPPPPP_mmwwwwmm....#
-#__xxxxx__=|=PxPPPPxPxPPPPxxxPPPPxxxxPPPPxxxPPPPxPPPPPPxP_mmwwwwmm....#
-#__xxxxx_x=|=PxPPPPPPPPPPPPPPPPPPxxxxPPPPPPPPPPPPPPPPPPxP_mmwwwwmm....#
-#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_mmwwwwmm..x.#
-#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPxxxPPPPPPPPP_mmwwwwmm....#
-#__xxxxx__=|=xxxxxxxxxxxPPPPPPPPPPPPPPPPPPPPxxxxxxxxxxxxx_mmwwwwmm....#
-#__xxxxx__=|=xxxxxxxxxxxPPPPPxPPPPPPPPPPxPPPxxxxxxxxxxxxx_mmwwwwmm...x#
-#___PPP_x_=|=xxxxxxxxxxxPPPPPPxPPPPPPPPxPPPPxxxxxxxxxxxxx_bbBBBBbb____#
-#==========|==============================================bbBBBBbb====#
-#----------+----------------------------------v-----------bbBBBBbb----#
-#==========|==================================|===========bbBBBBbb====#
-#_________=|=___________PPPxPPPPPPPPPPxPPPP__=|=__________bbBBBBbb____#
-#........_=|=_........__PPPPPPPPPPPPPPPPPPP__=|=_.........bbBBBBbb....#
-#........_=|=_xxxxxxxxx_PPPPPPPPPPPPPPPPPPP__=|=_.........mmwwwwmm....#
-#.x.xxxx._=|=_xxxxxxxxx_xxxPPPPPPPPPPPPxxxP__=|=_.........mmwwwwmm....#
-#_________=|=_xxxxxxxxx_PPxPxxxxxxxxxxPxPPP__=|=_.....x..mmmwwwwmm....#
-#_________=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_........mmmwwwwmm....#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_..x....mmmmwwwwmm..x.#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_.......mmmmwwwwmm....#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_......mmmmmwwwwmm....#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_...x..mmmmmwwwwmm.x..#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_x....mmmmmmwwwwmm....#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_.....mmmmmmwwwwmm....#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_....mmmmmmmwwwwmm..x.#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_..x.mmmmmmmwwwwmm....#
-#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_...mmmmmmmmwwwwmm....#
-#_xxxxxx__=|=_........_______________________=|=_x..mmmmmmmmwwwwmm....#
-#___PPPPPP=|=____xx___x_xx___________________=|=_..mmmmmmmmmwwwwmm..x.#
-#___PPPPPP=|==================================|=_..mmmmmmmmmwwwwmm....#
-#_x_______=L----------------------------------J=_..mmmmmmmmmwwwwmm....#
-#___xx____======================================_..mmmmmmmmmwwwwmm....#
-#________________________________________________..mmmmmmmmmwwwwmm.x..#
+#........_=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............
+#........_=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........x.
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.....x.......
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............
+#.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..........x..
+#.xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx..x..........
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.........x...
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.............
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx......x......
+#.xxxxxx._=|=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx...........x.
+#.xxxxxx._=|=PPPPPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPPPPP_.............
+#_________=|=PPxPPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPPxPP_..x..........
+#_________=|=PPPPPPPxPxxxxxxxxxxxxxxxxxxxxxxxxxxPxPPPPPPP_.............
+#_xx___xx_=|=PPxxPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPxxPP_..........x..
+#_________=|=PPPPPPPPPxxxxxxxxxxxxxxxxxxxxxxxxxxPPPPPPPPP_.............
+#_________=|=PPPPxPPPPPxPPxPPxxxxxxxxxxxxxPPPPPPxPPPPxPPP_.xxxxxxxxx...
+#_________=|=PPPPPPPPxPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_.xxxxxxxxx...
+#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_.xxxxxxxxx...
+#__xxxxx__=|=xPPPPPPPPPxxxPPPPPPPPPPPPPPPPPPxxxPPPPPPPPxP_.xxxxxxxxx...
+#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_.xxxxxxxxx...
+#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_.xxxxxxxxxx..
+#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_.xxxxxxxxx...
+#__xxxxx__=|=PPPPPPPPPxPPPPPPPPPPxxxxPPPPPPPPPxPPPPPPPPPP_.xxxxxxxxx...
+#__xxxxx__=|=PxPPPPxPxPPPPxxxPPPPxxxxPPPPxxxPPPPxPPPPPPxP_.xxxxxxxxx...
+#__xxxxx_x=|=PxPPPPPPPPPPPPPPPPPPxxxxPPPPPPPPPPPPPPPPPPxP_.xxxxxxxxx...
+#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP_.xxxxxxxxxx..
+#__xxxxx__=|=PPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPxxxPPPPPPPPP_.xxxxxxxxx...
+#__xxxxx__=|=xxxxxxxxxxxPPPPPPPPPPPPPPPPPPPPxxxxxxxxxxxxx_.xxxxxxxxx...
+#__xxxxx__=|=xxxxxxxxxxxPPPPPxPPPPPPPPPPxPPPxxxxxxxxxxxxx_...........x.
+#___PPP_x_=|=xxxxxxxxxxxPPPPPPxPPPPPPPPxPPPPxxxxxxxxxxxxx______________
+#==========|===========================================================
+#----------+----------------------------------v------------------------
+#==========|==================================|========================
+#_________=|=___________PPPxPPPPPPPPPPxPPPP__=|=_______________________
+#........_=|=_........__PPPPPPPPPPPPPPPPPPP__=|=_......................
+#........_=|=_xxxxxxxxx_PPPPPPPPPPPPPPPPPPP__=|=_......................
+#.x.xxxx._=|=_xxxxxxxxx_xxxPPPPPPPPPPPPxxxP__=|=_......xxx.x...xx......
+#_________=|=_xxxxxxxxx_PPxPxxxxxxxxxxPxPPP__=|=_.....x................
+#_________=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_..............x.......
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_..x..xxxx..........x..
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_...........x..........
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_............xx........
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_...x..............x...
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_x.....xxx.............
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_......................
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_.............x.....x..
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_..x........xx.........
+#_xxxxxx__=|=_xxxxxxxxx_____xxxxxxxxxx_______=|=_......................
+#_xxxxxx__=|=_........_______________________=|=_x.....................
+#___PPPPPP=|=____xx___x_xx___________________=|=_...................x..
+#___PPPPPP=|==================================|=_..........x...........
+#_x_______=L----------------------------------J=_......................
+#___xx____======================================_......................
+#________________________________________________...............x..x...
 #######################################################################
