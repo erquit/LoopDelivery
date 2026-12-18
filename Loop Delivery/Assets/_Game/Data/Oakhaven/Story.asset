@@ -1,0 +1,448 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c66285a32092464cb1f5dee858c5f44, type: 3}
+  m_Name: Story
+  m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.TownStory
+  courier: {fileID: 11400000, guid: b3ffdd6cbcf109e4894f00c41492200b, type: 2}
+  shipments:
+  - item: 0
+    target: Rosa
+    recipient: Rosa
+    parcel: {fileID: 11400000, guid: 75b16c32296f6884fb27ae21eac8d6c9, type: 2}
+  - item: 1
+    target: Ivo
+    recipient: Ivo
+    parcel: {fileID: 11400000, guid: 51d9a9acda2dfcf4b80c89b670d4b49e, type: 2}
+  - item: 2
+    target: Marta
+    recipient: Marta
+    parcel: {fileID: 11400000, guid: d2c66018604e46e47b89c91ac6a0661b, type: 2}
+  - item: 3
+    target: Nico
+    recipient: Nico
+    parcel: {fileID: 11400000, guid: 3f2702bf68acce74ab2aeb847c9b7afb, type: 2}
+  - item: 4
+    target: Gino
+    recipient: Gino
+    parcel: {fileID: 11400000, guid: e006fda194748b44ba214f5c4c39a126, type: 2}
+  - item: 5
+    target: Arthur
+    recipient: Arthur Finch
+    parcel: {fileID: 11400000, guid: c557c81e168b7274d8d3755568b1e5ee, type: 2}
+  memories:
+  - id: 0
+    icon: Mystery
+    target: Parcel
+    entry: {fileID: 11400000, guid: 7946d21c968b8c54597eee2f959dba14, type: 2}
+  - id: 1
+    icon: Valve
+    target: Rosa
+    entry: {fileID: 11400000, guid: 785585b3912ee7c48a7887aa54ad99b4, type: 2}
+  - id: 2
+    icon: Clock
+    target: Rosa
+    entry: {fileID: 11400000, guid: e2a3abdf99724e0499d464693636698b, type: 2}
+  - id: 3
+    icon: Roll
+    target: Rosa
+    entry: {fileID: 11400000, guid: 1e530cdb985db9542bf9231107385e98, type: 2}
+  - id: 4
+    icon: Maps
+    target: Ivo
+    entry: {fileID: 11400000, guid: acf252564c3fbc445ae3029a9416442a, type: 2}
+  - id: 5
+    icon: Board
+    target: Board
+    entry: {fileID: 11400000, guid: 05955f2d830d7d247a2e5f1fcd05ea2b, type: 2}
+  - id: 6
+    icon: Gelato
+    target: DocksRoad
+    entry: {fileID: 11400000, guid: 64b6794c482d9184cabd7e1ff7e00031, type: 2}
+  - id: 7
+    icon: Clock
+    target: Bridge
+    entry: {fileID: 11400000, guid: 833feb4b5f83a2c44b612bb54560f186, type: 2}
+  - id: 8
+    icon: Seeds
+    target: Vera
+    entry: {fileID: 11400000, guid: d75ca84b2d701344e9d0631f5ab1bcf4, type: 2}
+  - id: 9
+    icon: Photo
+    target: Simo
+    entry: {fileID: 11400000, guid: 00d39742b724ccb429fa94fc144d953d, type: 2}
+  - id: 10
+    icon: Sun
+    target: MeridianDoor
+    entry: {fileID: 11400000, guid: db5fe8627525ded4b96ec4e919111458, type: 2}
+  - id: 11
+    icon: Bike
+    target: Bike
+    entry: {fileID: 11400000, guid: c6ab075c2e34eba4cbb5ad3223dea7c5, type: 2}
+  - id: 12
+    icon: Sun
+    target: Ledger
+    entry: {fileID: 11400000, guid: 9c8cb2a3bb3d69444ab54ee84d830b8b, type: 2}
+  - id: 13
+    icon: Mystery
+    target: Parcel
+    entry: {fileID: 11400000, guid: 6a2897b1914d799409ef717cffe09012, type: 2}
+  - id: 14
+    icon: Keypad
+    target: Gate
+    entry: {fileID: 11400000, guid: 1d91559db2eb6744395f45faf7d8b148, type: 2}
+  - id: 15
+    icon: Clock
+    target: TowerDoor
+    entry: {fileID: 11400000, guid: 1ff77048d4cf6684596139658c57ae06, type: 2}
+  conversations:
+  - key: opening
+    dialogue: {fileID: 11400000, guid: 6af5bdbc321443342949619c5122de57, type: 2}
+  - key: wake.first
+    dialogue: {fileID: 11400000, guid: f5ff53f429a940c4fb1877d2178810b1, type: 2}
+  - key: briefing
+    dialogue: {fileID: 11400000, guid: f661eef5aa072b44c8d820b228d6bae0, type: 2}
+  - key: parcel.look
+    dialogue: {fileID: 11400000, guid: dbf16a66cc58cf54f8ca3553df7f0496, type: 2}
+  - key: board.unknown
+    dialogue: {fileID: 11400000, guid: cb7e6d5acc742ae4bb7b7e48c5abeb91, type: 2}
+  - key: board.borrow
+    dialogue: {fileID: 11400000, guid: 882a55eb939b7cf4ca322dd15e7bee89, type: 2}
+  - key: office.done
+    dialogue: {fileID: 11400000, guid: 6f29e4f83263ced4795276aa9091e4c5, type: 2}
+  - key: rosa.early
+    dialogue: {fileID: 11400000, guid: 04f0576ecf1eb7b4da62694df9f4350c, type: 2}
+  - key: rosa.late
+    dialogue: {fileID: 11400000, guid: 4332c9922ebb1cb4f9539b5ee5532a5a, type: 2}
+  - key: rosa.roll
+    dialogue: {fileID: 11400000, guid: 1b44d502580c49143bde5241b787af9b, type: 2}
+  - key: ivo
+    dialogue: {fileID: 11400000, guid: 2e80ced4d4212434abc50cf61ecc77c8, type: 2}
+  - key: marta
+    dialogue: {fileID: 11400000, guid: 981a0a2e2bea02c4db829c55979ed0a4, type: 2}
+  - key: marta.again
+    dialogue: {fileID: 11400000, guid: 062f48f7d33d5494ca1b54fad9cd7af7, type: 2}
+  - key: nico.intro
+    dialogue: {fileID: 11400000, guid: 39ad3d95328211a488b6331262011d7a, type: 2}
+  - key: wake.loop
+    dialogue: {fileID: 11400000, guid: 1e4fab7cc6365cb42828f16b0994d30f, type: 2}
+  - key: wake.fire
+    dialogue: {fileID: 11400000, guid: fa78e7145cdc7d14e9fe8ceeb20e7150, type: 2}
+  - key: wake.roll
+    dialogue: {fileID: 11400000, guid: bb9520a4191a47f4194e2d69f7defdad, type: 2}
+  - key: wake.docks
+    dialogue: {fileID: 11400000, guid: 7930caa88990d1e43a13fa7762f60a0e, type: 2}
+  - key: wake.vera
+    dialogue: {fileID: 11400000, guid: a67cf6a4f3253f84096dc35ae6041c9a, type: 2}
+  - key: wake.tower
+    dialogue: {fileID: 11400000, guid: 3f015f023a239184395c556be3f2dfe7, type: 2}
+  - key: office.again
+    dialogue: {fileID: 11400000, guid: ffb9fab3354435f4799d69aa7927a7d1, type: 2}
+  - key: parcel.again
+    dialogue: {fileID: 11400000, guid: 7f2844264670f20468a0e6ab6210262d, type: 2}
+  - key: parcel.claim
+    dialogue: {fileID: 11400000, guid: d48c8545ba2e1504a906d4d6484c8cbf, type: 2}
+  - key: parcel.held
+    dialogue: {fileID: 11400000, guid: fafef1acabb90734f803e2203deb0f9e, type: 2}
+  - key: board.hint
+    dialogue: {fileID: 11400000, guid: 4afda1686350e0644bc48ed65fb0b82e, type: 2}
+  - key: board.held
+    dialogue: {fileID: 11400000, guid: 3cc4b15325b76374aa3ddf2cdaf6a50a, type: 2}
+  - key: board.returned
+    dialogue: {fileID: 11400000, guid: dfd80afef876a5f4387f59cb3baa7b49, type: 2}
+  - key: bike.locked
+    dialogue: {fileID: 11400000, guid: a4a01ad42f275e94eaeb7a0f6804f6a2, type: 2}
+  - key: bike.hint
+    dialogue: {fileID: 11400000, guid: 022df5a62d92fe145aed32507b5cdd09, type: 2}
+  - key: bike.unlock
+    dialogue: {fileID: 11400000, guid: ae80f13d370e6cb45b8a2f3b661a7abb, type: 2}
+  - key: bike.taken
+    dialogue: {fileID: 11400000, guid: 803072ea00f89dd41a0f24be8267ac16, type: 2}
+  - key: rosa.safe
+    dialogue: {fileID: 11400000, guid: 0ec4dbef9ff3327468c30dc9bdebda4a, type: 2}
+  - key: rosa.after
+    dialogue: {fileID: 11400000, guid: 3c6eb3527b0b3a049978db1b078e6da7, type: 2}
+  - key: rosa.offer
+    dialogue: {fileID: 11400000, guid: 826a7e3f69b3b9a4dbf3ad2536714a49, type: 2}
+  - key: rosa.ate
+    dialogue: {fileID: 11400000, guid: 835fe83a37b136a4a9d160661d36ad8a, type: 2}
+  - key: ivo.again
+    dialogue: {fileID: 11400000, guid: 181eb3efa052fa94290805ffd9fc06d3, type: 2}
+  - key: ivo.nico
+    dialogue: {fileID: 11400000, guid: 54203b0cc365d9343bc8ab4b2b0cfe4e, type: 2}
+  - key: nico.bearings
+    dialogue: {fileID: 11400000, guid: ce296f70a09bf8f40bbaa032687ff15c, type: 2}
+  - key: nico.again
+    dialogue: {fileID: 11400000, guid: 0f5377188ac220b4c95c1d9603fb0368, type: 2}
+  - key: nico.return
+    dialogue: {fileID: 11400000, guid: c2f57a0241ce9ca49b8eabe81e800523, type: 2}
+  - key: nico.fixed
+    dialogue: {fileID: 11400000, guid: 947188240f12f8f428bde6cc97c2a5b4, type: 2}
+  - key: nico.offer
+    dialogue: {fileID: 11400000, guid: 4ef29b73689972d4485ca4d0f3cbfa8f, type: 2}
+  - key: nico.signed
+    dialogue: {fileID: 11400000, guid: c00dbe3d777e2774a98e071550e08a4b, type: 2}
+  - key: nico.sent
+    dialogue: {fileID: 11400000, guid: f9334fe301e28f64bb479cb9baaef073, type: 2}
+  - key: teo.busy
+    dialogue: {fileID: 11400000, guid: 42ecf24775326cf4e9a9a01ab7a748a3, type: 2}
+  - key: teo.later
+    dialogue: {fileID: 11400000, guid: dc2edcddd9888ba42b1ff1752df978a5, type: 2}
+  - key: teo.coffee
+    dialogue: {fileID: 11400000, guid: 1b064d5638fa76a4bbf32dbcb7f64a65, type: 2}
+  - key: teo.wait
+    dialogue: {fileID: 11400000, guid: 1e5a0a99da4650d4b885358c3781d081, type: 2}
+  - key: teo.finish
+    dialogue: {fileID: 11400000, guid: ed7bcf3acb8af504fa9698b2e401e244, type: 2}
+  - key: teo.thanks
+    dialogue: {fileID: 11400000, guid: d6b760295a4dfe8449a98764614d72a2, type: 2}
+  - key: ada.busy
+    dialogue: {fileID: 11400000, guid: f2a910a70d39e6d4ea8ba686f2698f94, type: 2}
+  - key: ada.later
+    dialogue: {fileID: 11400000, guid: 13b62f92047b51340b6fb65530ef4f35, type: 2}
+  - key: ada.gelato
+    dialogue: {fileID: 11400000, guid: e211eb624e4d2ac4494bd9f996e29246, type: 2}
+  - key: ada.wait
+    dialogue: {fileID: 11400000, guid: a293169b1397a4643a7b063c4d7aefd3, type: 2}
+  - key: ada.thanks
+    dialogue: {fileID: 11400000, guid: e5d5376274aea6f4cbce6041b81ac8dd, type: 2}
+  - key: fountain
+    dialogue: {fileID: 11400000, guid: c56f7b485f50722468432ee230b4d0c0, type: 2}
+  - key: fisherman
+    dialogue: {fileID: 11400000, guid: 74592ae9d7e27404bb45fb1fa8d3558c, type: 2}
+  - key: fisherman.again
+    dialogue: {fileID: 11400000, guid: 3379e05d4fa173941adc2bd44168f762, type: 2}
+  - key: bridge
+    dialogue: {fileID: 11400000, guid: 4db3b33498c30f444ab6212ed69b64ac, type: 2}
+  - key: bridge.closed
+    dialogue: {fileID: 11400000, guid: 8c0712f93920a0148ae6d67409becb2e, type: 2}
+  - key: gino.reel
+    dialogue: {fileID: 11400000, guid: 25d4a029a4e3ce44badb07e6832167fd, type: 2}
+  - key: gino.wait
+    dialogue: {fileID: 11400000, guid: 6e6a7172c5d6f2246bdc841959f34d13, type: 2}
+  - key: gino.photo
+    dialogue: {fileID: 11400000, guid: 92fbda5cbf9207c4dab7a94cc2e67f0f, type: 2}
+  - key: gino.again
+    dialogue: {fileID: 11400000, guid: 0b99d9499e20e984bb7819a91f150f86, type: 2}
+  - key: photo
+    dialogue: {fileID: 11400000, guid: b32ffc133fa45ae4e9da7b8c9efc9faa, type: 2}
+  - key: photo.old
+    dialogue: {fileID: 11400000, guid: 3a1ab423c47fbd84787abab81e155353, type: 2}
+  - key: thermos
+    dialogue: {fileID: 11400000, guid: a52073bd93f478840b7c3e67b76b223b, type: 2}
+  - key: simo.greet
+    dialogue: {fileID: 11400000, guid: 580a9e30a39622e49a7e7e3dcad0c3d4, type: 2}
+  - key: simo.again
+    dialogue: {fileID: 11400000, guid: cee54723d0c95bc409387375ee3368cd, type: 2}
+  - key: simo.sign
+    dialogue: {fileID: 11400000, guid: 4c4a774e4c6e6364eb8d2aec3dfda027, type: 2}
+  - key: simo.signed
+    dialogue: {fileID: 11400000, guid: dcedef36ae7461b4bb372a9b59b2a158, type: 2}
+  - key: clipboard
+    dialogue: {fileID: 11400000, guid: 0cfa756344fc4f54a97bc5827e315417, type: 2}
+  - key: clipboard.again
+    dialogue: {fileID: 11400000, guid: 970c9562364eb8b42b62f4856a494ccd, type: 2}
+  - key: vera.swap
+    dialogue: {fileID: 11400000, guid: 32f1017abeacfb5409d809176f594aa8, type: 2}
+  - key: vera.wait
+    dialogue: {fileID: 11400000, guid: 35482a7120974664bb48991302fde81b, type: 2}
+  - key: vera.inside
+    dialogue: {fileID: 11400000, guid: 60b6a546ee2cf6c47a9ede35b132140e, type: 2}
+  - key: vera.ledger
+    dialogue: {fileID: 11400000, guid: 6c3aea9ebde45ce44bb0ca7221d1a781, type: 2}
+  - key: vera.again
+    dialogue: {fileID: 11400000, guid: 309e9f30c6288d64b8237f76ac1870b9, type: 2}
+  - key: elia.greet
+    dialogue: {fileID: 11400000, guid: 1ca60fdeb43bcfc4cb611fb57f097762, type: 2}
+  - key: elia.wait
+    dialogue: {fileID: 11400000, guid: b15ba67944701f947be918929ade43cf, type: 2}
+  - key: elia.swap
+    dialogue: {fileID: 11400000, guid: 5a1ac0f89544b4e44a2a2b97419f72ab, type: 2}
+  - key: elia.again
+    dialogue: {fileID: 11400000, guid: 957f2514cd4df314ea9361174bd2bb49, type: 2}
+  - key: marco.greet
+    dialogue: {fileID: 11400000, guid: 971b57c728353ac4d85b394110afefe5, type: 2}
+  - key: marco.wait
+    dialogue: {fileID: 11400000, guid: 9111d167bd0f1aa4f9098a7d6629db88, type: 2}
+  - key: marco.swap
+    dialogue: {fileID: 11400000, guid: 90e1b84aa50c5be449572ba91c1a06c3, type: 2}
+  - key: marco.again
+    dialogue: {fileID: 11400000, guid: 29f94414520480648aeca7ff99cf9c42, type: 2}
+  - key: gate.locked
+    dialogue: {fileID: 11400000, guid: 3b1d9d81d3f5a29438e3b1b780bec905, type: 2}
+  - key: gate.hint
+    dialogue: {fileID: 11400000, guid: 8d22e8759afff1644b689f18fdc84d77, type: 2}
+  - key: gate.open
+    dialogue: {fileID: 11400000, guid: cf4ecb63682309d4e879450da915d3a3, type: 2}
+  - key: tower.late
+    dialogue: {fileID: 11400000, guid: 0013665733258a54991c6bc68443cf2c, type: 2}
+  - key: tower.again
+    dialogue: {fileID: 11400000, guid: 6a6ecfeeafccb46499b5c5ec67e97af5, type: 2}
+  - key: tower.hours
+    dialogue: {fileID: 11400000, guid: 6ccc43e8be9b9df448e1cc6d779ab2c8, type: 2}
+  - key: arthur.wait
+    dialogue: {fileID: 11400000, guid: 063b23a58b4ac50498dbd5e5854a39a1, type: 2}
+  - key: arthur.hint
+    dialogue: {fileID: 11400000, guid: e408cc0f4904b62469f471b32c4ce7d8, type: 2}
+  - key: arthur.deliver
+    dialogue: {fileID: 11400000, guid: 53b5a1607ef9d8341844992856364aba, type: 2}
+  - key: arthur.spring
+    dialogue: {fileID: 11400000, guid: 95f4b9d1f7291ae4e9d37a4b12eaab89, type: 2}
+  - key: arthur.switch
+    dialogue: {fileID: 11400000, guid: 706c713666d19734f89d182afbd819ad, type: 2}
+  - key: console
+    dialogue: {fileID: 11400000, guid: b8f62d6343b7c234c8003b34f8a1b691, type: 2}
+  - key: wed.midnight
+    dialogue: {fileID: 11400000, guid: a33353e73107ba449a18ea8ba6c1a2e9, type: 2}
+  - key: wed.choice
+    dialogue: {fileID: 11400000, guid: 0c6d1525fd695554a8ae2970dcb7165f, type: 2}
+  - key: wed.predict
+    dialogue: {fileID: 11400000, guid: 4f6b9870fc5302546a048e3a9c2472c6, type: 2}
+  - key: wed.normal
+    dialogue: {fileID: 11400000, guid: 029ba5f7e30f2634e885892b9ff9023f, type: 2}
+  - key: wed.beppe
+    dialogue: {fileID: 11400000, guid: b23ac153ec8ba824a8453bae1ae9bb8f, type: 2}
+  - key: wed.beppe.again
+    dialogue: {fileID: 11400000, guid: b8ec6ed262891a049bd899b957dc6b61, type: 2}
+  - key: wed.rosa
+    dialogue: {fileID: 11400000, guid: da0e10afa0855f346a0529de16944b7e, type: 2}
+  - key: wed.rosa.again
+    dialogue: {fileID: 11400000, guid: 18ed03a2f2b27a643a490abb596a8678, type: 2}
+  - key: wed.ivo
+    dialogue: {fileID: 11400000, guid: 5481e3a716189384cbbe4a1229212989, type: 2}
+  - key: wed.ivo.again
+    dialogue: {fileID: 11400000, guid: 3174469844931cb4e8a88193866cfa20, type: 2}
+  - key: wed.marta
+    dialogue: {fileID: 11400000, guid: 94e7790b7b18669478cc3fb3280c95c5, type: 2}
+  - key: wed.marta.again
+    dialogue: {fileID: 11400000, guid: 801ae177a65d7d643a34d9e3fbd1b769, type: 2}
+  - key: wed.nico
+    dialogue: {fileID: 11400000, guid: 243c5c992ea3fd5498d9515ee009135f, type: 2}
+  - key: wed.nico.again
+    dialogue: {fileID: 11400000, guid: 2d7cdbdcedeba5c429f4589ef24e9870, type: 2}
+  - key: wed.teo
+    dialogue: {fileID: 11400000, guid: cfac04538d816a74e9c93171a5bab0d2, type: 2}
+  - key: wed.teo.again
+    dialogue: {fileID: 11400000, guid: 3956bd860fdbb6343b919b89ee5b39c1, type: 2}
+  - key: wed.ada
+    dialogue: {fileID: 11400000, guid: 85696bdb26fd4d7468f96ea08eb95e72, type: 2}
+  - key: wed.ada.again
+    dialogue: {fileID: 11400000, guid: 293a87a2e9c093e48b34283eaa30184f, type: 2}
+  - key: wed.twins
+    dialogue: {fileID: 11400000, guid: 2301e3fe35f9ca34d9837f7a2a6d374a, type: 2}
+  - key: wed.twins.again
+    dialogue: {fileID: 11400000, guid: 8aa9c6c242f845549b506514f9905804, type: 2}
+  - key: wed.gino
+    dialogue: {fileID: 11400000, guid: 65ca49c3e9df1cb44ac6e6d315ded3c9, type: 2}
+  - key: wed.gino.again
+    dialogue: {fileID: 11400000, guid: 522e83ae169612041b599ba7afbe0a58, type: 2}
+  - key: wed.simo
+    dialogue: {fileID: 11400000, guid: 32754b7b536fb9442b6457aae85c803d, type: 2}
+  - key: wed.simo.again
+    dialogue: {fileID: 11400000, guid: afab52f46ab05c84fa3c85637b92c839, type: 2}
+  - key: wed.brothers
+    dialogue: {fileID: 11400000, guid: ac6bc1de66f0f184f891ae3adca24f33, type: 2}
+  - key: wed.brothers.again
+    dialogue: {fileID: 11400000, guid: baef514dd9228784ea6ab430d78caafa, type: 2}
+  - key: wed.fisherman
+    dialogue: {fileID: 11400000, guid: 7c1aeff483c392f46972a0dc57644686, type: 2}
+  - key: wed.fisherman.again
+    dialogue: {fileID: 11400000, guid: 5f56ceeae86f4e84ebc4f622081fe674, type: 2}
+  - key: wed.vera
+    dialogue: {fileID: 11400000, guid: acaa9d2696c548d48bfdfd660c0f52ee, type: 2}
+  - key: wed.vera.again
+    dialogue: {fileID: 11400000, guid: c3652f2ac7a4d724b8bc52678d933ec5, type: 2}
+  - key: wed.elia
+    dialogue: {fileID: 11400000, guid: 8794ec1d7041c924cbdd1b37c4a3949f, type: 2}
+  - key: wed.elia.again
+    dialogue: {fileID: 11400000, guid: 50b6200abb023274b88b11a9bdeed41a, type: 2}
+  - key: wed.marco
+    dialogue: {fileID: 11400000, guid: 7d0ce85adfc7f9344bd5d84c2f3b1029, type: 2}
+  - key: wed.marco.again
+    dialogue: {fileID: 11400000, guid: 2a4e444afd4a2964397c011384e0c1ff, type: 2}
+  - key: wed.arthur
+    dialogue: {fileID: 11400000, guid: 2cc2a9d388cab6043b5a6ca5e6396786, type: 2}
+  - key: wed.arthur.again
+    dialogue: {fileID: 11400000, guid: 672c84b8d4ec79c46ac13aab211e0d43, type: 2}
+  - key: wed.fountain
+    dialogue: {fileID: 11400000, guid: 7739896e87c2ac54e9fc539a4fbdea9f, type: 2}
+  - key: wed.fountain.again
+    dialogue: {fileID: 11400000, guid: 9f53708852aec2342b06db1ec63ff730, type: 2}
+  - key: office.repeat
+    dialogue: {fileID: 11400000, guid: 99f4780e9535eb44dad594b6dd8e42f1, type: 2}
+  - key: office.doneAgain
+    dialogue: {fileID: 11400000, guid: 94de14e105377904f8e0b73bfb9df7d6, type: 2}
+  - key: office.light
+    dialogue: {fileID: 11400000, guid: 39eb31b0fccc73440b5389fc4a82633d, type: 2}
+  - key: office.lightAgain
+    dialogue: {fileID: 11400000, guid: 493467ae11841b44486ff0767cb19197, type: 2}
+  - key: office.last
+    dialogue: {fileID: 11400000, guid: f4668995d99a30044a81b0a25e664378, type: 2}
+  - key: office.empty
+    dialogue: {fileID: 11400000, guid: 36d3ebe736efd12488e19cf7ac06bb62, type: 2}
+  - key: board.retry
+    dialogue: {fileID: 11400000, guid: 5b9c98b238880c24fbcff4ad94eccb55, type: 2}
+  - key: nico.returnAgain
+    dialogue: {fileID: 11400000, guid: 01f77ac5b34c8ee44b10d6b08df0691c, type: 2}
+  - key: nico.offerAgain
+    dialogue: {fileID: 11400000, guid: cc0e0362dc1d45349928a2aa69316573, type: 2}
+  - key: nico.back
+    dialogue: {fileID: 11400000, guid: 9dde55204e00c1a4a90214f24c618131, type: 2}
+  - key: nico.keep
+    dialogue: {fileID: 11400000, guid: f5aa6ef8d64be6246a34495e6100e223, type: 2}
+  - key: rosa.retry
+    dialogue: {fileID: 11400000, guid: eff4fa1ac3641a844b407db5cf9b1719, type: 2}
+  - key: rosa.none
+    dialogue: {fileID: 11400000, guid: 06d3bf8df0712f24d98dffe8688f4260, type: 2}
+  - key: ivo.none
+    dialogue: {fileID: 11400000, guid: 3601c47d93545334cb3f8f4d2942620e, type: 2}
+  - key: marta.none
+    dialogue: {fileID: 11400000, guid: 89046db56a91dc04bbd00cb5c24ca41f, type: 2}
+  - key: simo.sent
+    dialogue: {fileID: 11400000, guid: 48aa864214f0ad74aa072c894a7df8f8, type: 2}
+  - key: simo.clue
+    dialogue: {fileID: 11400000, guid: 955b2e297e3469c438854847e9b60410, type: 2}
+  - key: gino.none
+    dialogue: {fileID: 11400000, guid: 8182e65a64f11b34a85426e5805d7aba, type: 2}
+  - key: gino.noneAgain
+    dialogue: {fileID: 11400000, guid: c2c05cce0c2443640b41a538fc421034, type: 2}
+  - key: vera.desk
+    dialogue: {fileID: 11400000, guid: b0de08fbbbce91449ab7a2896444a82c, type: 2}
+  - key: vera.remind
+    dialogue: {fileID: 11400000, guid: 7f72bf2016a55a840a994459bbbdaf38, type: 2}
+  - key: bridge.again
+    dialogue: {fileID: 11400000, guid: 191a1d1d6d36c1b4883f7aa685ea9680, type: 2}
+  - key: gate.ready
+    dialogue: {fileID: 11400000, guid: 6a2411791062e7240a7744d96d28971d, type: 2}
+  - key: tower.no
+    dialogue: {fileID: 11400000, guid: 33c20c1fa999c78488698ed4c8df4d30, type: 2}
+  - key: parcel.wed
+    dialogue: {fileID: 11400000, guid: 6d8c46d561e625a4b9e7e9164318d30c, type: 2}
+  - key: photo.wed
+    dialogue: {fileID: 11400000, guid: b5923644c39500944a9cf1c6aaa0f9e2, type: 2}
+  - key: wed.board
+    dialogue: {fileID: 11400000, guid: bfd9ee301dce5de438bb2d96ba6912a4, type: 2}
+  - key: wed.ledger
+    dialogue: {fileID: 11400000, guid: d43115e77f0e81d4b92683d59f76ffec, type: 2}
+  - key: wed.clock
+    dialogue: {fileID: 11400000, guid: b5219d86d534fc84f9391ce7691c7d1c, type: 2}
+  - key: wed.street
+    dialogue: {fileID: 11400000, guid: 7ac0c3e8e37ef8447a9affd3f61b19c0, type: 2}
+  - key: sit
+    dialogue: {fileID: 11400000, guid: 4ed0b23d8404d4947abfd413347633cf, type: 2}
+  - key: night
+    dialogue: {fileID: 11400000, guid: 287f963b37c638840bd74e1d921c052a, type: 2}
+  - key: lastchance
+    dialogue: {fileID: 11400000, guid: 84dc6282b0d4f8949af5ead07480c0ae, type: 2}
+  - key: wed.offer
+    dialogue: {fileID: 11400000, guid: 4ddf2dbe53524e24c918cdfd4b7ee9fc, type: 2}
+  - key: fountain.again
+    dialogue: {fileID: 11400000, guid: 244b567317f5e5342a84090dea3f5669, type: 2}

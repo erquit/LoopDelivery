@@ -1,0 +1,280 @@
+{
+    "layers":  [
+                   {
+                       "name":  "Floor",
+                       "x":  0,
+                       "y":  0,
+                       "order":  -100,
+                       "file":  "Floor.png"
+                   },
+                   {
+                       "name":  "Walls",
+                       "x":  6,
+                       "y":  4,
+                       "order":  -99,
+                       "file":  "Walls.png"
+                   },
+                   {
+                       "name":  "Sill",
+                       "x":  6,
+                       "y":  239,
+                       "order":  1000,
+                       "file":  "Sill.png"
+                   },
+                   {
+                       "name":  "Mat",
+                       "x":  171,
+                       "y":  221,
+                       "order":  -90,
+                       "file":  "Mat.png"
+                   },
+                   {
+                       "name":  "Postboxes",
+                       "x":  31,
+                       "y":  8,
+                       "order":  -87,
+                       "file":  "Postboxes.png"
+                   },
+                   {
+                       "name":  "Shelves",
+                       "x":  31,
+                       "y":  7,
+                       "order":  -86,
+                       "file":  "Shelves.png"
+                   },
+                   {
+                       "name":  "Chair",
+                       "x":  187,
+                       "y":  71,
+                       "order":  -85,
+                       "file":  "Chair.png"
+                   },
+                   {
+                       "name":  "Desk",
+                       "x":  93,
+                       "y":  93,
+                       "order":  0,
+                       "file":  "Desk.png"
+                   },
+                   {
+                       "name":  "Rolls",
+                       "x":  199,
+                       "y":  96,
+                       "order":  1000,
+                       "file":  "Rolls.png"
+                   },
+                   {
+                       "name":  "LeftStand",
+                       "x":  31,
+                       "y":  122,
+                       "order":  -81,
+                       "file":  "LeftStand.png"
+                   },
+                   {
+                       "name":  "RightStand",
+                       "x":  324,
+                       "y":  122,
+                       "order":  -81,
+                       "file":  "RightStand.png"
+                   },
+                   {
+                       "name":  "Parcel",
+                       "x":  33,
+                       "y":  116,
+                       "order":  -80,
+                       "file":  "Parcel.png"
+                   },
+                   {
+                       "name":  "Board",
+                       "x":  325,
+                       "y":  123,
+                       "order":  -80,
+                       "file":  "Board.png"
+                   },
+                   {
+                       "name":  "Rug",
+                       "x":  135,
+                       "y":  150,
+                       "order":  -89,
+                       "file":  "Rug.png"
+                   },
+                   {
+                       "name":  "Seat",
+                       "x":  329,
+                       "y":  191,
+                       "order":  0,
+                       "file":  "Seat.png"
+                   },
+                   {
+                       "name":  "Mailbags",
+                       "x":  53,
+                       "y":  192,
+                       "order":  0,
+                       "file":  "Mailbags.png"
+                   },
+                   {
+                       "name":  "FernLeft",
+                       "x":  25,
+                       "y":  197,
+                       "order":  0,
+                       "file":  "FernLeft.png"
+                   },
+                   {
+                       "name":  "FernRight",
+                       "x":  347,
+                       "y":  200,
+                       "order":  0,
+                       "file":  "FernRight.png"
+                   },
+                   {
+                       "name":  "ReadingTable",
+                       "x":  280,
+                       "y":  181,
+                       "order":  0,
+                       "file":  "ReadingTable.png"
+                   },
+                   {
+                       "name":  "Light",
+                       "x":  0,
+                       "y":  0,
+                       "order":  1000,
+                       "file":  "Light.png"
+                   }
+               ],
+    "solids":  [
+                   {
+                       "x":  0,
+                       "y":  0,
+                       "w":  384,
+                       "h":  64
+                   },
+                   {
+                       "x":  0,
+                       "y":  64,
+                       "w":  17,
+                       "h":  192
+                   },
+                   {
+                       "x":  367,
+                       "y":  64,
+                       "w":  17,
+                       "h":  192
+                   },
+                   {
+                       "x":  17,
+                       "y":  239,
+                       "w":  149,
+                       "h":  17
+                   },
+                   {
+                       "x":  218,
+                       "y":  239,
+                       "w":  149,
+                       "h":  17
+                   },
+                   {
+                       "x":  166,
+                       "y":  251,
+                       "w":  52,
+                       "h":  5
+                   },
+                   {
+                       "x":  17,
+                       "y":  64,
+                       "w":  350,
+                       "h":  15
+                   },
+                   {
+                       "x":  94,
+                       "y":  102,
+                       "w":  195,
+                       "h":  22
+                   },
+                   {
+                       "x":  94,
+                       "y":  79,
+                       "w":  19,
+                       "h":  23
+                   },
+                   {
+                       "x":  272,
+                       "y":  79,
+                       "w":  17,
+                       "h":  23
+                   },
+                   {
+                       "x":  31,
+                       "y":  130,
+                       "w":  29,
+                       "h":  18
+                   },
+                   {
+                       "x":  324,
+                       "y":  130,
+                       "w":  29,
+                       "h":  18
+                   },
+                   {
+                       "x":  25,
+                       "y":  210,
+                       "w":  17,
+                       "h":  17
+                   },
+                   {
+                       "x":  52,
+                       "y":  203,
+                       "w":  38,
+                       "h":  32
+                   },
+                   {
+                       "x":  282,
+                       "y":  191,
+                       "w":  24,
+                       "h":  28
+                   },
+                   {
+                       "x":  329,
+                       "y":  194,
+                       "w":  23,
+                       "h":  14
+                   },
+                   {
+                       "x":  347,
+                       "y":  213,
+                       "w":  17,
+                       "h":  17
+                   }
+               ],
+    "anchors":  [
+                    {
+                        "name":  "Exit",
+                        "x":  192,
+                        "y":  238
+                    },
+                    {
+                        "name":  "Arrival",
+                        "x":  192,
+                        "y":  201
+                    },
+                    {
+                        "name":  "Beppe",
+                        "x":  192,
+                        "y":  92
+                    },
+                    {
+                        "name":  "Counter",
+                        "x":  192,
+                        "y":  125
+                    },
+                    {
+                        "name":  "Parcel",
+                        "x":  46,
+                        "y":  149
+                    },
+                    {
+                        "name":  "Board",
+                        "x":  339,
+                        "y":  149
+                    }
+                ]
+}

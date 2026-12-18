@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: nico.intro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 41313c55adfa8c54287bf1eecc63e54e, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 41313c55adfa8c54287bf1eecc63e54e, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "Hey\u2014you didn't happen to see a blue skateboard at the post office?
+      Three scratches near the tail."
+    predictionText: Blue deck, three scratches, crooked sun sticker?
+    predictionSkipLines: 2
+    predictionReply: It was straight once! You can borrow it from Lost & Found.
+  - speakerProfile: {fileID: 11400000, guid: b3ffdd6cbcf109e4894f00c41492200b, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: With a crooked sun sticker?
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: 41313c55adfa8c54287bf1eecc63e54e, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "I put that sticker on straight! It just\u2026 migrated. Go ahead and ride
+      it\u2014I left a note at <b>Lost & Found</b>."
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: Any luck with my board? Blue deck, three scratches, one crooked sun.
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

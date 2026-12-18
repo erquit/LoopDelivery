@@ -2075,8 +2075,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "WASD / Arrows: Move    \u2022    E: Interact / Door\nSpace: Bike    \u2022   
-    Tab: Notebook    \u2022    M: Map    \u2022    Esc: Pause"
+  m_text: "WASD / Arrows  Move   \u2022   E  Interact   \u2022   Enter  Predict\nC 
+    Skateboard   \u2022   Space  Bike\nTab  Notebook   \u2022   M  Map   \u2022  
+    Esc  Pause"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a4b659a1c5cac8e4fad528be44ec8984, type: 2}
   m_sharedMaterial: {fileID: 1878210877900201702, guid: a4b659a1c5cac8e4fad528be44ec8984, type: 2}
@@ -2106,9 +2107,9 @@ MonoBehaviour:
   m_fontSize: 16.5
   m_fontSizeBase: 16.5
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 14
+  m_fontSizeMax: 16.5
   m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512

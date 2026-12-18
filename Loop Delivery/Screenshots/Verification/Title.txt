@@ -1,0 +1,21 @@
+Unity Play Mode   •   18 December 2026   •   6000.3.26f1
+CLI checks on the live game. E and Escape came from an Input System keyboard.
+Settings and Start Game invoked the active menu buttons. The pause return used PauseMenuController.ReturnToMainMenu.
+
+PASS   Wednesday visit to the fountain, return to free walk, E to reopen it, E for credits and E for TitleScreen.
+PASS   TitleScreen, Settings, three lines of bindings, neither TMP text overflowed.
+{"logo":"LOOP DELIVERY","overflow":false,"controls":"WASD / Arrows  Move   •   E  Interact   •   Enter  Predict\nC  Skateboard   •   Space  Bike\nTab  Notebook   •   M  Map   •   Esc  Pause","overflowControls":false,"lines":3,"music":1,"listeners":1}
+
+PASS   Close settings, then Start Game.
+{"zone":"PostOfficeInterior","spawn":"Parcel","part":"Closing","loop":0,"minute":1439,"music":1,"listeners":1,"events":1,"cameras":1,"clocks":1,"players":1,"oldPass":false,"paused":false}
+
+PASS   Escape at the post office.
+{"paused":true,"scale":0.0,"loaded":"PostOfficeInterior"}
+
+PASS   Return to Main Menu.
+{"scene":"TitleScreen","timeScale":1.0}
+
+PASS   Start Game again. The opening is fresh, with one courier, event system, clock, camera, listener and music player.
+{"zone":"PostOfficeInterior","spawn":"Parcel","part":"Closing","loop":0,"minute":1439,"music":1,"listeners":1,"events":1,"cameras":1,"clocks":1,"players":1,"oldPass":false,"paused":false}
+
+Game View captures in Screenshots/Phase4   •   Title.png   Controls.png   Pause.png

@@ -12,9 +12,25 @@ public class NotebookTabPage : MonoBehaviour
     private readonly Dictionary<NotebookEntryDataSO, ClueNode> nodeByClue = new Dictionary<NotebookEntryDataSO, ClueNode>();
 
     private ClueInventory clueInventory;
+    internal RectTransform Board => nodesParent;
+    internal bool RouteManaged { get; set; }
+
+    internal void DrawConnections(ClueNode[] visible)
+    {
+        ClearLines();
+        linesParent.gameObject.SetActive(true);
+        foreach (var node in visible)
+        {
+            if (!node.gameObject.activeSelf || node.clue == null || node.clue.leadsTo == null) continue;
+            foreach (var other in visible)
+                if (other.gameObject.activeSelf && node.clue.leadsTo.Contains(other.clue))
+                    DrawLine(node.Rect,other.Rect);
+        }
+    }
 
     void OnEnable()
     {
+        if (RouteManaged) return;
         GameObject player = GameObject.FindGameObjectWithTag("Player");
         if (player == null)
         {

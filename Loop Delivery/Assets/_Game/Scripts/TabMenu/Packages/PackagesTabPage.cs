@@ -7,8 +7,13 @@ public class PackagesTabPage : MonoBehaviour
 
     private ParcelInventory playerInventory;
 
+    internal Transform List => packagesTabContent;
+    internal PackageListItem Item => packagesTabItemPrefab;
+    internal bool RouteManaged { get; set; }
+
     void OnEnable()
     {
+        if (RouteManaged) return;
         GameObject player = GameObject.FindGameObjectWithTag("Player");
         if (player == null)
         {

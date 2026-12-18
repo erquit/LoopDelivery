@@ -1,0 +1,340 @@
+{
+    "layers":  [
+                   {
+                       "name":  "Floor",
+                       "x":  0,
+                       "y":  0,
+                       "order":  -100,
+                       "file":  "Floor.png"
+                   },
+                   {
+                       "name":  "Walls",
+                       "x":  6,
+                       "y":  4,
+                       "order":  -99,
+                       "file":  "Walls.png"
+                   },
+                   {
+                       "name":  "Sill",
+                       "x":  6,
+                       "y":  242,
+                       "order":  1000,
+                       "file":  "Sill.png"
+                   },
+                   {
+                       "name":  "Mat",
+                       "x":  171,
+                       "y":  221,
+                       "order":  -90,
+                       "file":  "Mat.png"
+                   },
+                   {
+                       "name":  "SkyAndWindows",
+                       "x":  16,
+                       "y":  8,
+                       "order":  -89,
+                       "file":  "SkyAndWindows.png"
+                   },
+                   {
+                       "name":  "Shelves",
+                       "x":  20,
+                       "y":  27,
+                       "order":  -88,
+                       "file":  "Shelves.png"
+                   },
+                   {
+                       "name":  "Clocks",
+                       "x":  100,
+                       "y":  8,
+                       "order":  -87,
+                       "file":  "Clocks.png"
+                   },
+                   {
+                       "name":  "BrassLine",
+                       "x":  190,
+                       "y":  88,
+                       "order":  -90,
+                       "file":  "BrassLine.png"
+                   },
+                   {
+                       "name":  "Mechanism",
+                       "x":  132,
+                       "y":  62,
+                       "order":  -86,
+                       "file":  "Mechanism.png"
+                   },
+                   {
+                       "name":  "Spring",
+                       "x":  179,
+                       "y":  82,
+                       "order":  -85,
+                       "file":  "Spring.png"
+                   },
+                   {
+                       "name":  "Console",
+                       "x":  21,
+                       "y":  123,
+                       "order":  -77,
+                       "file":  "Console.png"
+                   },
+                   {
+                       "name":  "GraphDown",
+                       "x":  41,
+                       "y":  125,
+                       "order":  -76,
+                       "file":  "GraphDown.png"
+                   },
+                   {
+                       "name":  "GraphFlat",
+                       "x":  41,
+                       "y":  125,
+                       "order":  -76,
+                       "file":  "GraphFlat.png"
+                   },
+                   {
+                       "name":  "Globe",
+                       "x":  111,
+                       "y":  136,
+                       "order":  0,
+                       "file":  "Globe.png"
+                   },
+                   {
+                       "name":  "WestLog",
+                       "x":  131,
+                       "y":  112,
+                       "order":  0,
+                       "file":  "WestLog.png"
+                   },
+                   {
+                       "name":  "Station",
+                       "x":  315,
+                       "y":  119,
+                       "order":  0,
+                       "file":  "Station.png"
+                   },
+                   {
+                       "name":  "EastColumn",
+                       "x":  250,
+                       "y":  191,
+                       "order":  0,
+                       "file":  "EastColumn.png"
+                   },
+                   {
+                       "name":  "WestColumn",
+                       "x":  118,
+                       "y":  191,
+                       "order":  0,
+                       "file":  "WestColumn.png"
+                   },
+                   {
+                       "name":  "WestPlant",
+                       "x":  23,
+                       "y":  207,
+                       "order":  0,
+                       "file":  "WestPlant.png"
+                   },
+                   {
+                       "name":  "EastPlant",
+                       "x":  340,
+                       "y":  207,
+                       "order":  0,
+                       "file":  "EastPlant.png"
+                   },
+                   {
+                       "name":  "EastLog",
+                       "x":  227,
+                       "y":  112,
+                       "order":  0,
+                       "file":  "EastLog.png"
+                   },
+                   {
+                       "name":  "Register",
+                       "x":  275,
+                       "y":  173,
+                       "order":  0,
+                       "file":  "Register.png"
+                   },
+                   {
+                       "name":  "FigRight",
+                       "x":  265,
+                       "y":  100,
+                       "order":  0,
+                       "file":  "FigRight.png"
+                   },
+                   {
+                       "name":  "FigLeft",
+                       "x":  86,
+                       "y":  101,
+                       "order":  0,
+                       "file":  "FigLeft.png"
+                   },
+                   {
+                       "name":  "Light",
+                       "x":  0,
+                       "y":  0,
+                       "order":  1000,
+                       "file":  "Light.png"
+                   }
+               ],
+    "solids":  [
+                   {
+                       "x":  0,
+                       "y":  0,
+                       "w":  384,
+                       "h":  64
+                   },
+                   {
+                       "x":  0,
+                       "y":  64,
+                       "w":  17,
+                       "h":  192
+                   },
+                   {
+                       "x":  367,
+                       "y":  64,
+                       "w":  17,
+                       "h":  192
+                   },
+                   {
+                       "x":  17,
+                       "y":  239,
+                       "w":  149,
+                       "h":  17
+                   },
+                   {
+                       "x":  218,
+                       "y":  239,
+                       "w":  149,
+                       "h":  17
+                   },
+                   {
+                       "x":  166,
+                       "y":  251,
+                       "w":  52,
+                       "h":  5
+                   },
+                   {
+                       "x":  17,
+                       "y":  64,
+                       "w":  350,
+                       "h":  15
+                   },
+                   {
+                       "x":  132,
+                       "y":  79,
+                       "w":  120,
+                       "h":  12
+                   },
+                   {
+                       "x":  168,
+                       "y":  91,
+                       "w":  48,
+                       "h":  19
+                   },
+                   {
+                       "x":  87,
+                       "y":  111,
+                       "w":  22,
+                       "h":  31
+                   },
+                   {
+                       "x":  110,
+                       "y":  139,
+                       "w":  13,
+                       "h":  14
+                   },
+                   {
+                       "x":  131,
+                       "y":  128,
+                       "w":  29,
+                       "h":  20
+                   },
+                   {
+                       "x":  228,
+                       "y":  121,
+                       "w":  32,
+                       "h":  23
+                   },
+                   {
+                       "x":  266,
+                       "y":  112,
+                       "w":  22,
+                       "h":  31
+                   },
+                   {
+                       "x":  317,
+                       "y":  135,
+                       "w":  36,
+                       "h":  29
+                   },
+                   {
+                       "x":  20,
+                       "y":  145,
+                       "w":  65,
+                       "h":  21
+                   },
+                   {
+                       "x":  55,
+                       "y":  166,
+                       "w":  31,
+                       "h":  43
+                   },
+                   {
+                       "x":  118,
+                       "y":  213,
+                       "w":  16,
+                       "h":  18
+                   },
+                   {
+                       "x":  250,
+                       "y":  213,
+                       "w":  16,
+                       "h":  18
+                   },
+                   {
+                       "x":  273,
+                       "y":  194,
+                       "w":  19,
+                       "h":  21
+                   },
+                   {
+                       "x":  20,
+                       "y":  216,
+                       "w":  27,
+                       "h":  21
+                   },
+                   {
+                       "x":  335,
+                       "y":  216,
+                       "w":  27,
+                       "h":  21
+                   }
+               ],
+    "anchors":  [
+                    {
+                        "name":  "Exit",
+                        "x":  192,
+                        "y":  238
+                    },
+                    {
+                        "name":  "Arrival",
+                        "x":  192,
+                        "y":  201
+                    },
+                    {
+                        "name":  "Arthur",
+                        "x":  218,
+                        "y":  138
+                    },
+                    {
+                        "name":  "Console",
+                        "x":  88,
+                        "y":  169
+                    },
+                    {
+                        "name":  "Mechanism",
+                        "x":  192,
+                        "y":  113
+                    }
+                ]
+}

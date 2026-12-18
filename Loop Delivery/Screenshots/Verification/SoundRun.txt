@@ -1,0 +1,85 @@
+Audio test. Reachable-cell approaches, real input at each stop and for motion samples, clock jumps at scheduled events.
+walk 2.85, board 4.00, bike 5.25 tiles/s. Clock 1.140 min/s. Dialogue advanced immediately.
+Tue 0  23:59   PostOfficeInterior   00:00 elapsed   Approach Parcel
+Tue 1  07:00   PostOfficeInterior   00:02 elapsed   Approach OfficeExit
+Tue 1  07:01   Main   00:03 elapsed   Approach Nico
+Tue 1  07:01   Main   00:03 elapsed   Approach Ivo
+Tue 1  07:01   Main   00:03 elapsed   Approach Ivo
+Tue 1  07:01   Main   00:03 elapsed   Approach Teo
+Tue 1  07:01   Main   00:04 elapsed   Approach Ada
+Tue 1  07:01   Main   00:04 elapsed   Approach Teo
+Tue 1  07:01   Main   00:04 elapsed   Approach Marta
+Tue 1  07:01   Main   00:04 elapsed   Approach Marta
+Tue 1  07:30   Main   00:04 elapsed   Approach Rosa
+Tue 1  07:30   Main   00:04 elapsed   Approach OfficeDoor
+Tue 1  07:30   PostOfficeInterior   00:04 elapsed   Approach Counter
+Tue 2  07:00   PostOfficeInterior   00:08 elapsed   New briefing predicted. Dawn reset.
+Tue 2  07:00   PostOfficeInterior   00:08 elapsed   SignOff.wav   3.000 s   peak 0.3517   RMS 0.0299
+Tue 2  07:00   PostOfficeInterior   00:08 elapsed   Approach Board
+Tue 2  07:00   PostOfficeInterior   00:08 elapsed   Approach OfficeExit
+Tue 2  07:00   Main   00:09 elapsed   Approach Rosa
+Tue 2  07:00   Main   00:09 elapsed   BoardStart.wav   0.725 s   peak 0.2307   RMS 0.0294
+Tue 2  07:00   Main   00:09 elapsed   Approach Rosa
+Tue 2  07:00   Main   00:09 elapsed   Approach DocksRoad
+Tue 2  07:00   CanalDocks   00:09 elapsed   Approach GinoDoor
+Tue 2  07:00   GinoHouseInterior   00:10 elapsed   Approach Gino
+Tue 2  07:00   GinoHouseInterior   00:10 elapsed   Approach Gino
+Tue 2  07:00   GinoHouseInterior   00:10 elapsed   Approach GinoExit
+Tue 2  07:00   CanalDocks   00:10 elapsed   Approach Fisherman
+Tue 2  07:00   CanalDocks   00:10 elapsed   Approach BridgeWest
+Tue 2  08:17   CanalDocks   00:13 elapsed   Barge.wav   2.603 s   peak 0.4334   RMS 0.0377
+Tue 2  08:18   CanalDocks   00:13 elapsed   Bridge raised. Wait in the notebook.
+Tue 2  08:48   CanalDocks   00:13 elapsed   Approach Simo
+Tue 2  08:48   CanalDocks   00:13 elapsed   Approach Clipboard
+Tue 2  08:48   CanalDocks   00:13 elapsed   Approach GinoDoor
+Tue 2  08:48   GinoHouseInterior   00:13 elapsed   Approach Gino
+Tue 3  07:00   PostOfficeInterior   00:15 elapsed   New briefing predicted. Dawn reset.
+Tue 3  07:00   PostOfficeInterior   00:15 elapsed   Approach OfficeExit
+Tue 3  07:00   Main   00:15 elapsed   Approach Bike
+Tue 3  07:00   Main   00:16 elapsed   Approach DocksRoad
+Tue 3  07:00   CanalDocks   00:17 elapsed   BikeStart.wav   1.152 s   peak 0.5167   RMS 0.0268
+Tue 3  07:00   CanalDocks   00:17 elapsed   Approach OldRoad
+Tue 3  07:00   OldTown   00:17 elapsed   Approach Vera
+Tue 3  07:00   OldTown   00:17 elapsed   Approach Elia
+Tue 3  07:00   OldTown   00:17 elapsed   Approach Elia
+Tue 3  07:00   OldTown   00:17 elapsed   Approach Marco
+Tue 3  07:00   OldTown   00:17 elapsed   Approach MeridianDoor
+Tue 3  07:00   MeridianAtelierInterior   00:17 elapsed   Approach Ledger
+Tue 3  07:00   MeridianAtelierInterior   00:17 elapsed   Approach Ledger
+Tue 4  07:00   PostOfficeInterior   00:19 elapsed   New briefing predicted. Dawn reset.
+Tue 4  07:00   PostOfficeInterior   00:19 elapsed   Approach Parcel
+Tue 4  07:00   PostOfficeInterior   00:19 elapsed   Approach OfficeExit
+Tue 4  07:00   Main   00:20 elapsed   Approach Bike
+Tue 4  07:00   Main   00:20 elapsed   Approach Rosa
+Tue 4  07:00   Main   00:20 elapsed   Approach DocksRoad
+Tue 4  07:00   CanalDocks   00:20 elapsed   Approach BridgeEast
+Tue 4  07:00   CanalDocks   00:20 elapsed   Approach OldRoad
+Tue 4  07:00   OldTown   00:20 elapsed   Approach Gate
+Tue 4  07:00   ClockTowerHill   00:21 elapsed   Approach TowerDoor
+Tue 4  07:00   ClockTowerHill   00:21 elapsed   Approach TowerDoor
+Tue 4  07:00   ClockTowerWorkshop   00:22 elapsed   Approach Console
+Wed  07:00   PostOfficeInterior   00:26 elapsed   FirstLight.wav   4.075 s   peak 0.2094   RMS 0.0363
+Wed  07:00   PostOfficeInterior   00:29 elapsed   Pass opened 38 ms from the fifth sound.
+Wed  07:00   PostOfficeInterior   00:33 elapsed   DayTwo.wav   6.315 s   peak 0.3976   RMS 0.0514
+Wed  07:00   PostOfficeInterior   00:33 elapsed   Wednesday free walk unlocked.
+Wed  07:00   PostOfficeInterior   00:33 elapsed   Approach OfficeExit
+Wed  07:00   Main   00:33 elapsed   Approach Bike
+Wed  07:00   Main   00:33 elapsed   Approach Marta
+Wed  07:00   Main   00:33 elapsed   Approach Teo
+Wed  07:00   Main   00:33 elapsed   Approach Ada
+Wed  07:00   Main   00:34 elapsed   Approach DocksRoad
+Wed  07:00   CanalDocks   00:34 elapsed   Approach Simo
+Wed  07:00   CanalDocks   00:34 elapsed   Approach RailGino
+Wed  07:00   CanalDocks   00:34 elapsed   Approach OldRoad
+Wed  07:00   OldTown   00:34 elapsed   Approach Elia
+Wed  07:00   OldTown   00:34 elapsed   Approach Gate
+Wed  07:00   ClockTowerHill   00:35 elapsed   Approach TowerDoor
+Wed  07:00   ClockTowerWorkshop   00:35 elapsed   Approach ArthurInside
+Wed  07:00   ClockTowerWorkshop   00:35 elapsed   Approach WorkshopExit
+Wed  07:00   ClockTowerHill   00:35 elapsed   Approach HillRoad
+Wed  07:00   OldTown   00:36 elapsed   Approach OldRoadWest
+Wed  07:00   CanalDocks   00:36 elapsed   Approach SquareRoad
+Wed  07:00   Main   00:37 elapsed   Approach Fountain
+Wed  07:00   Main   00:37 elapsed   Fountain credits.
+Wed  07:00   Main   00:37 elapsed   No stone or wood footsteps while mounted. Tuesday and Wednesday both replayed bearings, maps, wheel, valve.
+PASS   384 checks, 8 scenes, 4 Tuesdays, Wednesday with staff pass.

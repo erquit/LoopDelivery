@@ -1,0 +1,14 @@
+EditorBuildSettings.scenes   •   18 December 2026   •   Unity 6000.3.26f1
+0   enabled   Assets/_Game/Scenes/TitleScreen.unity
+1   enabled   Assets/_Game/Scenes/Main.unity
+2   enabled   Assets/_Game/Scenes/PostOfficeInterior.unity
+3   enabled   Assets/_Game/Scenes/CanalDocks.unity
+4   enabled   Assets/_Game/Scenes/GinoHouseInterior.unity
+5   enabled   Assets/_Game/Scenes/OldTown.unity
+6   enabled   Assets/_Game/Scenes/MeridianAtelierInterior.unity
+7   enabled   Assets/_Game/Scenes/ClockTowerHill.unity
+8   enabled   Assets/_Game/Scenes/ClockTowerWorkshop.unity
+
+8 scenes, 14 exits, 40 map stops, 0 problems
+Bakery move (1.00, -0.50) • Rosa, window, collision and map updated • original layout and identical PNG restored
+Restored scene Main, dirty = false

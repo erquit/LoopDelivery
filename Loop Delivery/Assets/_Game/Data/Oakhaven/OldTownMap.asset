@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa3589c61ece35f4e8eee1fd143393f7, type: 3}
+  m_Name: OldTownMap
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
+  worldBounds:
+    serializedVersion: 2
+    x: -35
+    y: -28
+    width: 70
+    height: 56
+  paths: []
+  art: {fileID: 21300000, guid: 643e8333eac54314aa8b6c691eb7e1d9, type: 3}
+  stops:
+  - id: MeridianDoor
+    label: Meridian House
+    leadsTo: MeridianAtelierInterior
+    position: {x: 6.875, y: 3.6875}
+    hidden: 0
+  - id: Vera
+    label: "Vera \xB7 Atelier"
+    leadsTo: 
+    position: {x: 4.6875, y: 3.25}
+    hidden: 0
+  - id: Marco
+    label: "Marco \xB7 Studio"
+    leadsTo: 
+    position: {x: -15.1875, y: 4.6875}
+    hidden: 0
+  - id: Elia
+    label: "Elia \xB7 Garden"
+    leadsTo: 
+    position: {x: -13.0625, y: -5.625}
+    hidden: 0
+  - id: Gate
+    label: Hill gate
+    leadsTo: ClockTowerHill
+    position: {x: 21, y: 7.5}
+    hidden: 0
+  - id: OldRoadWest
+    label: Canal Docks
+    leadsTo: CanalDocks
+    position: {x: -33.75, y: 0}
+    hidden: 0
+  hasBridge: 0
+  bridgeWest: {x: 0, y: 0}
+  bridgeEast: {x: 0, y: 0}

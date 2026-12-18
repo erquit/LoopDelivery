@@ -1,0 +1,38 @@
+Final run on foot. Accelerated discovery before the timed start.
+walk 2.85, board 4.00, bike 5.25 tiles/s. Clock 1.140 min/s. Dialogue advanced immediately.
+Tue 1  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, normal briefing
+Tue 1  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 1  07:00   CanalDocks   E   Main / DocksRoad → CanalDocks
+Tue 1  07:00   OldTown   E   CanalDocks / OldRoad → OldTown
+Tue 1  07:00   OldTown   E   Gate   gate.locked
+Tue 1  07:00   OldTown   E   Vera   vera.swap
+Tue 1  07:00   OldTown   E   Vera   vera.wait
+Tue 1  07:00   OldTown   E   Elia   elia.swap
+Tue 1  07:00   OldTown   E   Elia   elia.again
+Tue 1  07:00   OldTown   E   Marco   marco.swap
+Tue 1  07:00   OldTown   E   Vera   vera.inside
+Tue 1  07:00   MeridianAtelierInterior   E   OldTown / MeridianDoor → MeridianAtelierInterior
+Tue 1  07:00   MeridianAtelierInterior   E   VeraInside   vera.again
+Tue 1  07:00   MeridianAtelierInterior   O1 sender and recipient recorded. O2 seeds → paint → tools. O3 code and cutoff learned.
+Tue 1  07:00   OldTown   E   MeridianAtelierInterior / AtelierExit → OldTown
+Tue 2  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, normal briefing
+Tue 2  07:00   PostOfficeInterior   00:00 elapsed   Start of unassisted final run on foot, regular mail optional.
+Tue 2  07:00   PostOfficeInterior   00:00 elapsed   walk 0.0 tiles in 0.0 s → Parcel
+Tue 2  07:00   PostOfficeInterior   00:02 elapsed   walk 8.1 tiles in 2.9 s → OfficeExit
+Tue 2  07:30   Main   00:30 elapsed   walk 76.5 tiles in 26.9 s → DocksRoad
+Tue 2  07:30   Main   00:30 elapsed   Stone.wav   8.000 s   peak 0.2139   RMS 0.0212
+Tue 2  07:30   Main   00:30 elapsed   walk 0.0 tiles in 0.0 s → DocksRoad
+Tue 2  07:44   CanalDocks   00:42 elapsed   walk 34.7 tiles in 12.2 s → BridgeWest
+Tue 2  07:51   CanalDocks   00:49 elapsed   walk 18.3 tiles in 6.4 s → BridgeEast
+Tue 2  07:52   CanalDocks   00:49 elapsed   Crossing.wav   6.677 s   peak 0.2873   RMS 0.0300
+Tue 2  08:04   CanalDocks   00:59 elapsed   walk 30.1 tiles in 10.6 s → OldRoad
+Tue 2  08:30   OldTown   01:23 elapsed   walk 66.3 tiles in 23.3 s → Gate
+Tue 2  08:45   ClockTowerHill   01:37 elapsed   walk 37.8 tiles in 13.3 s → TowerDoor
+Tue 2  08:45   ClockTowerHill   01:37 elapsed   On foot at the tower with 15 minutes remaining.
+Tue 2  08:45   ClockTowerHill   01:37 elapsed   walk 0.0 tiles in 0.0 s → TowerDoor
+Tue 2  08:45   ClockTowerWorkshop   01:40 elapsed   walk 7.0 tiles in 2.5 s → Console
+Wed  07:00   PostOfficeInterior   01:45 elapsed   FirstLightEarly.wav   4.053 s   peak 0.2094   RMS 0.0364
+Wed  07:00   PostOfficeInterior   01:47 elapsed   Pass opened 17 ms from the fifth sound.
+Wed  07:00   PostOfficeInterior   01:51 elapsed   DayTwoEarly.wav   6.272 s   peak 0.3976   RMS 0.0515
+Wed  07:00   PostOfficeInterior   01:51 elapsed   Wednesday free walk unlocked.
+PASS   202 checks, 7 scenes, 2 Tuesdays, Wednesday with staff pass.

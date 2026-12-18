@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: vera.swap
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Another Oakhaven Express courier? Monday's temp scrambled three deliveries
+      on this lane before he quit.
+    predictionText: Seeds to Elia, paint to Marco, clock tools back to you. Then
+      the ledger?
+    predictionSkipLines: 2
+    predictionReply: Exactly. Here are the seeds.
+  - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: I've got Elia's <b>flower seeds</b> and my clock tools are missing. Marco's
+      looking for his paint cans, too.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Here, take the seeds. Get all three boxes to the right people and I'll
+      check my ledger for your torn parcel.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: Ready to help now? We can start with the seeds.
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

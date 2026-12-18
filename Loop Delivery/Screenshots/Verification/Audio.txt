@@ -1,0 +1,70 @@
+Play Mode • 60 unique clips, all DecompressOnLoad at 48000 Hz output.
+Single listener. 0 footsteps while riding.
+Two receipt rhythms. Final scheduled offsets in seconds
+Bearings         0.000
+Maps             0.465
+Wheel            0.955
+Valve            1.406
+DayTwo           2.020
+
+Recorded game audio, mono files in Screenshots/Phase4
+Tue 2  07:00   PostOfficeInterior   05:01 elapsed   SignOff.wav   3.000 s   peak 0.3571   RMS 0.0295
+Tue 2  07:10   Main   05:39 elapsed   Board.wav   7.000 s   peak 0.2097   RMS 0.0267
+Tue 3  07:17   CanalDocks   09:43 elapsed   Bicycle.wav   7.000 s   peak 0.5134   RMS 0.0257
+Wed  07:00   PostOfficeInterior   15:31 elapsed   FirstLight.wav   5.000 s   peak 0.2094   RMS 0.0328
+Wed  07:00   PostOfficeInterior   15:42 elapsed   Pass opened 17 ms from the fifth sound.
+Wed  07:00   PostOfficeInterior   15:46 elapsed   DayTwo.wav   6.635 s   peak 0.3976   RMS 0.0501
+
+Cues fired (including scheduled notes)
+Stone                299
+Wood                 219
+BoardDrop              2
+Wheels                 1
+Bicycle                1
+BicycleBell            4
+Unlock                 3
+StepOff                2
+DoorIn                 7
+DoorOut                9
+Chime                  7
+OpenBook               6
+CloseBook              6
+Page                   2
+Paper                  2
+Ink                    1
+Fabric                58
+Tap                  105
+Predict                3
+Key                    3
+Gate                   2
+Warning                2
+BridgeBell             2
+BridgeHinge            1
+BridgeLock             1
+Valve                  5
+Maps                   3
+Wheel                  3
+Bearings               3
+Reel                   1
+Mystery                1
+SeedPacket             1
+PaintTins              1
+ToolCase               1
+Wind                   1
+Breaker                1
+Rewind                 4
+FirstLight             1
+DayTwo                 1
+Tick                 201
+Tock                 203
+Birds                 18
+Fountain               7
+Canal                  5
+Freight                8
+Gears                  7
+Breeze                 5
+Thermos                1
+Glass                  2
+DistantAir             9
+BargeHorn              1
+PASS   Audio events and DSP scheduling

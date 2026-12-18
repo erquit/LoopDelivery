@@ -17,6 +17,12 @@ public class MinimapDataSO : ScriptableObject
     public Rect worldBounds = new Rect(-10, -8, 20, 16);
     public Path[] paths = Array.Empty<Path>();
 
+    [Header("Oakhaven • generated from the district scene")]
+    public Sprite art;
+    public Oakhaven.TownMapStop[] stops = Array.Empty<Oakhaven.TownMapStop>();
+    public bool hasBridge;
+    public Vector2 bridgeWest, bridgeEast;
+
     // Both map views use this projection. Uniform scaling keeps bearings and shapes correct.
     public Vector2 Project(Vector2 worldPosition, Rect mapRect)
     {

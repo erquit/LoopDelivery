@@ -14,6 +14,24 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/_Game/Scenes/PostOfficeInterior.unity
     guid: 70d00458063bb5548aa43b86592a7c97
+  - enabled: 1
+    path: Assets/_Game/Scenes/CanalDocks.unity
+    guid: 48a2ca9f851ed81478159a997c17ca29
+  - enabled: 1
+    path: Assets/_Game/Scenes/GinoHouseInterior.unity
+    guid: da95ac80e8d420f49a924d63c3963fc1
+  - enabled: 1
+    path: Assets/_Game/Scenes/OldTown.unity
+    guid: 635b3f3f4610d69408037fb3a21924a3
+  - enabled: 1
+    path: Assets/_Game/Scenes/MeridianAtelierInterior.unity
+    guid: 6b5c774b1caa0a441b1d59fa9289d7ae
+  - enabled: 1
+    path: Assets/_Game/Scenes/ClockTowerHill.unity
+    guid: cfa5219b622cbd84884b14d02fa7e4fb
+  - enabled: 1
+    path: Assets/_Game/Scenes/ClockTowerWorkshop.unity
+    guid: 6c8c044cd575ab644b521fcb61fccca4
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

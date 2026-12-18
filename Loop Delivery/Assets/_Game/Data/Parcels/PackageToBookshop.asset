@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: PackageToBookshop
   m_EditorClassIdentifier: Assembly-CSharp::ParcelDataSO
   parcelID: 2
-  description: Something to The Bookshop
+  description: Street maps
   destination: {fileID: 11400000, guid: 7710a5d35ec9500448536a2f2ee76358, type: 2}

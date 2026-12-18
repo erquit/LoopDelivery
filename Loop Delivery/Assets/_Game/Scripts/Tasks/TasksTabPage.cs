@@ -7,6 +7,15 @@ public sealed class TasksTabPage : MonoBehaviour
     [SerializeField] private TMP_FontAsset uiFont;
 
     private RectTransform listContainer;
+    internal System.Collections.Generic.IReadOnlyList<TaskManager.TaskEntry> RouteTasks { get; set; }
+
+    internal void ScrollRoute(int direction)
+    {
+        if (!listContainer) return;
+        var scroll = listContainer.GetComponentInParent<ScrollRect>();
+        float travel = listContainer.rect.height - scroll.viewport.rect.height;
+        if (travel > 0) scroll.verticalNormalizedPosition = Mathf.Clamp01(scroll.verticalNormalizedPosition - direction * 88f / travel);
+    }
     private static readonly Color CardBg = new Color32(236, 222, 189, 255);
     private static readonly Color CardBorder = new Color32(168, 138, 86, 255);
     private static readonly Color AccentBrass = new Color32(175, 124, 54, 255);
@@ -18,6 +27,12 @@ public sealed class TasksTabPage : MonoBehaviour
     private void OnEnable()
     {
         EnsureLayout();
+        if (RouteTasks != null)
+        {
+            RefreshList();
+            listContainer.anchoredPosition = Vector2.zero;
+            return;
+        }
         TaskManager manager = TaskManager.EnsureInstance();
         manager.OnTasksChanged += RefreshList;
         RefreshList();
@@ -118,9 +133,12 @@ public sealed class TasksTabPage : MonoBehaviour
         if (listContainer == null) return;
 
         for (int i = listContainer.childCount - 1; i >= 0; i--)
+        {
+            listContainer.GetChild(i).gameObject.SetActive(false);
             Destroy(listContainer.GetChild(i).gameObject);
+        }
 
-        var tasks = TaskManager.Instance != null ? TaskManager.Instance.ActiveTasks : null;
+        var tasks = RouteTasks ?? (TaskManager.Instance != null ? TaskManager.Instance.ActiveTasks : null);
         if (tasks == null || tasks.Count == 0)
         {
             CreateEmptyState();

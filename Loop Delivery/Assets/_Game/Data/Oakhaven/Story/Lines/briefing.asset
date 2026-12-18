@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: briefing
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: First-day jitters, new kid? Take a breath. Monday's temp quit before dinner,
+      so expect a few mix-ups out there.
+    predictionText: Four parcels. Valve on top. Bakery on the left.
+    predictionSkipLines: 1
+    predictionReply: "Look at you\u2014been practicing in the mirror? Here you go."
+  - speakerProfile: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Four parcels for the square. Valve on top, bakery on the left <b>before
+      {fire}</b>. Plus a fishing reel for Gino at Canal Docks.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  optionalActionLabel: 
+  hidePortrait: 0

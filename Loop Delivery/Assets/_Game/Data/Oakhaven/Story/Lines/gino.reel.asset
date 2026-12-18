@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: gino.reel
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: fbcf245a00d34bd42befffba98b6c8d4, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: fbcf245a00d34bd42befffba98b6c8d4, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: For me? Let's see what you've got in that bag.
+    predictionText: Fishing reel for you. Thermos and photo for Simo across the bridge?
+    predictionSkipLines: 4
+    predictionReply: Right on time! Have him sign the back and bring it back to me.
+  - speakerProfile: {fileID: 11400000, guid: b3ffdd6cbcf109e4894f00c41492200b, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "Package for Gino\u2014looks like a new fishing reel."
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: fbcf245a00d34bd42befffba98b6c8d4, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Hah! Right on time. I walked your exact route for thirty years before my
+      knees gave out.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: fbcf245a00d34bd42befffba98b6c8d4, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: My brother <b>Simo</b> works the freight dock across the bridge. Could
+      you take his lunch thermos? Left it on my porch again.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: fbcf245a00d34bd42befffba98b6c8d4, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: And bring this bridge photo back with his signature. He always wrote something
+      rude on the back of photos. This one's blank!
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: Shall we try that again? Here's where I sign for my reel.
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

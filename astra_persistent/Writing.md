@@ -1,13 +1,14 @@
 # Loop Delivery · Script & Dialogue Draft
 
 **Draft dialogue, Predict lines, and Notebook entries for the ~20-minute full game.**  
-*Existing Unity dialogue files are untouched. Proposed cast names—**Gino** (retired postman), **Vera** (repairer), **Elia** (gardener), and **Marco** (house painter)—are suggestions for the team.*
+*Implementation script for `Loop Delivery`. Cast names: **Beppe**, **Rosa**, **Ivo**, **Marta**, **Nico**, **Teo**, **Ada**, **Gino** (retired postman), **Simo** (dockworker), **Vera** (repairer), **Elia** (gardener), **Marco** (house painter), **Arthur Finch** (watchmaker), and the South-Pier Fisherman.*
 
 ## How to read this script
 
 - **Character voices:** Oakhaven should feel warm, observant, and gently witty—like a real neighborhood where everyone has a small routine and an affectionate blind spot. Introduce each character with their name and job when they first speak.
 - **Scannable clues:** Keep **bold** reserved for the *single* detail worth remembering in a line (a deadline, a landmark, a code), so players can catch it at a glance.
-- **How `Predict` works:** On later Tuesdays, pressing **`Enter`** replaces the familiar setup with a shorter **You · Predict** line. Any new reply, joke, or player choice still plays afterward, and **`E`** always lets you hear the full exchange.
+- **How `Predict` works:** On later Tuesdays, pressing **`Enter`** replaces the familiar setup with a shorter **You · Predict** line. Any new reply or player choice still plays afterward, and **`E`** always lets you hear the full exchange.
+- **Repeat-conversation awareness:** When the player speaks to any NPC a second (or subsequent) time within the same loop/state, that NPC must acknowledge that you have already spoken (e.g., a brief contextual follow-up, reminder, or post-delivery remark rather than replaying their first-time greeting).
 - **Directions:** Italicized notes in `[brackets]` are implementation cues, not on-screen text.
 
 ---
@@ -87,13 +88,12 @@
 - **Ivo (bookseller)** *[after Predict]:* "Ha! You and that pigeon."
 
 ### Town Hall · Marta's date wheel
-*The one place in Oakhaven where a character gently surprises your Predict button.*
-
 - **Marta (town clerk):** "Please, just tell me it's Wednesday."
 - **You (courier):** "Tuesday."
 - **Marta (town clerk):** "Wonderful. There go thirty-seven forms."
 - **You (Predict):** "New date wheel. Thirty-seven forms stamped with the wrong day, right?"
-- **Marta (town clerk)** *[after Predict, sliding open a drawer]:* "Thirty-eight. Found one hiding under my lunch."
+- **Marta (town clerk)** *[after Predict]:* "Don't remind me—here, I'll sign right away."
+- **Marta (town clerk)** *[talking again after delivery]:* "Back again? Still Tuesday, unfortunately—at least the new date wheel works."
 
 ### By the Fountain · Nico & his skateboard
 - **Nico (skater):** "Hey—you didn't happen to see a blue skateboard at the post office? Three scratches near the tail."
@@ -109,17 +109,12 @@
 - **Choice:** `Hand over the maps` · `Keep them`
 - **Nico (skater)** *[returning]:* "Got Ivo's signature. And a deeply judgmental stare from a pigeon."
 
-### The Twins' Coffee & Gelato Exchange *(no 60-second timer)*
-- **Teo (barista):** "Mind running this coffee over to my sister? I finally nailed the swan in the foam. Take it easy on the cobbles—I lost the last one there."
-- **Ada (gelato seller)** *[if you stuck to the smooth stone ring]:* "Aww, he made me a duck! Tell him I love it."
-- **Ada (gelato seller)** *[if you cut across bumpy cobbles]:* "Wait—where's the swan?"
-- **You (courier):** "It swam away."
-- **Ada (gelato seller):** "Last time it looked like a duck anyway. Tell him I loved it."
-- **Ada (gelato seller):** "One lemon gelato for my brother. He always swears he doesn't want any."
-- **Choice:** `Here's your lemon.` · `She says she loves the duck.`
-- **Teo (barista)** *[if you pass on the joke]:* "A *duck*? I spent ten minutes on that neck!"
-- **Teo (barista)** *[if you keep it straight]:* "I told her I didn't want any. …Wait, did she give you a spoon?"
+### The Twins' Coffee & Gelato Exchange *(no 60-second timer, no foam-swan mechanic)*
+- **Teo (barista):** "Mind running this hot coffee over to my sister Ada? Neither of us can leave our stall during the morning rush."
+- **Ada (gelato seller):** "Oh, bless him—and bless you! Take this **lemon gelato** back to my brother. He always swears he doesn't want any."
+- **Teo (barista):** "I told her I didn't want any. …Wait, did she give you a spoon?"
 - **After both orders (whichever twin you finish with):** "Looking for that little sun mark in your notebook? I see it stamped on cargo boxes down at **Canal Docks**."
+- **Talking to Teo or Ada again after finishing:** "Still checking out that sun mark? Try the cargo boxes down at **Canal Docks**—and thanks again for the run!"
 - **Notebook:** Check the cargo boxes down at **Canal Docks** for `#0000`'s sun-and-waves mark.
 
 ---

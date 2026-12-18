@@ -36,10 +36,15 @@ public sealed class CourierMemory : MonoBehaviour
         BoardReturnedToday = true;
     }
 
+    public void PutBoardBack()
+    {
+        HasBoard = false;
+        BoardReturnedToday = false;
+    }
+
     public void BeginNewMorning()
     {
         Morning++;
-        HasBoard = false;
-        BoardReturnedToday = false;
+        PutBoardBack();
     }
 }

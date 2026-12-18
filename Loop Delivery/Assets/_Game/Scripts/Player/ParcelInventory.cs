@@ -49,6 +49,16 @@ public class ParcelInventory : MonoBehaviour
 
     public bool HasDeliveryFor(BuildingDataSO building) => parcels.Exists(parcel => parcel.destination == building);
 
+    // The new route has optional parcels as well as four signatures, so clearing
+    // the bag cannot by itself decide whether the shift is complete.
+    public bool Contains(ParcelDataSO parcel) => parcels.Contains(parcel);
+    public bool HandOver(ParcelDataSO parcel, bool regular)
+    {
+        if (!parcels.Remove(parcel)) return false;
+        if (regular) DeliveryCount++;
+        return true;
+    }
+
     public void ResetInventory()
     {
         parcels.Clear();

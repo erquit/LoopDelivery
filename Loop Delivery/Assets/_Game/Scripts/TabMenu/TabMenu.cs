@@ -36,6 +36,46 @@ public class TabMenu : MonoBehaviour
 
     private bool resumeClock;
     private int selectedIndex;
+    // The full route uses this same ledger and tab styling. Its day controller owns
+    // the clock, the keyboard and the contents of the three pages.
+    private Oakhaven.RouteNotebook route;
+
+    internal void BindRoute(Oakhaven.RouteNotebook notebook)
+    {
+        route = notebook;
+        OnTabChanged += route.SelectPage;
+    }
+
+    internal void ShowPage(int page, bool visible)
+    {
+        rewindPrompt.SetActive(false);
+        SelectTab(page, false);
+        NotebookPanel.SetActive(visible);
+    }
+
+    internal void PrepareRoute(Oakhaven.NotebookSheet sheet, int count, int minutes)
+    {
+        fastForwardButton.gameObject.SetActive(sheet.canWait);
+        rewindButton.gameObject.SetActive(sheet.canRestart);
+        fastForwardButton.GetComponentInChildren<TMP_Text>(true).text = $"Fast forward {minutes} min";
+        tabs[2].tabButton.GetComponentInChildren<TMP_Text>(true).text = count > 0 ? $"Tasks ({count})" : "Tasks";
+        foreach (var b in GetComponentsInChildren<Button>(true))
+            b.navigation = new Navigation { mode = Navigation.Mode.None };
+    }
+
+    internal void TimePrompt(string title = null, string explanation = null, string action = null)
+    {
+        rewindPrompt.SetActive(title != null);
+        if (title == null) return;
+        var card = rewindPrompt.transform.Find("ConfirmationCard");
+        card.Find("Title").GetComponent<TMP_Text>().text = title;
+        var body = card.Find("Explanation").GetComponent<TMP_Text>();
+        body.enableAutoSizing = true;
+        body.fontSizeMax = 21;
+        body.fontSizeMin = 14;
+        body.text = explanation;
+        confirmRewindButton.GetComponentInChildren<TMP_Text>().text = action;
+    }
 
     private void Awake()
     {
@@ -57,6 +97,7 @@ public class TabMenu : MonoBehaviour
 
     private void Start()
     {
+        if (route != null) return;
         if (NotebookPanel != null)
             NotebookPanel.SetActive(false);
         if (fastForwardButton != null)
@@ -75,6 +116,7 @@ public class TabMenu : MonoBehaviour
 
     private void Update()
     {
+        if (route != null) return;
         if (NotebookPanel != null && NotebookPanel.activeSelf &&
             Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
         {
@@ -85,6 +127,7 @@ public class TabMenu : MonoBehaviour
 
     private void OnDisable()
     {
+        if (route != null) return;
         if (NotebookPanel != null && NotebookPanel.activeSelf)
             CloseNotebook();
     }
@@ -92,6 +135,7 @@ public class TabMenu : MonoBehaviour
     // Used by the Input System to toggle the notebook panel on and off
     private void OnToggleNotebook(InputValue value)
     {
+        if (route != null) return;
         if (NotebookPanel == null) return;
 
         if (NotebookPanel.activeSelf)
@@ -156,6 +200,7 @@ public class TabMenu : MonoBehaviour
 
     private void FastForwardTime()
     {
+        if (route != null) { route.Ask("wait"); return; }
         GlobalClockManager clock = GlobalClockManager.Instance;
         if (clock == null || GameManager.isResetting) return;
 
@@ -202,6 +247,7 @@ public class TabMenu : MonoBehaviour
 
     private void OpenRewindPrompt()
     {
+        if (route != null) { route.Ask("restart"); return; }
         if (rewindPrompt == null || GameManager.Instance == null || GameManager.isResetting) return;
         rewindPrompt.SetActive(true);
         if (cancelRewindButton != null && EventSystem.current != null)
@@ -210,6 +256,7 @@ public class TabMenu : MonoBehaviour
 
     private void CloseRewindPrompt()
     {
+        if (route != null) { route.Back(); return; }
         rewindPrompt.SetActive(false);
         if (rewindButton != null && EventSystem.current != null)
             EventSystem.current.SetSelectedGameObject(rewindButton.gameObject);
@@ -217,6 +264,7 @@ public class TabMenu : MonoBehaviour
 
     private void ConfirmRewind()
     {
+        if (route != null) { route.Confirm(); return; }
         var manager = GameManager.Instance;
         if (manager == null || GameManager.isResetting || rewindPrompt == null || !rewindPrompt.activeInHierarchy)
             return;

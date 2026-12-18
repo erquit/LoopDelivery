@@ -13,8 +13,8 @@ public class TitleScreenConfigSO : ScriptableObject
 
     [Header("Branding")]
     public string gameTitle = "LOOP DELIVERY";
-    public string subtitle = "OAKHAVEN EXPRESS  •  07:00 — 00:00";
-    public string versionFooter = "PROTOTYPE BUILD  •  DISTRICT 01";
+    public string subtitle = "OAKHAVEN EXPRESS  •  FIRST SHIFT";
+    public string versionFooter = "TUESDAY  •  23:59";
 
     [Header("Credits (editable in Inspector)")]
     public CreditEntry[] credits =

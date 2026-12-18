@@ -13,5 +13,5 @@ MonoBehaviour:
   m_Name: PackageToBakery
   m_EditorClassIdentifier: Assembly-CSharp::ParcelDataSO
   parcelID: 1
-  description: "Oven shutoff valve \xB7 Rosa at the Bakery"
+  description: Oven shutoff valve
   destination: {fileID: 11400000, guid: 1a6b9d55dc740fd429082ffde8b1b098, type: 2}

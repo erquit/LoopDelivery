@@ -56,6 +56,13 @@ public class InteractPromptDisplay : MonoBehaviour
             return;
         }
 
+        var town = Oakhaven.TownSession.Current;
+        if (town && town.player.gameObject == gameObject)
+        {
+            DisplayTownKeys(town);
+            return;
+        }
+
         Collider2D activeTarget = interactor.FindActiveTargetCollider();
         CollectTargets(activeTarget);
 
@@ -83,6 +90,37 @@ public class InteractPromptDisplay : MonoBehaviour
             if (pool[i] != null && pool[i].gameObject.activeSelf)
                 pool[i].gameObject.SetActive(false);
         }
+    }
+
+    // Keep the prefab's original floating key, scale, proximity, bob and active highlight.
+    // Street interactions use named points, so they don't need extra physics triggers.
+    private void DisplayTownKeys(Oakhaven.TownSession town)
+    {
+        int used = 0;
+        var active = town.Target;
+        var feet = (Vector2)transform.position;
+        float bob = Mathf.Sin(Time.unscaledTime * bobSpeed) * bobAmplitude;
+        foreach (var point in town.Zone.Points)
+        {
+            if (!point.interactable || !point.isActiveAndEnabled) continue;
+            bool selected = point == active;
+            if (!selected && (!showAllNearby || (point.Position - feet).sqrMagnitude > proximityRadius * proximityRadius))
+                continue;
+            if (town.Prompt != null && string.IsNullOrEmpty(town.Prompt(point))) continue;
+            var sr = GetOrCreateIndicator(used++);
+            sr.sprite = promptSprite;
+            sr.sortingOrder = 3000 + sortingOrder;
+            sr.color = selected ? Color.white : new Color(1f, 1f, 1f, nearbyAlpha);
+            sr.transform.localScale = Vector3.one * promptScale * (selected ? 1f : nearbyScaleFactor);
+            var position = point.KeyPosition(verticalOffset + bob);
+            if (Mathf.Abs(feet.x - position.x) < .75f && position.y >= feet.y - .15f && position.y < feet.y + 2.6f)
+                position.y = feet.y + 2.7f + bob;
+            sr.transform.position = position;
+            if (!sr.gameObject.activeSelf) sr.gameObject.SetActive(true);
+            if (selected) town.PositionKeyCaption(position);
+        }
+        for (int i = used; i < pool.Count; i++)
+            if (pool[i] && pool[i].gameObject.activeSelf) pool[i].gameObject.SetActive(false);
     }
 
     private void CollectTargets(Collider2D probed)
