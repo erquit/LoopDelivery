@@ -1,0 +1,274 @@
+# District 3 - Old Town (follows the astra_persistent Field Guide concept, Scene_Kit/Layouts/quarter.json).
+# Generated from the concept; edit the grid and the @ lines, then run Tools > Loop Delivery > Build District 3 Map.
+# Same legend as District1Layout.txt. D3_Ground is the whole painted ground (cobbles, gardens, the wooded slope);
+# it is transparent on the road stub and the hedges so those tiles show through.
+
+@ORIGIN 100 -29
+
+@DECAL D3_Ground D3_Ground 0 0
+@SPRITE D3_MeridianHouse D3_MeridianHouse 19.25 26.1875
+@SPRITE D3_Mailbox_1 D3_Mailbox_1 34.125 25.375
+@SPRITE D3_Terraced_House_Potted_Plant_3 D3_Terraced_House_Potted_Plant_3 26 25
+@SPRITE D3_Terraced_House_Potted_Plant_4 D3_Terraced_House_Potted_Plant_4 32.8125 25.3125
+@SPRITE D3_Terraced_House_Potted_Plant_1 D3_Terraced_House_Potted_Plant_1 20.5625 25.125
+@SPRITE D3_Terraced_House_1 D3_Terraced_House_1 7.4375 26.5625
+@SPRITE D3_Terraced_House_5 D3_Terraced_House_5 42 26.0625
+@SPRITE D3_Victorian_House_7 D3_Victorian_House_7 1 26
+@SPRITE D3_Victorian_House_2 D3_Victorian_House_2 55.5 26
+@SPRITE D3_Hanging_Clothes_5 D3_Hanging_Clothes_5 13.4375 27.375
+@SPRITE D3_Hanging_Clothes_7 D3_Hanging_Clothes_7 44.25 29.5
+@SPRITE D3_Potted_Flowers_5 D3_Potted_Flowers_5 22.25 21.0625
+@SPRITE D3_Potted_Flowers_6 D3_Potted_Flowers_6 37 21.0625
+@SPRITE D3_Bush_Potted_9 D3_Bush_Potted_9 43.375 25
+@SPRITE D3_Red_Mailbox_1_Side_1 D3_Red_Mailbox_1_Side_1 14.125 25.9375
+@SPRITE D3_Tree_4 D3_Tree_4 51.25 6.25
+@SPRITE D3_Terraced_House_Potted_Plant D3_Terraced_House_Potted_Plant 13.75 25
+@SPRITE D3_Street_Lamp_1 D3_Street_Lamp_1 16.5 25
+@SPRITE D3_Street_Lamp_2 D3_Street_Lamp_2 41.75 25
+@SPRITE D3_Terraced_House_Potted_Plant_2 D3_Terraced_House_Potted_Plant_2 46.6875 24.875
+@SPRITE D3_Grass_Arch_2 D3_Grass_Arch_2 39.25 15
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 33.0625 16
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 44.75 19.25
+@SPRITE D3_Tree_4 D3_Tree_4 35.375 13.75
+@SPRITE D3_Tree_4 D3_Tree_4 39.9375 13.75
+@SPRITE D3_Tree_4 D3_Tree_4 46 13.75
+@SPRITE D3_Tree_4 D3_Tree_4 47.9375 13.75
+@SPRITE D3_Hanging_Clothes_5 D3_Hanging_Clothes_5 41.125 18
+@SPRITE D3_Hanging_Clothes_3 D3_Hanging_Clothes_3 45.25 17.6875
+@SPRITE D3_Tree_1 D3_Tree_1 48.875 18.5
+@SPRITE D3_Pigeon_1 D3_Pigeon_1 25.625 20.625
+@SPRITE D3_Pigeon_2 D3_Pigeon_2 26.625 20.5
+@SPRITE D3_Sign_5 D3_Sign_5 37.0625 25
+@SPRITE D3_Red_Flower_Bench D3_Red_Flower_Bench 24.5625 18
+@SPRITE D3_Sunflower_Bench D3_Sunflower_Bench 34.5625 17.8125
+@SPRITE D3_Tree_11 D3_Tree_11 17.25 26
+@SPRITE D3_Tree_4 D3_Tree_4 51.25 29
+@SPRITE D3_Hanging_Flowers_11 D3_Hanging_Flowers_11 27.25 29.625
+@SPRITE D3_Hanging_Flowers_11 D3_Hanging_Flowers_11 30.625 29.625
+@SPRITE D3_Bush_Potted_9 D3_Bush_Potted_9 7.9375 25
+@SPRITE D3_Bush_Potted_9 D3_Bush_Potted_9 46.375 25
+@SPRITE D3_Tree_4 D3_Tree_4 34 11.9375
+@SPRITE D3_Tree_4 D3_Tree_4 38.1875 11.9375
+@SPRITE D3_Tree_4 D3_Tree_4 42.375 11.9375
+@SPRITE D3_Tree_4 D3_Tree_4 47.75 11.9375
+@SPRITE D3_Grass_Arch_4 D3_Grass_Arch_4 37.5 26.9375
+@SPRITE D3_Tree_206 D3_Tree_206 35 31
+@SPRITE D3_Tree_206 D3_Tree_206 43 31
+@SPRITE D3_Tree_206 D3_Tree_206 35 33
+@SPRITE D3_Tree_206 D3_Tree_206 43 33
+@SPRITE D3_Tree_206 D3_Tree_206 35 35
+@SPRITE D3_Tree_206 D3_Tree_206 43 35
+@SPRITE D3_Tree_206 D3_Tree_206 35 37
+@SPRITE D3_Tree_206 D3_Tree_206 43 37
+@SPRITE D3_Tree_206 D3_Tree_206 33 39
+@SPRITE D3_Tree_206 D3_Tree_206 45 39
+@SPRITE D3_Tree_206 D3_Tree_206 45 47
+@SPRITE D3_Tree_206 D3_Tree_206 45 49
+@SPRITE D3_Tree_206 D3_Tree_206 45 51
+@SPRITE D3_Tree_206 D3_Tree_206 33 53
+@SPRITE D3_Tree_206 D3_Tree_206 45 53
+@SPRITE D3_Tree_206 D3_Tree_206 33 55
+@SPRITE D3_Tree_206 D3_Tree_206 45 55
+@SPRITE D3_Tree_230 D3_Tree_230 -0.375 36
+@SPRITE D3_Tree_214 D3_Tree_214 -0.0625 39.25
+@SPRITE D3_Tree_206 D3_Tree_206 0.25 48
+@SPRITE D3_Tree_194 D3_Tree_194 -0.375 50.75
+@SPRITE D3_Tree_237 D3_Tree_237 -0.0625 52
+@SPRITE D3_Tree_231 D3_Tree_231 0.25 54.75
+@SPRITE D3_Villa_4 D3_Villa_4 16.5 7
+@SPRITE D3_Large_Greenhouse_Example D3_Large_Greenhouse_Example 3 13
+@SPRITE D3_Potted_Flowers_1 D3_Potted_Flowers_1 19 4.25
+@SPRITE D3_Potted_Flowers_3 D3_Potted_Flowers_3 22 4.25
+@SPRITE D3_Potted_Flowers_2 D3_Potted_Flowers_2 25 4.25
+@SPRITE D3_Green_Watering_Can_Left_Full D3_Green_Watering_Can_Left_Full 14.5 3.25
+@SPRITE D3_Ground_Red_Shovel_Right D3_Ground_Red_Shovel_Right 8.5 3.25
+@SPRITE D3_Sprout_Tools_Shelf D3_Sprout_Tools_Shelf 16 3
+@SPRITE D3_Big_Sunflower_Vase D3_Big_Sunflower_Vase 24 3.25
+@SPRITE D3_Big_Pink_Flower_Vase D3_Big_Pink_Flower_Vase 12.5 9
+@SPRITE D3_Wood_Box_Full_3 D3_Wood_Box_Full_3 7.25 10
+@SPRITE D3_Red_Little_Bird_House D3_Red_Little_Bird_House 1 9.25
+@SPRITE D3_Flowers_Shelf_1 D3_Flowers_Shelf_1 3 3
+@SPRITE D3_Red_White_Wood_Storage D3_Red_White_Wood_Storage 37 3
+@SPRITE D3_Table_3 D3_Table_3 40.75 3.25
+@SPRITE D3_Box_9 D3_Box_9 44 3
+@SPRITE D3_Hanging_Clothes_3 D3_Hanging_Clothes_3 38.5 7
+@SPRITE D3_Blue_White_Wood_Storage D3_Blue_White_Wood_Storage 48 3.25
+@SPRITE D3_Table_1 D3_Table_1 51.75 3.5
+@SPRITE D3_Hanging_Clothes_7 D3_Hanging_Clothes_7 45.5 8
+@SPRITE D3_Wood_Box_Full_1 D3_Wood_Box_Full_1 55.25 3
+@SPRITE D3_Pergola_Example D3_Pergola_Example 57.5 3.5
+@SPRITE D3_Hanging_Clothes_5 D3_Hanging_Clothes_5 56 8.5
+@SPRITE D3_Bench_2 D3_Bench_2 41.5 8.25
+@SPRITE D3_Tree_1 D3_Tree_1 11.25 13.5
+@SPRITE D3_Tree_3 D3_Tree_3 11.5 17.5
+@SPRITE D3_Tree_1 D3_Tree_1 0.25 19
+@SPRITE D3_Tree_11 D3_Tree_11 53.5 13.25
+@SPRITE D3_Tree_1 D3_Tree_1 58.5 16.5
+@SPRITE D3_Tree_3 D3_Tree_3 56 12
+@SPRITE D3_Tree_4 D3_Tree_4 59 6.25
+@SPRITE D3_Tree_11 D3_Tree_11 0.25 5
+@SPRITE D3_Street_Lamp_1 D3_Street_Lamp_1 6.25 26
+@SPRITE D3_Street_Lamp_2 D3_Street_Lamp_2 53.5 26.1
+@SPRITE D3_Bench_2 D3_Bench_2 57.5 26
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 26 3
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 33 3
+@SPRITE D3_Potted_Flowers_5 D3_Potted_Flowers_5 61 26.25
+@SPRITE D3_Villa_Ladder_1 D3_Villa_Ladder_1 18 26.5
+@SPRITE D3_Parcel_ClockTools D3_Parcel_ClockTools 15.25 26
+@SPRITE D3_Parcel_Seeds D3_Parcel_Seeds 33.4 25.475
+@SPRITE D3_Parcel_Paint D3_Parcel_Paint 17 5
+@SPRITE D3_IvyGate D3_IvyGate 38 26.6 1 1
+@SPRITE D3_IvyGate_Keypad D3_IvyGate_Keypad 36.1 26
+@SPRITE D3_Villa_1 D3_Villa_1 1.5 46
+@SPRITE D3_Potted_Flowers_2 D3_Potted_Flowers_2 8 45.875
+@SPRITE D3_Mailbox_1 D3_Mailbox_1 10.5 45.75
+@SPRITE D3_Blue_White_Wood_Storage D3_Blue_White_Wood_Storage 12.5 49.5
+@SPRITE D3_Brown_Wood_Storage D3_Brown_Wood_Storage 20.5 49.5
+@SPRITE D3_Meridian_Crates_1 D3_Meridian_Crates_1 16 48.5
+@SPRITE D3_Meridian_Crates_2 D3_Meridian_Crates_2 18 49
+@SPRITE D3_Meridian_Box_1 D3_Meridian_Box_1 16.25 46.25
+@SPRITE D3_Meridian_Cart D3_Meridian_Cart 19.5 46.25
+@SPRITE D3_Meridian_Parcel D3_Meridian_Parcel 20.5 46.9
+@SPRITE D3_Red_Brown_Wood_Storage D3_Red_Brown_Wood_Storage 26 46
+@SPRITE D3_Villa_Ladder_2 D3_Villa_Ladder_2 29.5 46.5
+@SPRITE D3_Villa_Ladder_1 D3_Villa_Ladder_1 30.5 46.5
+@SPRITE D3_Marco_Paint_1 D3_Marco_Paint_1 31.5 46.25
+@SPRITE D3_Marco_Paint_2 D3_Marco_Paint_2 33 46.5
+@SPRITE D3_Marco_Paint_3 D3_Marco_Paint_3 32 47.75
+@SPRITE D3_Small_Greenhouse_Example D3_Small_Greenhouse_Example 45 46
+@SPRITE D3_Small_Sprout_2 D3_Small_Sprout_2 50.25 46.5
+@SPRITE D3_Medium_Sprout_3 D3_Medium_Sprout_3 51.25 46.5
+@SPRITE D3_Small_Sprout_4 D3_Small_Sprout_4 52.25 46.5
+@SPRITE D3_Medium_Sprout_5 D3_Medium_Sprout_5 53.25 46.5
+@SPRITE D3_Small_Sprout_6 D3_Small_Sprout_6 54.25 46.5
+@SPRITE D3_Medium_Sprout_3 D3_Medium_Sprout_3 50.25 47.75
+@SPRITE D3_Small_Sprout_4 D3_Small_Sprout_4 51.25 47.75
+@SPRITE D3_Medium_Sprout_5 D3_Medium_Sprout_5 52.25 47.75
+@SPRITE D3_Small_Sprout_6 D3_Small_Sprout_6 53.25 47.75
+@SPRITE D3_Medium_Sprout_7 D3_Medium_Sprout_7 54.25 47.75
+@SPRITE D3_Small_Sprout_4 D3_Small_Sprout_4 50.25 49
+@SPRITE D3_Medium_Sprout_5 D3_Medium_Sprout_5 51.25 49
+@SPRITE D3_Small_Sprout_6 D3_Small_Sprout_6 52.25 49
+@SPRITE D3_Medium_Sprout_7 D3_Medium_Sprout_7 53.25 49
+@SPRITE D3_Small_Sprout_1 D3_Small_Sprout_1 54.25 49
+@SPRITE D3_Green_Watering_Can_Right_Full D3_Green_Watering_Can_Right_Full 49.25 46.25
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 7 43
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 19 43
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 31 43
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 48.5 43
+@SPRITE D3_Bench_2 D3_Bench_2 31.75 42.75
+# Green verge along the road to District 4
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 36 46.25
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 43 46.25
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 36 52.5
+@SPRITE D3_Street_Lamp_5 D3_Street_Lamp_5 43 52.5
+@SPRITE D2_Flower_Bush_1 D2_Flower_Bush_1 35 41
+@SPRITE FS_City_Flower_Bush_3 FS_City_Flower_Bush_3 43 41
+@SPRITE FS_City_Flower_Bush_3 FS_City_Flower_Bush_3 35 50.75
+@SPRITE D2_Flower_Bush_1 D2_Flower_Bush_1 43 50.75
+@SPRITE D2_Flower_Bush_1 D2_Flower_Bush_1 35 56.75
+@SPRITE FS_City_Flower_Bush_3 FS_City_Flower_Bush_3 43 56.75
+@SPRITE D2_Flowers_1 D2_Flowers_1 35.25 47.5
+@SPRITE D2_Flowers_3 D2_Flowers_3 44.25 48
+@SPRITE D2_Flowers_2 D2_Flowers_2 35.5 54
+@SPRITE D2_Flowers_1 D2_Flowers_1 44 54.5
+@SPRITE D2_Flowers_2 D2_Flowers_2 35.75 39
+@SPRITE D2_Flowers_3 D2_Flowers_3 43.5 39.25
+# Tree line closing the clearing behind the Old Town yard
+@SPRITE D3_Tree_206 D3_Tree_206 9.375 48.5
+@SPRITE D3_Tree_231 D3_Tree_231 9.625 50.75
+@SPRITE D3_Tree_206 D3_Tree_206 10.25 53.25
+@SPRITE D3_Tree_214 D3_Tree_214 12 53.75
+@SPRITE D3_Tree_230 D3_Tree_230 13.75 53.25
+@SPRITE D3_Tree_231 D3_Tree_231 15.5 53.75
+@SPRITE D3_Tree_237 D3_Tree_237 17.25 53.25
+@SPRITE D3_Tree_194 D3_Tree_194 19 53.75
+@SPRITE D3_Tree_206 D3_Tree_206 20.75 53.25
+@SPRITE D3_Tree_214 D3_Tree_214 22.5 53.75
+@SPRITE D3_Tree_230 D3_Tree_230 24.25 53.25
+@SPRITE D3_Tree_231 D3_Tree_231 26 53.75
+@SPRITE D3_Tree_237 D3_Tree_237 27.75 53.25
+@SPRITE D3_Tree_194 D3_Tree_194 29.5 53.75
+@SPRITE D3_Tree_206 D3_Tree_206 31.25 53.25
+@SPRITE D3_Tree_231 D3_Tree_231 11.125 54.75
+@SPRITE D3_Tree_237 D3_Tree_237 12.875 54.75
+@SPRITE D3_Tree_194 D3_Tree_194 14.625 54.75
+@SPRITE D3_Tree_206 D3_Tree_206 16.375 54.75
+@SPRITE D3_Tree_214 D3_Tree_214 18.125 54.75
+@SPRITE D3_Tree_230 D3_Tree_230 19.875 54.75
+@SPRITE D3_Tree_231 D3_Tree_231 21.625 54.75
+@SPRITE D3_Tree_237 D3_Tree_237 23.375 54.75
+@SPRITE D3_Tree_194 D3_Tree_194 25.125 54.75
+@SPRITE D3_Tree_206 D3_Tree_206 26.875 54.75
+@SPRITE D3_Tree_214 D3_Tree_214 28.625 54.75
+@SPRITE D3_Tree_230 D3_Tree_230 30.375 54.75
+@SPRITE D3_Tree_231 D3_Tree_231 32.125 54.75
+
+@MARKER Vera 31 24
+@MARKER Marco 13 25
+@MARKER Elia 20 5
+@MARKER Parcel_Seeds_AtVera 33 25
+@MARKER Parcel_ClockTools_AtMarco 16 26
+@MARKER Parcel_Paint_AtElia 18 5
+@MARKER Keypad_IvyGate 36 26
+@MARKER Gate_ClockTower 40 27
+
+GRID
+#####################################______#####################
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+_______________________________________________________xxxxxxxx#
+_______________________________________________________xxxxxxxx#
+_______x___________x___________x_________________x_____xxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx______xxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx_____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____xxxxxxxxxxxxxxxxxxxxx#
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx____xxxxxxxxxxxxxxxxxxxxx#
+________x_____xx_x__x_____x______xx__x____x_x_xxxx_____________#
+===============================================================#
+---------------------------------------------------------------#
+===============================================================#
+_______________________________________________________________#
+_______________________________________________________________#
+_x______________________xx________xx_________x_________________#
+________________________xx________xx______________x____________#
+___xxxxxxxx___x________________________________________________#
+___xxxxxxxx______________________x__________________________x__#
+___xxxxxxxx_____xxxxxxxxxx_____________x_x_____________________#
+___xxxxxxxx_____xxxxxxxxxx____________x___x______xx____________#
+___xxxxxxxx_x___xxxxxxxxxx_____________________________x_______#
+________________xxxxxxxxxx___________x___x___x____x_______x____#
+________________xxxxxxxxxx_____________________________________#
+_______xxx______xxxxxxxxxx_____________________________________#
+_x___________x__xxxxxxxxxx_____________________________________#
+________________xxxxxxxxxx_______________xxxx__________________#
+________________xxxxxxxxxx_____________________________________#
+______________________________________________________x_______x#
+_x_______________xx____________________________________________#
+_____________________________________xxx________xxx____________#
+___xx___________xxx_____x_x______x___xxxxxxxxx__xxxxxxxxxxxxxx_#
+_______________________________________________________________#
+_______________________________________________________________#
+################################################################
