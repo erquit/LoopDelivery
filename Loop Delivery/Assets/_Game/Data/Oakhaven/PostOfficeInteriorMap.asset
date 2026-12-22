@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa3589c61ece35f4e8eee1fd143393f7, type: 3}
+  m_Name: PostOfficeInteriorMap
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
+  worldBounds:
+    serializedVersion: 2
+    x: -12
+    y: -8
+    width: 24
+    height: 16
+  paths: []
+  art: {fileID: 21300000, guid: b1cdeac781b1648489de51c114d979ab, type: 3}
+  stops:
+  - id: OfficeExit
+    label: Fountain Square
+    leadsTo: Main
+    position: {x: 0, y: -6.875}
+    hidden: 0
+  - id: Counter
+    label: "Beppe \xB7 Counter"
+    leadsTo: 
+    position: {x: 0, y: 0.1875}
+    hidden: 0
+  - id: Parcel
+    label: Unclaimed parcel
+    leadsTo: 
+    position: {x: -9.125, y: -1.3125}
+    hidden: 0
+  - id: Board
+    label: Lost property
+    leadsTo: 
+    position: {x: 9.1875, y: -1.3125}
+    hidden: 0
+  hasBridge: 0
+  bridgeWest: {x: 0, y: 0}
+  bridgeEast: {x: 0, y: 0}

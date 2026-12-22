@@ -1,0 +1,16 @@
+M, DownArrow, Enter, M → Bike
+Main/OfficeDoor + E → PostOfficeInterior/Arrival   lock Bike   landing error 0.000
+PostOfficeInterior/OfficeExit + E → Main/DepotArrival   lock Bike   landing error 0.000
+Main/DocksRoad + E → CanalDocks/FromSquare   lock Bike   landing error 0.000
+CanalDocks/GinoDoor + E → GinoHouseInterior/Arrival   lock Bike   landing error 0.000
+GinoHouseInterior/GinoExit + E → CanalDocks/GinoArrival   lock Bike   landing error 0.000
+CanalDocks/OldRoad + E → OldTown/FromCanal   lock Bike   landing error 0.000
+OldTown/MeridianDoor + E → MeridianAtelierInterior/Arrival   lock Bike   landing error 0.000
+MeridianAtelierInterior/AtelierExit + E → OldTown/MeridianArrival   lock Bike   landing error 0.000
+OldTown/Gate + E → ClockTowerHill/FromGate   lock Bike   landing error 0.000
+ClockTowerHill/TowerDoor + E → ClockTowerWorkshop/Arrival   lock Bike   landing error 0.000
+ClockTowerWorkshop/WorkshopExit + E → ClockTowerHill/TowerArrival   lock Bike   landing error 0.000
+ClockTowerHill/HillRoad + E → OldTown/FromHill   lock Bike   landing error 0.000
+OldTown/OldRoadWest + E → CanalDocks/FromOld   lock Bike   landing error 0.000
+CanalDocks/SquareRoad + E → Main/FromDocks   lock Bike   landing error 0.000
+PASS • 14 passages, all eight scenes • lock retained

@@ -19,6 +19,8 @@ public class PlayerInteractor : MonoBehaviour
     public LayerMask InteractableLayer => interactableLayer;
     public float ProbeDistance => probeDistance;
     public float ProbeRadius => probeRadius;
+    // A town session supplies its own target selection so the prompt and E always agree.
+    public System.Action TownInteraction { get; set; }
 
     private void Awake()
     {
@@ -28,6 +30,11 @@ public class PlayerInteractor : MonoBehaviour
     private void OnInteract()
     {
         if (Time.timeScale <= 0f || GameManager.isResetting) return;
+        if (TownInteraction != null)
+        {
+            TownInteraction();
+            return;
+        }
         Collider2D target = FindActiveTargetCollider();
         if (target == null) return;
 

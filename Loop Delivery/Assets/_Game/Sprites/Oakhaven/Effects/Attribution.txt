@@ -1,0 +1,5 @@
+Fountain.png, Hours.png and Minutes.png use the original Modern Exteriors animation sheets by LimeZu. The source paths are indexed in the team's Scene_Kit/Sources.json.
+
+Fire.png and Smoke.png are cropped from Smoke & Fire Animated Particle (16x16) by KnoblePersona. Smoke uses the top two rows, and fire uses the bottom two rows. Frame pixels and order are unchanged.
+Source: https://opengameart.org/content/smoke-fire-animated-particle-16x16
+License: Creative Commons Attribution 3.0 Unported (CC BY 3.0), https://creativecommons.org/licenses/by/3.0/

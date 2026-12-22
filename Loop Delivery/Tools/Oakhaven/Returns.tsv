@@ -1,0 +1,29 @@
+id	return
+parcel.claim	Arthur Finch, Clock Tower. That's the name I gave Beppe. Time to take the parcel.
+rosa.early	Back with that valve, love? The oven's still quiet for now.
+rosa.late	There you are again. Let me sign for that valve before you go.
+ivo	Still got those maps for me? The pigeon and I are ready for them.
+ivo.none	Any news about my street maps? The pigeon is starting to look dizzy.
+marta	Found the wheel again? The forms can wait while I sign.
+marta.none	Still no wheel? Never mind. What's another form?
+nico.intro	Any luck with my board? Blue deck, three scratches, one crooked sun.
+nico.bearings	Still need that signature? Here, pass me the bearings.
+teo.coffee	Got a minute now? I kept Ada's coffee hot for you.
+ada.gelato	There's that coffee again! The lemon gelato for Teo is right here.
+teo.finish	Changed your mind about sharing that gelato? I saw the sun in your book.
+gino.reel	Shall we try that again? Here's where I sign for my reel.
+gino.photo	Still looking for that combination? It's my old green-basket bike.
+simo.sign	Back with lunch and the photograph? I've still got the pen.
+vera.swap	Ready to help now? We can start with the seeds.
+elia.swap	Back for Marco's paint? I'll trade you for my seeds.
+marco.swap	Good, you're back. Vera's tools for my paint, remember?
+vera.ledger	Back to check the ledger? I've kept the page open for you.
+arthur.deliver	Glad you're back. Come in with that mainspring while there's time.
+arthur.switch	Still looking? The blue console is in the workshop. I'll wait.
+fisherman	Back for the rest? The bridge lifts at {up} and drops at {down}. Now, about that repairer…
+board.borrow	Back for the blue board? Remind me who left it.
+parcel.look	Same torn label. The sun mark is the only bit I can make out.
+tower.late	Still closed for the clock test. Next collection on Wednesday.
+wed.twins	Where were we? Two cups at the same counter. How long has it been?
+wed.brothers	Come look again. We found the very spot in the photo.
+wed.marta	Say it again, please. It's really Wednesday?

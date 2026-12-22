@@ -18,6 +18,31 @@ public class PackageListItem : MonoBehaviour
     private MinimapController minimap;
     private MinimapLandmark targetLandmark;
 
+    internal void RouteRow(string number, string destination, bool signed, string target,
+        string pinned, Action<string> select)
+    {
+        idText.text = number;
+        idText.enableAutoSizing = true;
+        idText.fontSizeMax = 32;
+        idText.fontSizeMin = 19;
+        destinationText.text = destination;
+        pinButton.onClick.RemoveAllListeners();
+        pinButton.onClick.AddListener(() => select(target));
+        pinButton.interactable = !string.IsNullOrEmpty(target);
+        bool locked = target != null && target == pinned;
+        pinButton.GetComponent<Image>().color = !pinButton.interactable ? DisabledBg : locked ? PinnedBg : InkBg;
+        pinButtonText.text = locked ? "Pinned" : pinButton.interactable ? "Pin Location" : signed ? "Signed" : "";
+        idText.color = signed ? InkBg : PinnedBg;
+    }
+
+    internal void FocusRow(bool focus)
+    {
+        var outline = GetComponent<Outline>();
+        if (outline) outline.effectColor = focus ? PinnedBg : new Color32(179,146,83,255);
+    }
+
+    internal Button PinButton => pinButton;
+
     public void Setup(ParcelDataSO parcel) => Setup(parcel, 1);
 
     public void Setup(ParcelDataSO parcel, int fallbackIndex)

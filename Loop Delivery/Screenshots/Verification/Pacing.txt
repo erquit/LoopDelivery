@@ -1,0 +1,32 @@
+Route survey • lengths in tiles across static collision, bridge down
+Inspector speeds (tiles/sec) and clock (game minutes/sec)
+Walk 2.85   Skate 4.00   Bike 5.25   Clock 1.140
+  36.0   Main DepotArrival Rosa
+  71.9   Main DepotArrival DocksRoad
+  72.4   Main DepotArrival Bike DocksRoad
+  84.7   Main DepotArrival Bike Rosa DocksRoad
+  84.7   Main DepotArrival Rosa DocksRoad
+ 146.9   Main DepotArrival Rosa Ivo Marta Nico OfficeDoor
+ 291.8   Main DepotArrival Nico Ivo Teo Ada Teo Marta Rosa OfficeDoor
+  52.2   CanalDocks FromSquare BridgeEast
+  83.3   CanalDocks FromSquare OldRoad
+  43.7   CanalDocks FromSquare GinoDoor
+  38.8   CanalDocks GinoArrival BridgeEast
+ 135.9   CanalDocks GinoArrival Fisherman Simo Clipboard GinoDoor
+  99.7   CanalDocks GinoArrival Simo Clipboard GinoDoor
+  67.7   OldTown FromCanal Gate
+ 110.7   OldTown FromCanal Vera Elia Marco MeridianDoor
+  20.2   OldTown MeridianArrival Gate
+  40.9   ClockTowerHill FromGate TowerDoor
+   9.6   PostOfficeInterior Parcel OfficeExit
+   9.8   GinoHouseInterior Arrival Gino GinoExit
+  12.4   MeridianAtelierInterior Arrival Ledger AtelierExit
+   7.9   ClockTowerWorkshop Arrival Console
+Uninterrupted earliest arrivals • excludes reading, unlocking, turns and route finding
+Walk   direct      cross by 07:49    tower 08:45    263.7 tiles    92.5 s
+Walk   via Rosa    cross by 07:54    tower 08:50    276.5 tiles    97.0 s
+Skate  direct      cross by 07:35    tower 08:15    263.7 tiles    65.9 s
+Skate  via Rosa    cross by 07:39    tower 08:18    276.5 tiles    69.1 s
+Bike   direct      cross by 07:27    tower 07:57    264.2 tiles    50.3 s
+Bike   via Rosa    cross by 07:29    tower 08:00    276.5 tiles    52.7 s
+Walk to Rosa 07:14

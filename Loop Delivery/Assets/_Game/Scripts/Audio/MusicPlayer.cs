@@ -12,6 +12,20 @@ public class MusicPlayer : MonoBehaviour
     private AudioSource incomingSource;
     private Coroutine transitionCoroutine;
     private float targetVolume = 0.2f;
+    private float activeLevel;
+    private float incomingLevel;
+
+    // Route ambience can move out of the way of a receipt without cancelling a crossfade.
+    // The title and legacy scenes use unity gain.
+    public float SceneGain { get; set; } = 1f;
+
+    private void LateUpdate()
+    {
+        if (activeSource == null || incomingSource == null) return;
+        float gain = Mathf.Clamp01(SceneGain);
+        activeSource.volume = activeLevel * gain;
+        incomingSource.volume = incomingLevel * gain;
+    }
 
     public AudioClip CurrentClip => activeSource != null ? activeSource.clip : null;
 
@@ -59,6 +73,12 @@ public class MusicPlayer : MonoBehaviour
         if (clip == null) return;
         targetVolume = Mathf.Clamp01(volume);
 
+        if (incomingSource.clip == clip && incomingSource.isPlaying)
+        {
+            // Moving indoors while a district is still fading in should not restart its music.
+            return;
+        }
+
         if (activeSource.clip == clip && activeSource.isPlaying)
         {
             // Keep playing seamlessly from current timestamp; smoothly restore volume if ducked.
@@ -69,13 +89,14 @@ public class MusicPlayer : MonoBehaviour
         if (!activeSource.isPlaying)
         {
             activeSource.clip = clip;
+            activeLevel = 0f;
             activeSource.volume = 0f;
             activeSource.Play();
             StartTransition(FadeVolumeRoutine(targetVolume, Mathf.Max(0.2f, transitionSeconds * 0.5f)));
             return;
         }
 
-        StartTransition(CrossfadeRoutine(clip, targetVolume, Mathf.Max(0.2f, transitionSeconds)));
+        StartTransition(CrossfadeRoutine(clip, Mathf.Max(0.2f, transitionSeconds)));
     }
 
     public void DuckVolume(float volumeFactor, float duration)
@@ -89,7 +110,7 @@ public class MusicPlayer : MonoBehaviour
     {
         targetVolume = Mathf.Clamp01(volume);
         if (transitionCoroutine == null && activeSource != null && activeSource.isPlaying)
-            activeSource.volume = targetVolume;
+            activeLevel = targetVolume;
     }
 
     private void StartTransition(IEnumerator routine)
@@ -104,34 +125,37 @@ public class MusicPlayer : MonoBehaviour
         if (incomingSource.isPlaying)
             incomingSource.Stop();
 
-        float startVolume = activeSource.volume;
+        incomingLevel = 0f;
+        float startVolume = activeLevel;
         for (float t = 0f; t < duration; t += Time.unscaledDeltaTime)
         {
-            activeSource.volume = Mathf.Lerp(startVolume, destinationVolume, t / duration);
+            activeLevel = Mathf.Lerp(startVolume, destinationVolume, t / duration);
             yield return null;
         }
-        activeSource.volume = destinationVolume;
+        activeLevel = destinationVolume;
         transitionCoroutine = null;
     }
 
-    private IEnumerator CrossfadeRoutine(AudioClip nextClip, float nextVolume, float duration)
+    private IEnumerator CrossfadeRoutine(AudioClip nextClip, float duration)
     {
+        incomingLevel = 0f;
         incomingSource.clip = nextClip;
         incomingSource.volume = 0f;
         incomingSource.Play();
 
-        float startVol = activeSource.volume;
+        float startVol = activeLevel;
         for (float t = 0f; t < duration; t += Time.unscaledDeltaTime)
         {
             float p = Mathf.Clamp01(t / duration);
-            activeSource.volume = Mathf.Lerp(startVol, 0f, p);
-            incomingSource.volume = Mathf.Lerp(0f, nextVolume, p);
+            activeLevel = Mathf.Lerp(startVol, 0f, p);
+            incomingLevel = Mathf.Lerp(0f, targetVolume, p);
             yield return null;
         }
 
         activeSource.volume = 0f;
         activeSource.Stop();
-        incomingSource.volume = nextVolume;
+        activeLevel = targetVolume;
+        incomingLevel = 0f;
 
         (activeSource, incomingSource) = (incomingSource, activeSource);
         transitionCoroutine = null;

@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop Delivery · Play Mode gallery</title>
+<style>
+@font-face{font-family:Type;src:url("../Assets/_Game/UI/Fonts/Oakhaven/AtkinsonHyperlegible-Regular.ttf")}
+@font-face{font-family:Display;src:url("../Assets/_Game/UI/Fonts/Oakhaven/Jersey10-Regular.ttf")}
+:root{--ink:#1d4037;--deep:#13372f;--seal:#993b2b;--gold:#e8bc5c;--paper:#f8efd9;--line:#cbb78b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.45 Type,system-ui,sans-serif}
+header{background:var(--deep);color:#fff7e2;border-bottom:5px solid var(--gold)}
+main,header .wrap,footer .wrap{max-width:1392px;margin:auto;padding:30px 4vw}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+h1,h2,h3,summary,p{margin:0}
+h1,h2,h3,summary{font:normal 43px/1 Display,Georgia,serif}
+h1{font-size:clamp(58px,7vw,91px);letter-spacing:.01em}
+h2{font-size:clamp(33px,4vw,47px)}
+h3{font-size:31px}
+header b,.tag{font:bold 13px/1.4 Type,system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+header b{color:var(--gold)}
+.tag{color:var(--seal);margin-bottom:5px}
+.postmark{padding:10px 21px;text-align:center;border:4px double var(--gold);color:var(--gold);transform:rotate(3deg);font:29px/1.15 Display,Georgia,serif}
+.postmark small{display:block;font:14px Type,system-ui,sans-serif;letter-spacing:.09em}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--seal)}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid #d97426;outline-offset:4px}
+nav,.links{display:flex;flex-wrap:wrap;gap:9px 26px}
+nav{padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px}
+nav a{font-size:18px}
+section,details{margin:0 0 42px;scroll-margin-top:22px}
+p{margin-top:7px;max-width:76ch}
+.grid,.sounds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;margin-top:18px}
+figure{margin:0;min-width:0;background:#fff9e8;border:2px solid var(--ink);box-shadow:4px 5px 0 #ddca9f}
+figure a{display:block;cursor:zoom-in}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;image-rendering:pixelated;background:#203d39}
+figcaption{border-top:2px solid var(--ink);padding:10px 13px;display:flex;gap:.8em;align-items:baseline}
+figcaption span{color:var(--seal);font-size:15px;font-variant-numeric:tabular-nums}
+figure:hover,figure:focus-within{border-color:var(--seal)}
+.sounds{grid-template-columns:repeat(auto-fit,minmax(min(275px,100%),1fr));gap:20px}
+.sounds article{border-top:2px solid var(--ink);padding:14px 0 0}
+.sounds p{margin:3px 0 12px;font-size:16px}
+audio{display:block;width:100%;height:44px}
+details{border-block:1px solid var(--line);padding-block:17px}
+summary{font-size:clamp(29px,3.8vw,40px);cursor:pointer}
+summary::marker{font-size:21px;color:var(--seal)}
+details section{margin:30px 0 15px}
+details section h2{font-size:33px}
+details details{margin:26px 0 4px}
+details details summary{font-size:30px}
+.records{border-left:6px solid var(--seal);padding:15px 20px;background:#fff8e6}
+.records h2{font-size:34px}
+.links{margin-top:14px;gap:10px 22px}
+footer{border-top:2px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:17px;padding-block:20px}
+dialog{background:var(--deep);color:#fffaf0;border:1px solid var(--gold);width:fit-content;max-width:99vw;max-height:99dvh;padding:9px}
+dialog::backdrop{background:rgba(9,24,24,.94)}
+dialog img{display:block;object-fit:contain;width:auto;max-width:95vw;max-height:calc(95dvh - 82px);margin:auto;image-rendering:pixelated}
+.strip{display:flex;align-items:center;gap:10px;padding:8px 0 0;flex-wrap:wrap}
+.strip a{color:var(--gold);margin-left:auto}
+button{color:var(--ink);background:var(--paper);border:0;font:inherit;cursor:pointer;padding:7px 12px}
+button:hover{background:var(--gold)}
+@media(max-width:770px){.grid{grid-template-columns:1fr}.postmark{display:none}header .wrap,main{padding-block:22px}nav{gap:10px 19px}.strip span{width:100%;font-size:15px}dialog img{max-height:calc(93dvh - 120px)}}
+</style></head>
+<body id="top">
+<header><div class="wrap"><div><b>Oakhaven Express &nbsp; / &nbsp; Play Mode</b>
+<h1>Loop Delivery</h1>
+<p>Choose a photograph to enlarge it. Use the arrow keys to browse and Esc to close.</p>
+</div><div class="postmark" aria-hidden="true">TUE &nbsp; 23:59<small>OAKHAVEN POST</small></div></div></header>
+<main><nav aria-label="Gallery sections">
+<a href="#map">Wayfinding</a><a href="#route">Districts and interiors</a><a href="#audio">Listen</a>
+<a href="#start">Menus</a><a href="#ledger">Notebook</a><a href="#shift">Tuesdays</a>
+<a href="#ending">Wednesday</a><a href="#checks">Test reports</a></nav>
+<section id="map">
+<div class="tag">01 &nbsp; / &nbsp; Wayfinding</div>
+<h2>Finding Rosa’s bakery</h2>
+<p>Select a delivery in Tab or choose a stop in M and press Enter. The courier portrait shows where you are. A red route, compass and edge arrow lead to the locked stop.</p>
+<div class="grid">
+  <figure><a href="Phase4/Arrow.png"><img width="1920" height="1080" src="Phase4/Arrow.png" alt="Street view · Direction and distance to Rosa"></a>
+  <figcaption><span>01</span>Street view · Direction and distance to Rosa</figcaption></figure>
+  <figure><a href="Phase4/Map.png"><img width="1920" height="1080" src="Phase4/Map.png" alt="M · The courier and the locked bakery route"></a>
+  <figcaption><span>02</span>M · The courier and the locked bakery route</figcaption></figure>
+  <figure><a href="Phase4/Today.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Today.png" alt="Tab · Today’s mail and destination pins"></a>
+  <figcaption><span>03</span>Tab · Today’s mail and destination pins</figcaption></figure>
+  <figure><a href="Phase4/Memories.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Memories.png" alt="Tab · I Remember and the saved codes"></a>
+  <figcaption><span>04</span>Tab · I Remember and the saved codes</figcaption></figure>
+</div>
+</section>
+<section id="route">
+<div class="tag">02 &nbsp; / &nbsp; Oakhaven</div>
+<h2>Four districts, four front doors</h2>
+<p>Each street is paired with its interior. These are Game View captures from the continuous keyboard route.</p>
+<div class="grid">
+  <figure><a href="Phase4/Square.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Square.png" alt="Fountain Square · Ivo’s bookshop"></a>
+  <figcaption><span>01</span>Fountain Square · Ivo’s bookshop</figcaption></figure>
+  <figure><a href="Phase4/PostOffice.png"><img loading="lazy" width="1920" height="1080" src="Phase4/PostOffice.png" alt="Post Office · The morning dispatch"></a>
+  <figcaption><span>02</span>Post Office · The morning dispatch</figcaption></figure>
+  <figure><a href="Phase4/Docks.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Docks.png" alt="Canal Docks · West bank of the drawbridge"></a>
+  <figcaption><span>03</span>Canal Docks · West bank of the drawbridge</figcaption></figure>
+  <figure><a href="Phase4/CanalHouse.png"><img loading="lazy" width="1920" height="1080" src="Phase4/CanalHouse.png" alt="Gino’s Canal House · The fishing reel"></a>
+  <figcaption><span>04</span>Gino’s Canal House · The fishing reel</figcaption></figure>
+  <figure><a href="Phase4/OldTown.png"><img loading="lazy" width="1920" height="1080" src="Phase4/OldTown.png" alt="Old Town · Elia’s garden"></a>
+  <figcaption><span>05</span>Old Town · Elia’s garden</figcaption></figure>
+  <figure><a href="Phase4/Atelier.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Atelier.png" alt="Meridian House Atelier · Vera’s ledger"></a>
+  <figcaption><span>06</span>Meridian House Atelier · Vera’s ledger</figcaption></figure>
+  <figure><a href="Phase4/Hill.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Hill.png" alt="Clock Tower Hill · Arthur’s front steps"></a>
+  <figcaption><span>07</span>Clock Tower Hill · Arthur’s front steps</figcaption></figure>
+  <figure><a href="Phase4/Workshop.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Workshop.png" alt="Clock Tower Workshop · The stabilizer"></a>
+  <figcaption><span>08</span>Clock Tower Workshop · The stabilizer</figcaption></figure>
+</div>
+</section>
+<section id="audio"><div class="tag">03 &nbsp; / &nbsp; Recorded in Play Mode</div><h2>Sounds of Oakhaven</h2>
+<p>Compare the two surfaces, then listen for Tuesday’s delivery order in the Wednesday staff pass. These mono excerpts come from the game’s audio listener.</p>
+<div class="sounds">
+<article><h3>Stone paving</h3><p>Footsteps in Fountain Square</p>
+<audio aria-label="Stone paving" controls preload="none" src="Phase4/Stone.wav"><a href="Phase4/Stone.wav">Play WAV</a></audio></article>
+<article><h3>Wooden deck</h3><p>Crossing the canal bridge</p>
+<audio aria-label="Wooden deck" controls preload="none" src="Phase4/Crossing.wav"><a href="Phase4/Crossing.wav">Play WAV</a></audio></article>
+<article><h3>Skateboard</h3><p>Blue deck on the way to Rosa</p>
+<audio aria-label="Skateboard" controls preload="none" src="Phase4/Board.wav"><a href="Phase4/Board.wav">Play WAV</a></audio></article>
+<article><h3>Bicycle</h3><p>Bell and spokes on the east road</p>
+<audio aria-label="Bicycle" controls preload="none" src="Phase4/Bicycle.wav"><a href="Phase4/Bicycle.wav">Play WAV</a></audio></article>
+<article><h3>Morning barge</h3><p>Bell and horn at 08:15</p>
+<audio aria-label="Morning barge" controls preload="none" src="Phase4/Barge.wav"><a href="Phase4/Barge.wav">Play WAV</a></audio></article>
+<article><h3>First light</h3><p>The clock passes midnight</p>
+<audio aria-label="First light" controls preload="none" src="Phase4/FirstLight.wav"><a href="Phase4/FirstLight.wav">Play WAV</a></audio></article>
+<article><h3>Tuesday receipt</h3><p>Bearings, maps, date wheel, valve</p>
+<audio aria-label="Tuesday receipt" controls preload="none" src="Phase4/SignOff.wav"><a href="Phase4/SignOff.wav">Play WAV</a></audio></article>
+<article><h3>Wednesday staff pass</h3><p>Four signatures resolve on a fifth sound</p>
+<audio aria-label="Wednesday staff pass" controls preload="none" src="Phase4/DayTwo.wav"><a href="Phase4/DayTwo.wav">Play WAV</a></audio></article>
+</div></section>
+<details id="start"><summary>Title, settings and the opening minute</summary>
+<div class="grid">
+  <figure><a href="Phase4/Title.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Title.png" alt="Title screen · First shift"></a>
+  <figcaption><span>01</span>Title screen · First shift</figcaption></figure>
+  <figure><a href="Phase4/Controls.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Controls.png" alt="Settings · Keyboard bindings"></a>
+  <figcaption><span>02</span>Settings · Keyboard bindings</figcaption></figure>
+  <figure><a href="Phase4/Hook.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Hook.png" alt="Tuesday · The last parcel at 23:59"></a>
+  <figcaption><span>03</span>Tuesday · The last parcel at 23:59</figcaption></figure>
+  <figure><a href="Phase4/Pause.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Pause.png" alt="Escape · Pause menu"></a>
+  <figcaption><span>04</span>Escape · Pause menu</figcaption></figure>
+</div>
+</details>
+<details id="ledger"><summary>Courier Ledger and navigation</summary>
+<p>The original Tab menu holds the day’s parcels, current favors and remembered clues.</p>
+<div class="grid">
+  <figure><a href="Phase3/Journal.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Journal.png" alt="Notebook · I Remember"></a>
+  <figcaption><span>01</span>Notebook · I Remember</figcaption></figure>
+  <figure><a href="Phase3/Packages.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Packages.png" alt="Packages · Today"></a>
+  <figcaption><span>02</span>Packages · Today</figcaption></figure>
+  <figure><a href="Phase3/Tasks.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Tasks.png" alt="Tasks and favors"></a>
+  <figcaption><span>03</span>Tasks and favors</figcaption></figure>
+  <figure><a href="Phase3/WaitPreview.png"><img loading="lazy" width="1920" height="1080" src="Phase3/WaitPreview.png" alt="Preview before waiting"></a>
+  <figcaption><span>04</span>Preview before waiting</figcaption></figure>
+  <figure><a href="Phase3/Restart.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Restart.png" alt="Confirm the rewind"></a>
+  <figcaption><span>05</span>Confirm the rewind</figcaption></figure>
+  <figure><a href="Phase3/Reminders.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Reminders.png" alt="Saved discoveries"></a>
+  <figcaption><span>06</span>Saved discoveries</figcaption></figure>
+  <figure><a href="Phase3/Map.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Map.png" alt="M · Choose another stop"></a>
+  <figcaption><span>07</span>M · Choose another stop</figcaption></figure>
+  <figure><a href="Phase3/Arrow.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Arrow.png" alt="Rosa locked from the Notebook"></a>
+  <figcaption><span>08</span>Rosa locked from the Notebook</figcaption></figure>
+</div>
+</details>
+<details id="shift"><summary>Four Tuesdays · Story spoilers</summary>
+<p>An accelerated Play Mode check visited both bakery outcomes and the exact opening and closing times.</p>
+<div class="grid">
+  <figure><a href="Phase3/Hook.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Hook.png" alt="23:59 · Time to close"></a>
+  <figcaption><span>01</span>23:59 · Time to close</figcaption></figure>
+  <figure><a href="Phase3/TornLabel.png"><img loading="lazy" width="1920" height="1080" src="Phase3/TornLabel.png" alt="The mark on parcel #0000"></a>
+  <figcaption><span>02</span>The mark on parcel #0000</figcaption></figure>
+  <figure><a href="Phase3/Fog.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Fog.png" alt="The first rewind"></a>
+  <figcaption><span>03</span>The first rewind</figcaption></figure>
+  <figure><a href="Phase3/Morning.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Morning.png" alt="07:00 · The same counter"></a>
+  <figcaption><span>04</span>07:00 · The same counter</figcaption></figure>
+  <figure><a href="Phase3/BakeryFire.png"><img loading="lazy" width="1920" height="1080" src="Phase3/BakeryFire.png" alt="07:30 · Missed delivery"></a>
+  <figcaption><span>05</span>07:30 · Missed delivery</figcaption></figure>
+  <figure><a href="Phase3/BakeryLate.png"><img loading="lazy" width="1920" height="1080" src="Phase3/BakeryLate.png" alt="Rosa’s window after the fire"></a>
+  <figcaption><span>06</span>Rosa’s window after the fire</figcaption></figure>
+  <figure><a href="Phase3/BakerySaved.png"><img loading="lazy" width="1920" height="1080" src="Phase3/BakerySaved.png" alt="The valve arrived in time"></a>
+  <figcaption><span>07</span>The valve arrived in time</figcaption></figure>
+  <figure><a href="Phase3/Marta.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Marta.png" alt="Town Hall · First visit"></a>
+  <figcaption><span>08</span>Town Hall · First visit</figcaption></figure>
+  <figure><a href="Phase3/MartaReturn.png"><img loading="lazy" width="1920" height="1080" src="Phase3/MartaReturn.png" alt="Returning after an interrupted offer"></a>
+  <figcaption><span>09</span>Returning after an interrupted offer</figcaption></figure>
+  <figure><a href="Phase3/MartaAgain.png"><img loading="lazy" width="1920" height="1080" src="Phase3/MartaAgain.png" alt="Returning after the signature"></a>
+  <figcaption><span>10</span>Returning after the signature</figcaption></figure>
+  <figure><a href="Phase3/Skateboard.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Skateboard.png" alt="C · Nico’s blue board"></a>
+  <figcaption><span>11</span>C · Nico’s blue board</figcaption></figure>
+  <figure><a href="Phase3/Predict.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Predict.png" alt="Predict at the counter"></a>
+  <figcaption><span>12</span>Predict at the counter</figcaption></figure>
+  <figure><a href="Phase3/MartaPredict.png"><img loading="lazy" width="1920" height="1080" src="Phase3/MartaPredict.png" alt="Predict at Town Hall"></a>
+  <figcaption><span>13</span>Predict at Town Hall</figcaption></figure>
+  <figure><a href="Phase3/NicoFavor.png"><img loading="lazy" width="1920" height="1080" src="Phase3/NicoFavor.png" alt="Nico offers a hand"></a>
+  <figcaption><span>14</span>Nico offers a hand</figcaption></figure>
+  <figure><a href="Phase3/Barge.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Barge.png" alt="08:15–08:45 · The bridge is up"></a>
+  <figcaption><span>15</span>08:15–08:45 · The bridge is up</figcaption></figure>
+  <figure><a href="Phase3/Code.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Code.png" alt="Gino’s combination"></a>
+  <figcaption><span>16</span>Gino’s combination</figcaption></figure>
+  <figure><a href="Phase3/Bicycle.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Bicycle.png" alt="Space · Gino’s bike"></a>
+  <figcaption><span>17</span>Space · Gino’s bike</figcaption></figure>
+  <figure><a href="Phase3/Sender.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Sender.png" alt="The outgoing ledger"></a>
+  <figcaption><span>18</span>The outgoing ledger</figcaption></figure>
+  <figure><a href="Phase3/Late.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Late.png" alt="09:00 · Clock test in progress"></a>
+  <figcaption><span>19</span>09:00 · Clock test in progress</figcaption></figure>
+  <figure><a href="Phase3/Gate.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Gate.png" alt="Old Town · Saved gate code"></a>
+  <figcaption><span>20</span>Old Town · Saved gate code</figcaption></figure>
+  <figure><a href="Phase3/Console.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Console.png" alt="The blue console"></a>
+  <figcaption><span>21</span>The blue console</figcaption></figure>
+  <figure><a href="Phase3/Receipt.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Receipt.png" alt="The final signature"></a>
+  <figcaption><span>22</span>The final signature</figcaption></figure>
+</div>
+</details>
+<details id="ending"><summary>Wednesday · Ending spoilers</summary>
+<div class="grid">
+  <figure><a href="Phase4/Midnight.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Midnight.png" alt="Wednesday · 00:01"></a>
+  <figcaption><span>01</span>Wednesday · 00:01</figcaption></figure>
+  <figure><a href="Phase4/Pass.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Pass.png" alt="Day Two · The staff pass"></a>
+  <figcaption><span>02</span>Day Two · The staff pass</figcaption></figure>
+  <figure><a href="Phase4/Twins.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Twins.png" alt="Teo and Ada together"></a>
+  <figcaption><span>03</span>Teo and Ada together</figcaption></figure>
+  <figure><a href="Phase4/Brothers.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Brothers.png" alt="Opening day, years later"></a>
+  <figcaption><span>04</span>Opening day, years later</figcaption></figure>
+  <figure><a href="Phase4/Garden.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Garden.png" alt="Elia’s garden in bloom"></a>
+  <figcaption><span>05</span>Elia’s garden in bloom</figcaption></figure>
+  <figure><a href="Phase4/Fountain.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Fountain.png" alt="A morning in the square"></a>
+  <figcaption><span>06</span>A morning in the square</figcaption></figure>
+  <figure><a href="Phase4/Credits.png"><img loading="lazy" width="1920" height="1080" src="Phase4/Credits.png" alt="At the fountain · Credits"></a>
+  <figcaption><span>07</span>At the fountain · Credits</figcaption></figure>
+</div>
+<details><summary>More from Wednesday</summary>
+<div class="grid">
+  <figure><a href="Phase3/WednesdayTick.png"><img loading="lazy" width="1920" height="1080" src="Phase3/WednesdayTick.png" alt="After midnight"></a>
+  <figcaption><span>01</span>After midnight</figcaption></figure>
+  <figure><a href="Phase3/Five.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Five.png" alt="The extra sound"></a>
+  <figcaption><span>02</span>The extra sound</figcaption></figure>
+  <figure><a href="Phase3/StaffPass.png"><img loading="lazy" width="1920" height="1080" src="Phase3/StaffPass.png" alt="The envelope opens"></a>
+  <figcaption><span>03</span>The envelope opens</figcaption></figure>
+  <figure><a href="Phase3/DayTwo.png"><img loading="lazy" width="1920" height="1080" src="Phase3/DayTwo.png" alt="Rosa’s rolls at the depot"></a>
+  <figcaption><span>04</span>Rosa’s rolls at the depot</figcaption></figure>
+  <figure><a href="Phase3/Twins.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Twins.png" alt="A break for coffee"></a>
+  <figcaption><span>05</span>A break for coffee</figcaption></figure>
+  <figure><a href="Phase3/Brothers.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Brothers.png" alt="Two brothers at the rail"></a>
+  <figcaption><span>06</span>Two brothers at the rail</figcaption></figure>
+  <figure><a href="Phase3/Garden.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Garden.png" alt="In bloom"></a>
+  <figcaption><span>07</span>In bloom</figcaption></figure>
+  <figure><a href="Phase3/Credits.png"><img loading="lazy" width="1920" height="1080" src="Phase3/Credits.png" alt="The end of the shift"></a>
+  <figcaption><span>08</span>The end of the shift</figcaption></figure>
+</div>
+</details></details>
+<details id="archive"><summary>Earlier scene studies</summary>
+<p>The first scene pass shows the neighborhoods and keycaps before the story HUD was added.</p>
+<section id="districts">
+<h2>Districts</h2>
+<div class="grid">
+  <figure><a href="Phase2/FountainSquare.png"><img loading="lazy" width="1920" height="1080" src="Phase2/FountainSquare.png" alt="Fountain Square"></a>
+  <figcaption><span>01</span>Fountain Square</figcaption></figure>
+  <figure><a href="Phase2/CanalDocks.png"><img loading="lazy" width="1920" height="1080" src="Phase2/CanalDocks.png" alt="Canal Docks"></a>
+  <figcaption><span>02</span>Canal Docks</figcaption></figure>
+  <figure><a href="Phase2/OldTown.png"><img loading="lazy" width="1920" height="1080" src="Phase2/OldTown.png" alt="Old Town"></a>
+  <figcaption><span>03</span>Old Town</figcaption></figure>
+  <figure><a href="Phase2/ClockTowerHill.png"><img loading="lazy" width="1920" height="1080" src="Phase2/ClockTowerHill.png" alt="Clock Tower Hill"></a>
+  <figcaption><span>04</span>Clock Tower Hill</figcaption></figure>
+</div>
+</section>
+<section id="indoors">
+<h2>Interiors</h2>
+<div class="grid">
+  <figure><a href="Phase2/PostOffice.png"><img loading="lazy" width="1920" height="1080" src="Phase2/PostOffice.png" alt="Post Office"></a>
+  <figcaption><span>01</span>Post Office</figcaption></figure>
+  <figure><a href="Phase2/CanalHouse.png"><img loading="lazy" width="1920" height="1080" src="Phase2/CanalHouse.png" alt="Gino’s Canal House"></a>
+  <figcaption><span>02</span>Gino’s Canal House</figcaption></figure>
+  <figure><a href="Phase2/Atelier.png"><img loading="lazy" width="1920" height="1080" src="Phase2/Atelier.png" alt="Meridian House Atelier"></a>
+  <figcaption><span>03</span>Meridian House Atelier</figcaption></figure>
+  <figure><a href="Phase2/Workshop.png"><img loading="lazy" width="1920" height="1080" src="Phase2/Workshop.png" alt="Clock Tower Workshop"></a>
+  <figcaption><span>04</span>Clock Tower Workshop</figcaption></figure>
+</div>
+</section>
+<section id="details">
+<h2>Street details and navigation</h2>
+<div class="grid">
+  <figure><a href="Phase2/Bakery.png"><img loading="lazy" width="1920" height="1080" src="Phase2/Bakery.png" alt="The bakery window"></a>
+  <figcaption><span>01</span>The bakery window</figcaption></figure>
+  <figure><a href="Phase2/PostOfficeStreet.png"><img loading="lazy" width="1280" height="720" src="Phase2/PostOfficeStreet.png" alt="The road outside the depot"></a>
+  <figcaption><span>02</span>The road outside the depot</figcaption></figure>
+  <figure><a href="Phase2/SouthPier.png"><img loading="lazy" width="1920" height="1080" src="Phase2/SouthPier.png" alt="The angler at the south pier"></a>
+  <figcaption><span>03</span>The angler at the south pier</figcaption></figure>
+  <figure><a href="Phase2/FreightYard.png"><img loading="lazy" width="1920" height="1080" src="Phase2/FreightYard.png" alt="Simo’s freight yard"></a>
+  <figcaption><span>04</span>Simo’s freight yard</figcaption></figure>
+  <figure><a href="Phase2/HillGate.png"><img loading="lazy" width="1920" height="1080" src="Phase2/HillGate.png" alt="The ivy gate"></a>
+  <figcaption><span>05</span>The ivy gate</figcaption></figure>
+  <figure><a href="Phase2/Map.png"><img loading="lazy" width="1920" height="1080" src="Phase2/Map.png" alt="M · Map and courier"></a>
+  <figcaption><span>06</span>M · Map and courier</figcaption></figure>
+  <figure><a href="Phase2/Arrow.png"><img loading="lazy" width="1920" height="1080" src="Phase2/Arrow.png" alt="Tracking a stop"></a>
+  <figcaption><span>07</span>Tracking a stop</figcaption></figure>
+  <figure><a href="Phase2/Keycap-NPC.png"><img loading="lazy" width="1920" height="1080" src="Phase2/Keycap-NPC.png" alt="E · Talk to Rosa"></a>
+  <figcaption><span>08</span>E · Talk to Rosa</figcaption></figure>
+  <figure><a href="Phase2/Keycap-Door.png"><img loading="lazy" width="1920" height="1080" src="Phase2/Keycap-Door.png" alt="E · Enter the post office"></a>
+  <figcaption><span>09</span>E · Enter the post office</figcaption></figure>
+</div>
+</section>
+</details>
+<section id="checks" class="records"><h2>Verification</h2>
+<p>The continuous route took <b>18:47</b> with dialogue modeled at 150 words per minute plus 0.65 seconds per line. The final tower arrival was <b>08:45</b> on foot and <b>08:00</b> by bike via Rosa.</p>
+<div class="links">
+<a href="Verification/Playthrough.txt">Reading-paced run</a>
+<a href="Verification/Keyboard.txt">Immediate dialogue</a>
+<a href="Verification/Foot.txt">Final route on foot</a>
+<a href="Verification/Pacing.txt">Route lengths</a>
+<a href="Verification/Story.txt">Timed events and story</a>
+<a href="Verification/Early.txt">Early discoveries</a>
+<a href="Verification/Conversations.txt">Dialogue editing</a>
+<a href="Verification/Audio.txt">Mix and timing</a>
+<a href="Verification/SoundRun.txt">Sound triggers</a>
+<a href="Verification/BuildSettings.txt">Build Settings</a>
+<a href="Verification/Layout.txt">Map and collision</a>
+<a href="Verification/SceneTravel.txt">All 14 passages</a>
+<a href="Verification/Title.txt">Title and pause</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Unity 6000.3.26f1 &nbsp; · &nbsp; Game View captures</span><a href="#top">Back to the top ↑</a></div></footer>
+<dialog id="viewer" aria-labelledby="caption">
+  <img alt="">
+  <div class="strip"><span id="caption" aria-live="polite"></span><a id="original" href="#">Original PNG</a>
+  <button id="prev" aria-label="Previous photograph">←</button><button id="next" aria-label="Next photograph">→</button>
+  <button id="close" autofocus>Close</button></div>
+</dialog>
+<script>
+const viewer = document.getElementById('viewer')
+const picture = viewer.querySelector('img')
+const caption = document.getElementById('caption')
+let visible = [], index = 0
+
+function show(position) {
+  index = (position + visible.length) % visible.length
+  const link = visible[index]
+  picture.src = link.href
+  picture.alt = link.firstElementChild.alt
+  caption.textContent = picture.alt
+  document.getElementById('original').href = link.href
+}
+const all = Array.from(document.querySelectorAll('figure a'))
+for (const link of all) link.addEventListener('click', event => {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || !viewer.showModal) return
+  event.preventDefault()
+  visible = all.filter(item => item.getClientRects().length)
+  show(visible.indexOf(link))
+  viewer.showModal()
+})
+document.getElementById('prev').onclick = () => show(index - 1)
+document.getElementById('next').onclick = () => show(index + 1)
+document.getElementById('close').onclick = () => viewer.close()
+viewer.addEventListener('keydown', event => {
+  if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+    event.preventDefault()
+    show(index + (event.key === 'ArrowRight' ? 1 : -1))
+  }
+})
+viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close() })
+const recordings = document.querySelectorAll('audio')
+for (const player of recordings) player.addEventListener('play', () => {
+  for (const other of recordings) if (other !== player) other.pause()
+})
+function reveal() {
+  const panel = document.getElementById(location.hash.slice(1))
+  if (!panel) return
+  for (let node = panel; node; node = node.parentElement) {
+    if (node.tagName === 'DETAILS') node.open = true
+  }
+  panel.scrollIntoView()
+}
+window.addEventListener('hashchange', reveal)
+reveal()
+</script>
+</body></html>

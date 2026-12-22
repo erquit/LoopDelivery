@@ -48,6 +48,24 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private bool _hasBike = false;
     public bool HasBike => _hasBike;
     public bool HasSkateboard => memory != null && memory.HasBoard;
+    public bool Cycling => _isOnBike;
+    public bool Skating => _isOnSkateboard && HasSkateboard;
+    public bool RidesAllowed { get; set; } = true;
+    public bool MovingOnStreet => _movement.sqrMagnitude > movementThreshold * movementThreshold;
+
+    public void TuneMovement(float walk, float skate, float bicycle)
+    {
+        walkingSpeed = Mathf.Max(.1f, walk);
+        skateboardSpeedMultiplier = skate / walkingSpeed;
+        bikeSpeed = bicycle;
+    }
+
+    public void SetBoardArt(SpriteRenderer display, Sprite horizontal, Sprite vertical)
+    {
+        skateboardVisual = display;
+        skateboardHorizontalSprite = horizontal;
+        skateboardVerticalSprite = vertical;
+    }
 
     public event Action OnBikeUnlocked;
     public event Action<bool> OnBikeToggled;
@@ -76,7 +94,7 @@ public class PlayerController : MonoBehaviour
         DismountTransport();
     }
 
-    private void DismountTransport()
+    public void DismountTransport()
     {
         _isOnBike = false;
         _isOnSkateboard = false;
@@ -118,7 +136,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnToggleBike(InputValue value)
     {
-        if (Time.timeScale <= 0f || GameManager.isResetting || !_hasBike) return;
+        if (!RidesAllowed || Time.timeScale <= 0f || GameManager.isResetting || !_hasBike) return;
 
         _isOnBike = !_isOnBike;
         if (_isOnBike) _isOnSkateboard = false;
@@ -129,7 +147,7 @@ public class PlayerController : MonoBehaviour
 
     private void OnToggleSkateboard(InputValue value)
     {
-        if (Time.timeScale <= 0f || GameManager.isResetting || !HasSkateboard) return;
+        if (!RidesAllowed || Time.timeScale <= 0f || GameManager.isResetting || !HasSkateboard) return;
 
         _isOnSkateboard = !_isOnSkateboard;
         if (_isOnSkateboard) _isOnBike = false;

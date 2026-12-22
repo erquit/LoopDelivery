@@ -1,0 +1,24 @@
+8 scenes, 14 exits, 40 map stops, 0 problems
+Main  71 x 58   2 arrivals   10 interactions   10 map stops
+PostOfficeInterior  24 x 16   1 arrivals   4 interactions   4 map stops
+CanalDocks  70 x 56   5 arrivals   10 interactions   7 map stops
+GinoHouseInterior  24 x 16   1 arrivals   3 interactions   3 map stops
+OldTown  70 x 56   3 arrivals   6 interactions   6 map stops
+MeridianAtelierInterior  24 x 16   1 arrivals   3 interactions   3 map stops
+ClockTowerHill  68 x 56   2 arrivals   4 interactions   3 map stops
+ClockTowerWorkshop  24 x 16   1 arrivals   4 interactions   4 map stops
+Main/OfficeDoor -> PostOfficeInterior/Arrival
+Main/DocksRoad -> CanalDocks/FromSquare
+PostOfficeInterior/OfficeExit -> Main/DepotArrival
+CanalDocks/GinoDoor -> GinoHouseInterior/Arrival
+CanalDocks/SquareRoad -> Main/FromDocks
+CanalDocks/OldRoad -> OldTown/FromCanal
+GinoHouseInterior/GinoExit -> CanalDocks/GinoArrival
+OldTown/MeridianDoor -> MeridianAtelierInterior/Arrival
+OldTown/Gate -> ClockTowerHill/FromGate
+OldTown/OldRoadWest -> CanalDocks/FromOld
+MeridianAtelierInterior/AtelierExit -> OldTown/MeridianArrival
+ClockTowerHill/TowerDoor -> ClockTowerWorkshop/Arrival
+ClockTowerHill/HillRoad -> OldTown/FromHill
+ClockTowerWorkshop/WorkshopExit -> ClockTowerHill/TowerArrival
+Bakery move (1.00, -0.50) • Rosa, window, collision and map updated • original layout and identical PNG restored

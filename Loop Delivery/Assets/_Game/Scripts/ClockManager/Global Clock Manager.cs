@@ -149,7 +149,21 @@ public class GlobalClockManager : MonoBehaviour
         return true;
     }
 
-    private float ConversionRate => (gameClockEndHour - gameClockStartHour) * 3600f / (realLoopTimeInMinutes * 60f);
+    // The full route uses a fractional rate. Existing demo scenes retain their whole-loop duration.
+    private float streetRate;
+    private float ConversionRate => streetRate > 0f ? streetRate :
+        (gameClockEndHour - gameClockStartHour) * 3600f / (Mathf.Max(1f, realLoopTimeInMinutes) * 60f);
+
+    public void BeginRoute(int absoluteMinute, float gameMinutesPerSecond)
+    {
+        StopClock(false);
+        gameClockStartHour = (uint)Mathf.Clamp(absoluteMinute / 60, 0, 23);
+        gameClockEndHour = 24;
+        gameMorningStart = new GameTime(gameClockStartHour, 0, 0);
+        streetRate = Mathf.Max(.1f, gameMinutesPerSecond) * 60f;
+        ResetClock();
+        if (absoluteMinute % 60 != 0) TryAdvanceTo((uint)(absoluteMinute * 60), true);
+    }
 
     public void ResetClock()
     {

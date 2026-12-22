@@ -1173,7 +1173,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "OAKHAVEN EXPRESS  \u2022  07:00 \u2014 00:00"
+  m_text: "OAKHAVEN EXPRESS  \u2022  FIRST SHIFT"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a4b659a1c5cac8e4fad528be44ec8984, type: 2}
   m_sharedMaterial: {fileID: 1878210877900201702, guid: a4b659a1c5cac8e4fad528be44ec8984, type: 2}
@@ -2860,7 +2860,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "PROTOTYPE BUILD  \u2022  DISTRICT 01"
+  m_text: "TUESDAY  \u2022  23:59"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a4b659a1c5cac8e4fad528be44ec8984, type: 2}
   m_sharedMaterial: {fileID: 1878210877900201702, guid: a4b659a1c5cac8e4fad528be44ec8984, type: 2}

@@ -1,7 +1,7 @@
 # Loop Delivery · The Morning That Wouldn't End
 
-**Full-Game Design Proposal · Oakhaven Express Team Guide**  
-*December 2026 · Target runtime: ~20 minutes · Contains full-story spoilers · Existing Unity project files are untouched*
+**Full-Game Design Specification · Oakhaven Express Team Guide**  
+*December 2026 · Target runtime: ~20 minutes · Contains full-story spoilers · Implementation spec for `Loop Delivery`*
 
 > **Note on folder name:** `astra_persistent` (ASTRA) is simply the working name of this design package. The game itself is still ***Loop Delivery***, set in the seaside canal town of **Oakhaven**.
 
@@ -39,7 +39,7 @@ Working within the team's agreed scope—**three full districts plus one dedicat
 | **3. Old Town** | Quiet lanes & craft shops | Fix a dead-simple **3-way parcel swap** (*Flower Seeds, Paint Cans, Clock Tools*) left by Monday's temp courier. | Repairer **Vera** drops the twist—**Meridian House *sent* `#0000`** to Arthur Finch—and gives you his **4-digit Clock Tower gate code**. |
 | **Clock Tower** *(Ending)* | Quiet hilltop garden | Pull off the **"Perfect Morning" Run** using Gino's bike, beating the drawbridge, unlocking the ivy gate, and arriving before `09:00`. | Step inside briefly as Arthur installs the spring, flip the stabilizer switch on the console, and wake up on **Wednesday**. |
 
-*(Note: How the streets physically stitch together between districts is left open for level design later—each district works cleanly regardless of exact map layout.)*
+*(Scene architecture: each of the three districts and the Clock Tower hilltop is built as its own separate Unity scene with logical transitions, plus four enterable interior scenes—Post Office, Gino's Canal House, Meridian House Atelier, and Clock Tower Workshop. Each exterior district is fleshed out to roughly the scale of—or slightly smaller than—the prototype's District 1 (~71 × 58 tiles), with the concept images serving as decorative visual-density references rather than cramped literal layouts.)*
 
 ---
 
@@ -94,7 +94,7 @@ Across the counter, Beppe hands over your satchel: *"Four today, new kid—and M
 ### District 1 · Fountain Square — *Carry a message*
 *Concept art: [square.png](References/Scenes/square.png) · [office.png](References/Scenes/office.png)*
 
-**The space:** The post office faces straight onto the central fountain, flanked by **Rosa's bakery** (left) and **Ivo's bookshop** (right). A wide, smooth stone ring circles the fountain for easy walking and skating, with cobblestones along the edges and two unmistakable stalls on opposite sides: **Teo's** giant coffee-cup kiosk and **Ada's** towering gelato-cone kiosk.
+**The space:** A fleshed-out town hub built around the central fountain plaza, with the post office, **Rosa's bakery**, **Ivo's bookshop**, **Town Hall**, **Teo's** coffee kiosk, and **Ada's** gelato kiosk positioned with logical travel distance between landmarks (the concept PNG compresses everything into one frame—in-game, e.g., Rosa's bakery should not sit right next to the post office). Clear paths around the fountain make walking, skating, and biking comfortable.
 
 **Your four regular shift parcels:**
 
@@ -102,11 +102,11 @@ Across the counter, Beppe hands over your satchel: *"Four today, new kid—and M
 |---|---|---|---|
 | **01** | Shutoff valve | **Rosa** *(baker)* | Arrive **before 07:30** to stop the oven fire; later, fresh rolls cool in the window (instead of a cloth over an empty tray) and she promises you the first warm roll—which you can cheekily ask about on another morning. |
 | **02** | Street maps | **Ivo** *(bookseller)* | Monday's temp hung his window map upside down ("only the pigeon noticed"). Ivo also casually points curious couriers toward the older shops across the canal. |
-| **03** | Date wheel | **Marta** *(town clerk)* | Wishing it were already Wednesday, she stamped 37 forms with the wrong day. Use **Predict** on a later Tuesday and she surprises you once: *"Thirty-eight. Found one hiding under my lunch."* |
+| **03** | Date wheel | **Marta** *(town clerk)* | Wishing it were already Wednesday, she stamped 37 forms with the wrong day. Use **Predict** on a later Tuesday to zip right through her routine. |
 | **04** | Skateboard bearings | **Nico** *(skater)* | Missing his blue skateboard by the fountain. Talk to him—with or without the bearings—to learn the description (*blue deck, three scratches, crooked sun sticker*) and borrow it from Lost & Found that same morning. |
 
-**The Twins' Errand (Drop the 60-second timer):**  
-After your first delivery, **Teo** asks you to carry a hot coffee across the square to his twin sister **Ada**, because neither can leave their counter. Instead of a stressful countdown, use a playful physical choice: stick to the **smooth stone ring** around the fountain and Teo's foam swan arrives intact (*"Aww, he made me a duck! Tell him I love it."*). Cut over the **bumpy cobbles** and the swan vanishes (*"It swam away."*). Both versions succeed—carry **lemon gelato** back to Teo, decide whether to pass along Ada's "duck" joke, and whichever twin you finish with spots `#0000`'s sun mark in your notebook and points you to **Canal Docks**.
+**The Twins' Errand (Drop the 60-second timer — no foam-swan mechanic):**  
+After your first delivery, **Teo** asks you to carry a hot coffee across the square to his twin sister **Ada**, because neither can leave their counter. Drop the prototype's stressful 60-second countdown (and do **not** implement any foam-swan / bumpy-cobbles spill mechanic): simply carry Teo's hot coffee to Ada and bring Ada's **lemon gelato** back to Teo. Whichever twin you finish with spots `#0000`'s sun mark in your notebook and points you to **Canal Docks**.
 
 ---
 
@@ -198,22 +198,29 @@ Before rolling credits, you can choose to sit by the fountain or take one calm l
 
 Whenever a note unlocks a new action, surface **one clear prompt** right beside the person or object (`E · Give valve`, `E · Unlock bike`, `E · Enter gate code`). Never force players to re-type codes or repeat old dialogue just to prove they remember.
 
-### Predict (`Enter`) & Rides (`C` / `Space`)
-- **Predict (`Enter`):** Skip familiar morning lines while still hearing every new reaction, joke, or player choice (`E` always plays the full conversation normally). Marta's 38th form is the *one* charming correction so Predict always stays trustworthy.
+### Predict (`Enter`), Repeat Dialogue Awareness & Rides (`C` / `Space`)
+- **Predict (`Enter`):** Skip familiar morning lines while still hearing every new reaction or player choice (`E` always plays the full conversation normally). Predict stays consistently reliable (Marta's `S2` surprise is excluded).
+- **Repeat-Conversation Awareness:** Whenever you speak to an NPC again after already talking to them (or after finishing their beat in the current loop), they must recognize that you have already spoken—delivering a short contextual reminder or follow-up instead of replaying their first-contact greeting.
 - **Blue Skateboard (`C`):** Borrowed early in Loop 1 once you learn its description from Nico. After delivering Ivo's maps yourself on an earlier loop, returning Nico's board + bearings lets him skate today's maps over to Ivo for you (trading your ride for a favor).
 - **Green Bicycle (`Space`):** Earned through Gino & Simo's canal story and built for longer district stretches—especially beating the `08:15` drawbridge during the Clock Tower finale.
 
-### Clock, Controls & Audio
-- **Clock:** Runs smoothly outdoors and pauses completely indoors, during dialogue, and inside the Notebook (`Tab` also includes a confirmed *"Restart Tuesday at 07:00"* button, plus clear previews before any time skip). Midnight reset stays snappy (`23:59` fog → `07:00` wake-up, no sluggish night walk).
+### Minimap, Wayfinding & Navigation (`M`)
+- **Regenerated Minimap:** Regenerate and align the minimap / expanded map (`M`) to match the new multi-district layouts.
+- **Explicit Courier Icon:** Show a clear, explicit icon for the delivery guy (player) on the minimap.
+- **Clear Destination Selection & Directional Arrow:** Make the selected/locked destination stand out clearly on the minimap, and display a directional arrow pointing toward the destination whenever the player locks/selects it.
+
+### Clock, Controls, Character Art & Audio
+- **Clock & Pacing:** Runs smoothly outdoors and pauses completely indoors, during dialogue, and inside the Notebook (`Tab` also includes a confirmed *"Restart Tuesday at 07:00"* button, plus clear previews before any time skip). Tune walk, skateboard, and bicycle speeds (and/or clock rate) to fit the fleshed-out districts so the timed beats (`07:30` bakery fire, `08:15–08:45` drawbridge, `09:00` Clock Tower) preserve the intended ~20-minute pacing. Midnight reset stays snappy (`23:59` fog → `07:00` wake-up, no sluggish night walk).
 - **Controls:** `WASD` / Arrows move · `Esc` Cancel (left) · `Enter` Predict / Optional action (middle) · `E` Continue / Interact (right) · `Tab` Notebook · `M` Map · `C` Skateboard · `Space` Bicycle.
-- **Audio Storytelling:** Footsteps shift from stone to hollow wood on the canal bridge and mute while riding. Each regular delivery plays a distinct tactile sound (valve clank, folded maps, date stamp, skate bearings), replayed in your exact delivery order when Beppe signs you out—plus a new fifth chord on Wednesday.
+- **NPC Character Art:** Build NPCs using the LimeZu Character Generator in `asset_packs/moderninteriors-win/2_Characters/Character_Generator`.
+- **Audio Storytelling:** Full sound design—ambient district mixes, footsteps that shift from stone to hollow wood on the canal bridge and mute while riding, plus distinct tactile sounds for each regular delivery (valve clank, folded maps, date stamp, skate bearings), replayed in your exact delivery order when Beppe signs you out, resolving on a new fifth chord on Wednesday.
 
 ---
 
 ## 7. Scope & Priority Guide *(If Time Gets Tight)*
 
 1. **Must-keep spine:** The `23:59 → 07:00` torn-label hook, **Gino's delivery + Simo's dock clipboard + bike lock code**, Old Town's **3-way swap + *"We sent it"* twist + 4-digit gate code**, and the **Perfect Morning run to Clock Tower + Wednesday morning**.
-2. **High-impact, low-cost polish:** Changing the bakery window after `07:30` (`S1`), Marta's one-time Predict correction (`S2`), the south-pier fisherman's gossip (`Q3`), and the Wednesday visual epilogue callbacks.
+2. **High-impact, low-cost polish:** Changing the bakery window after `07:30` (`S1`), the south-pier fisherman's gossip (`Q3`), repeat-conversation NPC awareness, minimap wayfinding arrow + courier icon, and the Wednesday visual epilogue callbacks. *(Excluded: `S2` Marta Predict surprise and the twins' foam-swan / bumpy-cobbles mechanic.)*
 3. **Tune during playtesting:** The exact drawbridge lift window (`08:15–08:45`) and district road lengths so the Clock Tower run feels tight on foot, breezy on Gino's bike, and comfortable within a 20-minute full playthrough.
 
 ---

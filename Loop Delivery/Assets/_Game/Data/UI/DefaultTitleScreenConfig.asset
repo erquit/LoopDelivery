@@ -13,8 +13,8 @@ MonoBehaviour:
   m_Name: DefaultTitleScreenConfig
   m_EditorClassIdentifier: Assembly-CSharp::TitleScreenConfigSO
   gameTitle: LOOP DELIVERY
-  subtitle: "OAKHAVEN EXPRESS  \u2022  07:00 \u2014 00:00"
-  versionFooter: "PROTOTYPE BUILD  \u2022  DISTRICT 01"
+  subtitle: "OAKHAVEN EXPRESS  \u2022  FIRST SHIFT"
+  versionFooter: "TUESDAY  \u2022  23:59"
   credits:
   - memberName: Andrii Lushchan
     roleTag: Team Leader / Developer

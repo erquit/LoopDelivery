@@ -1,0 +1,376 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9aebe447e1e20884c9d8d5a0be548c9a, type: 3}
+  m_Name: Soundtrack
+  m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.TownSoundtrack
+  music: 0.83
+  atmosphere: 0.84
+  movement: 0.76
+  action: 0.85
+  signatures: 0.94
+  crossfade: 1.15
+  tilesPerStep: 0.78
+  readingLevel: 0.59
+  pausedLevel: 0.22
+  beatSeconds: {x: 0, y: 0.465, z: 0.955, w: 1.406}
+  resolutionSeconds: 2.02
+  districts:
+  - scene: Main
+    music: {fileID: 8300000, guid: 351ddfeed229d644e8c313e300d28fd1, type: 3}
+    musicGain: 0.145
+    bed: 42
+    bedGain: 1
+    point: Fountain
+    detail: 43
+    detailGain: 1
+    range: 18
+    ticking: 0
+  - scene: PostOfficeInterior
+    music: {fileID: 8300000, guid: 351ddfeed229d644e8c313e300d28fd1, type: 3}
+    musicGain: 0.077
+    bed: 51
+    bedGain: 0.46
+    point: Counter
+    detail: 42
+    detailGain: 0.21
+    range: 13
+    ticking: 0.44
+  - scene: CanalDocks
+    music: {fileID: 8300000, guid: 463741088f6e1654bbc809003897a806, type: 3}
+    musicGain: 0.105
+    bed: 44
+    bedGain: 1
+    point: Bridge
+    detail: 45
+    detailGain: 1
+    range: 28
+    ticking: 0
+  - scene: GinoHouseInterior
+    music: {fileID: 8300000, guid: 463741088f6e1654bbc809003897a806, type: 3}
+    musicGain: 0.045
+    bed: 44
+    bedGain: 0.54
+    point: GinoExit
+    detail: 51
+    detailGain: 0.42
+    range: 13
+    ticking: 0.27
+  - scene: OldTown
+    music: {fileID: 8300000, guid: 979149847b8f7644c9ba443569488b11, type: 3}
+    musicGain: 0.22
+    bed: 47
+    bedGain: 0.86
+    point: Elia
+    detail: 42
+    detailGain: 1
+    range: 29
+    ticking: 0
+  - scene: MeridianAtelierInterior
+    music: {fileID: 8300000, guid: 979149847b8f7644c9ba443569488b11, type: 3}
+    musicGain: 0.128
+    bed: 51
+    bedGain: 0.35
+    point: Ledger
+    detail: 46
+    detailGain: 0.4
+    range: 11
+    ticking: 0.66
+  - scene: ClockTowerHill
+    music: {fileID: 8300000, guid: 9922d916eb9289d40bad6d3a9dcd42ee, type: 3}
+    musicGain: 0.38
+    bed: 47
+    bedGain: 1
+    point: TowerDoor
+    detail: 46
+    detailGain: 1
+    range: 36
+    ticking: 0.94
+  - scene: ClockTowerWorkshop
+    music: {fileID: 8300000, guid: 9922d916eb9289d40bad6d3a9dcd42ee, type: 3}
+    musicGain: 0.205
+    bed: 46
+    bedGain: 1
+    point: Mechanism
+    detail: 45
+    detailGain: 0.67
+    range: 15
+    ticking: 1
+  recordings:
+  - cue: 0
+    gain: 0.31
+    variation: 0.062
+    clips:
+    - {fileID: 8300000, guid: 3a0ebeb8709bc164698c727cfcecdc55, type: 3}
+    - {fileID: 8300000, guid: 7f29e525a348855458181c871016bc03, type: 3}
+    - {fileID: 8300000, guid: 2529f5c63b9d21f48aa8c054623a4fa9, type: 3}
+  - cue: 1
+    gain: 0.36
+    variation: 0.042
+    clips:
+    - {fileID: 8300000, guid: 88939722be1e5884d8e4d892034ec89b, type: 3}
+    - {fileID: 8300000, guid: 20943d8754eed7b48b365639a2e48b1d, type: 3}
+  - cue: 2
+    gain: 0.32
+    variation: 0.03
+    clips:
+    - {fileID: 8300000, guid: 81cd977ece35cb943ae1251c259cd046, type: 3}
+  - cue: 3
+    gain: 0.19
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 702761f1d13a31142a935137bfcdd01c, type: 3}
+  - cue: 4
+    gain: 0.26
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 38b9743c1da1dd24494b08cfb2a4dd37, type: 3}
+  - cue: 5
+    gain: 0.42
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: e1b8df2e55fa8e04bb4c15f24bba5a82, type: 3}
+  - cue: 6
+    gain: 0.76
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: d3daa4b70e2e27944b67ce9c89f8da3e, type: 3}
+  - cue: 7
+    gain: 0.21
+    variation: 0.04
+    clips:
+    - {fileID: 8300000, guid: 23a0fd1afd84d234bb69c7cf190dcf04, type: 3}
+  - cue: 8
+    gain: 0.24
+    variation: 0.025
+    clips:
+    - {fileID: 8300000, guid: 118d17558e01c574eb48ec6b81325340, type: 3}
+  - cue: 9
+    gain: 0.25
+    variation: 0.025
+    clips:
+    - {fileID: 8300000, guid: 03c29ed47d679654f8067f500aa77ebc, type: 3}
+  - cue: 10
+    gain: 0.32
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: a873677accd0920438a8ad7bf9c502c4, type: 3}
+  - cue: 11
+    gain: 0.19
+    variation: 0.01
+    clips:
+    - {fileID: 8300000, guid: bff6c6d4bd942bf4d84fd66de30b1fd5, type: 3}
+  - cue: 12
+    gain: 0.18
+    variation: 0.01
+    clips:
+    - {fileID: 8300000, guid: c6377b211a8ef4440987c4e41446e3f4, type: 3}
+  - cue: 13
+    gain: 0.82
+    variation: 0.02
+    clips:
+    - {fileID: 8300000, guid: d2c0c1487b3db724f8d7d689f539095c, type: 3}
+  - cue: 14
+    gain: 0.52
+    variation: 0.03
+    clips:
+    - {fileID: 8300000, guid: a6f37ab008a086f41bb6e28d7ab2ce9e, type: 3}
+  - cue: 15
+    gain: 0.54
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 6ee883840ed453745a2e9238722636d1, type: 3}
+  - cue: 16
+    gain: 0.4
+    variation: 0.05
+    clips:
+    - {fileID: 8300000, guid: a0780312e363f2b4eac0a63ce4731d41, type: 3}
+  - cue: 17
+    gain: 0.08
+    variation: 0.055
+    clips:
+    - {fileID: 8300000, guid: 36f65ceb902bb4045a5ac00ded3de440, type: 3}
+    - {fileID: 8300000, guid: 004d162c14458154caa444eabe1b2591, type: 3}
+  - cue: 18
+    gain: 0.29
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 032f3ee0e8224524dba57cf8cdf9d70a, type: 3}
+  - cue: 19
+    gain: 0.17
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: b6c3398eeefb2114ba02978a177007ad, type: 3}
+  - cue: 20
+    gain: 0.33
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: dc784c79d6712224bab2be18bbe896ed, type: 3}
+  - cue: 21
+    gain: 0.57
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 4395d3e241aa3544086d4378609d2d7d, type: 3}
+  - cue: 22
+    gain: 0.35
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 0bfb3c634b3e47d44bad4fa5dbbbf20a, type: 3}
+  - cue: 23
+    gain: 0.58
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: c546c4b37be94c540bb65c253f42a732, type: 3}
+  - cue: 24
+    gain: 0.61
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 7df853df4717692419e0e9abe584d972, type: 3}
+  - cue: 25
+    gain: 0.36
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 79a62c60d3fc05e4aa628f763610d4e9, type: 3}
+  - cue: 26
+    gain: 0.71
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: a9021d2c4b2d73b49b9980099d1d4a88, type: 3}
+  - cue: 27
+    gain: 0.53
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 39bfb97bfdecf2041bb533aa62ef1777, type: 3}
+  - cue: 28
+    gain: 0.57
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: d74d623e75b701c468e1504b11088f5f, type: 3}
+  - cue: 29
+    gain: 0.78
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 637950f4e68a2f64995ceac49e0f5a13, type: 3}
+  - cue: 30
+    gain: 0.81
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: af5759beb8b35a343a65d16c007f19c6, type: 3}
+  - cue: 31
+    gain: 0.36
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: caf4f6fdeaa211a439117e6c3415806d, type: 3}
+  - cue: 32
+    gain: 0.6
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 9b6934410d31bbe4f895765112879089, type: 3}
+  - cue: 33
+    gain: 0.53
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 3a5a303da7deefa4ea20a7445dfa9386, type: 3}
+  - cue: 34
+    gain: 0.62
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 55c74fd48eed85e41afd37bdef922ff5, type: 3}
+  - cue: 35
+    gain: 0.96
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 727f44b09ec61de4f83fd0d94fe8c157, type: 3}
+  - cue: 36
+    gain: 0.49
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 33edace5c24b74a43865912a5e8c74b1, type: 3}
+  - cue: 37
+    gain: 0.56
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 6b9f6544a18625e4e84c217c67aea77b, type: 3}
+  - cue: 38
+    gain: 0.44
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 316f10008b09ad54c8c49a90f88d91fb, type: 3}
+  - cue: 39
+    gain: 0.6
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 6f3fb14dac531aa46bf1d005c7393f06, type: 3}
+  - cue: 40
+    gain: 0.54
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 52fa2480170939d4bb802eaafd2b1e2b, type: 3}
+  - cue: 41
+    gain: 0.62
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 2d78e3e817b27f248b5da6d1483e2b17, type: 3}
+  - cue: 42
+    gain: 0.26
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 2f437b05aa4ff27479b332263d2946f3, type: 3}
+  - cue: 43
+    gain: 0.42
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 2d975404b9241044eb687e58116920f8, type: 3}
+  - cue: 44
+    gain: 0.25
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: e399f5f33b977fd4ca8a6594b7b10c7c, type: 3}
+  - cue: 45
+    gain: 0.155
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: befb61fa8e8ca7e4584ee4e9b8a8c154, type: 3}
+  - cue: 46
+    gain: 0.18
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: a37bb763c7b67d4409d5d2d5b2088592, type: 3}
+  - cue: 47
+    gain: 0.078
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 1b29998524d84b44dbbb9b1ba332a2e3, type: 3}
+  - cue: 48
+    gain: 0.67
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: a873677accd0920438a8ad7bf9c502c4, type: 3}
+  - cue: 49
+    gain: 0.51
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 16d02bcf5ec2907429fd884fd1a364be, type: 3}
+  - cue: 50
+    gain: 0.24
+    variation: 0.055
+    clips:
+    - {fileID: 8300000, guid: 9275e786a8d48334c80abd8fcccf611c, type: 3}
+  - cue: 51
+    gain: 0.095
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: 82c1b657e4e9b5044adba982fe2ed463, type: 3}
+  - cue: 52
+    gain: 0.3
+    variation: 0
+    clips:
+    - {fileID: 8300000, guid: d72f0568fa91da543b2770b24a72c389, type: 3}

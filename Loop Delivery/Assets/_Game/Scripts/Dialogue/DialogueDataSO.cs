@@ -19,10 +19,22 @@ public class DialogueDataSO : ScriptableObject
         [TextArea(1, 3)] public string predictionText;
         [Tooltip("Additional following lines covered by this prediction. Use only when the paraphrase includes their information.")]
         [Min(0)] public int predictionSkipLines;
+        [Tooltip("Fresh reply to a successful prediction, shown after the courier's paraphrase.")]
+        [TextArea(1, 3)] public string predictionReply;
     }
 
     public DialogueSpeakerSO defaultSpeaker;
     public Line[] lines = Array.Empty<Line>();
+
+    [Header("Returning to an interrupted conversation")]
+    [Tooltip("Spoken by the default speaker on a return visit. Remaining lines continue from where the player left off.")]
+    [TextArea(2, 5)] public string returnText;
+
+    [Header("Route button captions")]
+    [Tooltip("Leave blank for the usual quest action. This changes only the wording.")]
+    public string continueCaption;
+    [Tooltip("Overrides the back button on cancellable conversations only.")]
+    public string cancelCaption;
 
     [Tooltip("Optional button on the last line. Leave empty for a normal conversation.")]
     public string optionalActionLabel;

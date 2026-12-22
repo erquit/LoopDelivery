@@ -6,15 +6,15 @@ Use the [interactive voting page in Field_Guide.html](Field_Guide.html#ideas) to
 
 | District | ID & Proposal | Accept | Later | Reject |
 |---|---|:---:|:---:|:---:|
-| Fountain Square | **S1** · Show the bakery's outcome right in the window | ☐ | ☐ | ☐ |
-| Fountain Square | **S2** · Let Marta surprise your Predict button once | ☐ | ☐ | ☐ |
-| Canal Docks | **Q1** · Add a timed drawbridge schedule (`08:15–08:45`) | ☐ | ☐ | ☐ |
-| Canal Docks | **Q2** · Deliver Gino's fishing reel & run his favor to earn the bike | ☐ | ☐ | ☐ |
-| Canal Docks | **Q3** · Give the south-pier angler canal timing & Old Town gossip | ☐ | ☐ | ☐ |
-| Old Town | **O1** · Reveal that Meridian House *sent* Parcel `#0000` | ☐ | ☐ | ☐ |
-| Old Town | **O2** · Run a dead-simple 3-way parcel swap (Seeds / Paint / Clock Tools) | ☐ | ☐ | ☐ |
-| Old Town | **O3** · Lock the Clock Tower arch behind Vera's 4-digit keypad gate | ☐ | ☐ | ☐ |
-| Clock Tower | **T1** · Make the finale a "Perfect Morning" run + tower console switch | ☐ | ☐ | ☐ |
+| Fountain Square | **S1** · Show the bakery's outcome right in the window | ☑ | ☐ | ☐ |
+| Fountain Square | **S2** · Let Marta surprise your Predict button once | ☐ | ☐ | ☑ |
+| Canal Docks | **Q1** · Add a timed drawbridge schedule (`08:15–08:45`) | ☑ | ☐ | ☐ |
+| Canal Docks | **Q2** · Deliver Gino's fishing reel & run his favor to earn the bike | ☑ | ☐ | ☐ |
+| Canal Docks | **Q3** · Give the south-pier angler canal timing & Old Town gossip | ☑ | ☐ | ☐ |
+| Old Town | **O1** · Reveal that Meridian House *sent* Parcel `#0000` | ☑ | ☐ | ☐ |
+| Old Town | **O2** · Run a dead-simple 3-way parcel swap (Seeds / Paint / Clock Tools) | ☑ | ☐ | ☐ |
+| Old Town | **O3** · Lock the Clock Tower arch behind Vera's 4-digit keypad gate | ☑ | ☐ | ☐ |
+| Clock Tower | **T1** · Make the finale a "Perfect Morning" run + tower console switch | ☑ | ☐ | ☐ |
 
 ---
 
@@ -28,11 +28,8 @@ Use the [interactive voting page in Field_Guide.html](Field_Guide.html#ideas) to
 - **Watch out for:** A tiny cloth prop is easy to miss at pixel scale, so make sure the whole storefront window visibly changes state.
 - *Estimate: Low effort · High impact*
 
-#### **S2 · Let Marta surprise your Predict button once**
-- **What happens:** On a repeat Tuesday, you use **Predict** (`Enter`) to beat town clerk Marta to her complaint: *"Thirty-seven forms stamped with the wrong day, right?"* Instead of simply agreeing, she slides open a desk drawer: *"Thirty-eight. Found one hiding under my lunch."*
-- **Why it works:** Even a memorized conversation can still catch you off guard and make you smile.
-- **Watch out for:** Save this trick for *one* memorable joke. If characters constantly contradict Predict, the button stops feeling trustworthy.
-- *Estimate: Low effort · Medium impact*
+#### **S2 · Let Marta surprise your Predict button once** *(Rejected — do not implement)*
+- **Decision:** Excluded. Marta uses standard Predict behavior on repeat Tuesdays (no "38th form" contradiction).
 
 ---
 
@@ -94,6 +91,6 @@ Use the [interactive voting page in Field_Guide.html](Field_Guide.html#ideas) to
 
 1. **Protect the core chain first (`Q2`, `O1`, `O3`, `T1`):** Gino's favor → Simo's clipboard & bike code → Vera's *"We sent it"* reveal + gate code → Perfect Morning run & Wednesday. Together they form the complete ~20-minute game.
 2. **Add `O2` (Old Town 3-way swap) and `Q1` (timed drawbridge) next:** They give Districts 2 and 3 their own gameplay meat and make Gino's bike genuinely shine.
-3. **Layer in the low-cost charm (`S1`, `S2`, `Q3`, Wednesday epilogue callbacks):** Each takes minimal engineering time and makes Oakhaven feel warm, alive, and handcrafted.
+3. **Layer in the low-cost charm (`S1`, `Q3`, Wednesday epilogue callbacks):** Each takes minimal engineering time and makes Oakhaven feel warm, alive, and handcrafted. *(Note: `S2` and the twins' foam-swan / bumpy-cobbles mechanic are excluded.)*
 
 *Effort and impact labels are rough planning estimates; nothing here is locked into a sprint yet.*

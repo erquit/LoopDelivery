@@ -1,0 +1,102 @@
+Continuous Play Mode. Keyboard movement and interactions. No warps or clock injection.
+walk 2.85, board 4.00, bike 5.25 tiles/s. Clock 1.140 min/s. Dialogue 150 wpm + 0.65 s per line.
+Tue 0  23:59   PostOfficeInterior   00:00 elapsed   walk 0.0 tiles in 0.0 s → Parcel
+Tue 1  07:00   PostOfficeInterior   00:40 elapsed   walk 8.1 tiles in 2.9 s → OfficeExit
+Tue 1  07:00   Main   Courier and artwork aligned. Mini and screen arrows point to Rosa
+Tue 1  07:00   Main   Courier and artwork aligned. Mini and screen arrows point to Rosa
+Tue 1  07:16   Main   01:01 elapsed   walk 41.1 tiles in 14.4 s → Nico
+Tue 1  07:32   Main   01:40 elapsed   walk 39.6 tiles in 13.9 s → OfficeDoor
+Tue 1  07:32   PostOfficeInterior   01:44 elapsed   walk 11.3 tiles in 4.0 s → Board
+Tue 1  07:32   PostOfficeInterior   02:05 elapsed   walk 8.9 tiles in 3.1 s → OfficeExit
+Tue 1  07:48   Main   02:20 elapsed   skate 56.6 tiles in 14.2 s → Ivo
+Tue 1  07:49   Main   02:20 elapsed   skate 0.0 tiles in 0.0 s → Ivo
+Tue 1  07:54   Main   02:39 elapsed   skate 18.4 tiles in 4.6 s → Teo
+Tue 1  08:08   Main   03:00 elapsed   skate 50.4 tiles in 12.6 s → Ada
+Tue 1  08:23   Main   03:22 elapsed   skate 51.0 tiles in 12.8 s → Teo
+Tue 1  08:34   Main   03:45 elapsed   skate 37.0 tiles in 9.3 s → Marta
+Tue 1  08:34   Main   03:52 elapsed   skate 0.0 tiles in 0.0 s → Marta
+Tue 1  08:44   Main   04:06 elapsed   skate 34.7 tiles in 8.7 s → Rosa
+Tue 1  08:54   Main   04:31 elapsed   skate 35.4 tiles in 8.9 s → OfficeDoor
+Tue 1  08:54   PostOfficeInterior   04:32 elapsed   walk 4.0 tiles in 1.4 s → Counter
+Tue 2  07:00   PostOfficeInterior   05:01 elapsed   New briefing predicted. Dawn reset.
+Tue 2  07:00   PostOfficeInterior   05:01 elapsed   SignOff.wav   3.000 s   peak 0.3571   RMS 0.0295
+Tue 2  07:00   PostOfficeInterior   05:08 elapsed   walk 21.1 tiles in 7.4 s → Board
+Tue 2  07:00   PostOfficeInterior   05:30 elapsed   walk 9.0 tiles in 3.1 s → OfficeExit
+Tue 2  07:10   Main   05:39 elapsed   skate 36.6 tiles in 9.2 s → Rosa
+Tue 2  07:10   Main   05:39 elapsed   Board.wav   7.000 s   peak 0.2097   RMS 0.0267
+Tue 2  07:10   Main   05:39 elapsed   skate 0.0 tiles in 0.0 s → Rosa
+Tue 2  07:23   Main   06:10 elapsed   skate 46.6 tiles in 11.7 s → DocksRoad
+Tue 2  07:36   CanalDocks   06:21 elapsed   skate 44.6 tiles in 11.2 s → Thermos
+Tue 2  07:37   CanalDocks   06:26 elapsed   skate 3.3 tiles in 0.8 s → GinoDoor
+Tue 2  07:37   GinoHouseInterior   06:28 elapsed   walk 4.2 tiles in 1.5 s → Photo
+Tue 2  07:37   GinoHouseInterior   06:38 elapsed   walk 6.7 tiles in 2.4 s → Gino
+Tue 2  07:37   GinoHouseInterior   06:38 elapsed   walk 0.0 tiles in 0.0 s → Gino
+Tue 2  07:37   GinoHouseInterior   07:14 elapsed   walk 4.0 tiles in 1.4 s → GinoExit
+Tue 2  07:53   CanalDocks   07:28 elapsed   walk 35.4 tiles in 13.6 s → Fisherman
+Tue 2  08:01   CanalDocks   07:49 elapsed   walk 20.6 tiles in 7.2 s → BridgeWest
+Tue 2  08:01   CanalDocks   07:49 elapsed   walk 0.0 tiles in 0.0 s → BridgeWest
+Tue 2  08:13   CanalDocks   08:03 elapsed   walk 28.3 tiles in 10.0 s → Simo
+Tue 2  08:13   CanalDocks   08:23 elapsed   walk 2.0 tiles in 0.7 s → Clipboard
+Tue 2  08:15   CanalDocks   08:28 elapsed   Bridge raised. Wait in the notebook.
+Tue 2  09:02   CanalDocks   08:44 elapsed   walk 46.2 tiles in 16.3 s → GinoDoor
+Tue 2  09:02   GinoHouseInterior   08:45 elapsed   walk 2.5 tiles in 0.9 s → Gino
+Tue 3  07:00   PostOfficeInterior   09:24 elapsed   New briefing predicted. Dawn reset.
+Tue 3  07:00   PostOfficeInterior   09:27 elapsed   walk 8.1 tiles in 2.9 s → OfficeExit
+Tue 3  07:01   Main   09:29 elapsed   walk 3.9 tiles in 1.4 s → Bike
+Tue 3  07:17   Main   09:43 elapsed   bike 73.2 tiles in 14.0 s → DocksRoad
+Tue 3  07:17   CanalDocks   09:43 elapsed   Bicycle.wav   7.000 s   peak 0.5134   RMS 0.0257
+Tue 3  07:35   CanalDocks   09:59 elapsed   bike 82.7 tiles in 15.8 s → OldRoad
+Tue 3  07:50   OldTown   10:12 elapsed   bike 67.8 tiles in 12.9 s → Gate
+Tue 3  07:54   OldTown   10:21 elapsed   bike 20.9 tiles in 4.0 s → Vera
+Tue 3  07:59   OldTown   10:48 elapsed   bike 20.1 tiles in 3.8 s → Elia
+Tue 3  07:59   OldTown   10:49 elapsed   bike 0.0 tiles in 0.0 s → Elia
+Tue 3  08:02   OldTown   10:58 elapsed   bike 13.1 tiles in 2.5 s → Marco
+Tue 3  08:08   OldTown   11:10 elapsed   bike 27.8 tiles in 5.3 s → Vera
+Tue 3  08:09   OldTown   11:18 elapsed   bike 2.6 tiles in 0.5 s → MeridianDoor
+Tue 3  08:09   MeridianAtelierInterior   11:20 elapsed   walk 3.7 tiles in 1.3 s → Ledger
+Tue 3  08:09   MeridianAtelierInterior   11:20 elapsed   walk 0.0 tiles in 0.0 s → Ledger
+Tue 3  08:09   MeridianAtelierInterior   12:09 elapsed   walk 3.9 tiles in 1.4 s → VeraInside
+Tue 3  08:09   MeridianAtelierInterior   12:17 elapsed   walk 3.0 tiles in 1.1 s → AtelierExit
+Tue 3  08:16   OldTown   12:24 elapsed   walk 18.8 tiles in 6.6 s → Gate
+Tue 3  08:31   ClockTowerHill   12:38 elapsed   walk 37.8 tiles in 13.3 s → TowerDoor
+Tue 3  08:31   ClockTowerHill   12:38 elapsed   walk 0.0 tiles in 0.0 s → TowerDoor
+Tue 3  08:31   ClockTowerHill   12:44 elapsed   Visited the tower before collecting the parcel. arthur.wait
+Tue 4  07:00   PostOfficeInterior   13:05 elapsed   New briefing predicted. Dawn reset.
+Tue 4  07:00   PostOfficeInterior   13:05 elapsed   walk 0.0 tiles in 0.0 s → Parcel
+Tue 4  07:00   PostOfficeInterior   13:21 elapsed   walk 8.1 tiles in 2.9 s → OfficeExit
+Tue 4  07:01   Main   13:23 elapsed   walk 3.9 tiles in 1.4 s → Bike
+Tue 4  07:08   Main   13:29 elapsed   bike 33.2 tiles in 6.3 s → Rosa
+Tue 4  07:19   Main   14:16 elapsed   bike 47.1 tiles in 9.0 s → DocksRoad
+Tue 4  07:30   CanalDocks   14:26 elapsed   bike 52.9 tiles in 10.1 s → BridgeEast
+Tue 4  07:37   CanalDocks   14:32 elapsed   bike 30.6 tiles in 5.8 s → OldRoad
+Tue 4  07:51   OldTown   14:46 elapsed   bike 67.8 tiles in 12.9 s → Gate
+Tue 4  08:00   ClockTowerHill   14:54 elapsed   bike 38.1 tiles in 7.3 s → TowerDoor
+Tue 4  08:00   ClockTowerHill   14:54 elapsed   By bicycle via Rosa with 60 minutes remaining.
+Tue 4  08:00   ClockTowerHill   14:54 elapsed   bike 0.0 tiles in 0.0 s → TowerDoor
+Tue 4  08:00   ClockTowerWorkshop   15:20 elapsed   walk 7.0 tiles in 2.5 s → Console
+Wed  07:00   PostOfficeInterior   15:31 elapsed   FirstLight.wav   5.000 s   peak 0.2094   RMS 0.0328
+Wed  07:00   PostOfficeInterior   15:42 elapsed   Pass opened 17 ms from the fifth sound.
+Wed  07:00   PostOfficeInterior   15:46 elapsed   DayTwo.wav   6.635 s   peak 0.3976   RMS 0.0501
+Wed  07:00   PostOfficeInterior   15:47 elapsed   Wednesday free walk unlocked.
+Wed  07:00   PostOfficeInterior   15:49 elapsed   walk 8.1 tiles in 2.9 s → OfficeExit
+Wed  07:00   Main   15:51 elapsed   walk 3.9 tiles in 1.4 s → Bike
+Wed  07:00   Main   16:01 elapsed   bike 51.5 tiles in 9.8 s → Marta
+Wed  07:00   Main   16:16 elapsed   bike 37.2 tiles in 8.3 s → Teo
+Wed  07:00   Main   16:27 elapsed   bike 0.1 tiles in 0.0 s → Ada
+Wed  07:00   Main   16:40 elapsed   bike 32.1 tiles in 6.1 s → DocksRoad
+Wed  07:00   CanalDocks   16:50 elapsed   bike 45.6 tiles in 9.9 s → Simo
+Wed  07:00   CanalDocks   16:59 elapsed   bike 0.5 tiles in 0.1 s → RailGino
+Wed  07:00   CanalDocks   17:11 elapsed   bike 39.3 tiles in 7.5 s → OldRoad
+Wed  07:00   OldTown   17:15 elapsed   bike 21.9 tiles in 4.2 s → Elia
+Wed  07:00   OldTown   17:30 elapsed   bike 45.8 tiles in 8.7 s → Gate
+Wed  07:00   ClockTowerHill   17:39 elapsed   bike 38.0 tiles in 8.4 s → TowerDoor
+Wed  07:00   ClockTowerWorkshop   17:41 elapsed   walk 3.1 tiles in 1.1 s → ArthurInside
+Wed  07:00   ClockTowerWorkshop   17:50 elapsed   walk 5.2 tiles in 1.8 s → WorkshopExit
+Wed  07:00   ClockTowerHill   17:57 elapsed   bike 37.8 tiles in 7.2 s → HillRoad
+Wed  07:00   OldTown   18:11 elapsed   bike 68.1 tiles in 13.0 s → OldRoadWest
+Wed  07:00   CanalDocks   18:27 elapsed   bike 84.4 tiles in 16.1 s → SquareRoad
+Wed  07:00   Main   18:37 elapsed   bike 45.5 tiles in 9.8 s → Fountain
+Wed  07:00   Main   18:47 elapsed   Fountain credits.
+Wed  07:00   Main   18:47 elapsed   Travel 1952.2 tiles. Dialogue 1320 words. Modeled reading 598.2 s. Wall time 1127.5 s.
+Wed  07:00   Main   18:47 elapsed   No stone or wood footsteps while mounted. Tuesday and Wednesday both replayed bearings, maps, wheel, valve.
+PASS   720 checks, 8 scenes, 4 Tuesdays, Wednesday with staff pass.

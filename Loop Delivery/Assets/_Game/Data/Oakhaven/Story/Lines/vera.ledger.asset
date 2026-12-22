@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: vera.ledger
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Well? Did everyone get the right box?
+    predictionText: Everyone's sorted. You sent #0000 to Arthur Finch, right?
+    predictionSkipLines: 3
+    predictionReply: Right here in Monday's book. One mainspring for the Clock Tower.
+  - speakerProfile: {fileID: 11400000, guid: b3ffdd6cbcf109e4894f00c41492200b, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "Your clock tools\u2014and everyone else has the right box now. Mind checking
+      this torn label?"
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "I take it back. You know what you're doing. Wait\u2026 that's our paper.
+      We didn't order #0000\u2014we <b>sent</b> it!"
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: One box went out Monday afternoon. A replacement mainspring for <b>Arthur
+      Finch</b>, the watchmaker up at the Clock Tower.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: He hates visitors. The code for the ivy gate next door is <b>{gate}</b>.
+      Get there before {cutoff} or he'll lock up for the clock test.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: b3ffdd6cbcf109e4894f00c41492200b, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: So I was reading the return address the whole time.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: Back to check the ledger? I've kept the page open for you.
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

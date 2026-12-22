@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: wed.twins
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 6050c12e5da600f448b14d9d427d1630, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 6050c12e5da600f448b14d9d427d1630, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Look at us. Two cups, one counter. When did we last do this?
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: a6cd4edc4a72e0d4b985d7264d35a722, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: We were about eight. You had to stand on a crate.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: Where were we? Two cups at the same counter. How long has it been?
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

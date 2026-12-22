@@ -1,0 +1,37 @@
+Play Mode   /   Early discoveries, optional errands skipped
+Accelerated approaches on connected walkable cells. Input System keys for interactions and selections. Clock jumps for boundary checks.
+Tue 0  23:59   PostOfficeInterior   Torn parcel targeted. Map unavailable before dawn.
+Tue 1  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, normal briefing
+Tue 1  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 1  07:00   CanalDocks   E   Main / DocksRoad → CanalDocks
+Tue 1  07:00   OldTown   E   CanalDocks / OldRoad → OldTown
+Tue 1  07:00   OldTown   E   Gate   gate.locked
+Tue 1  07:00   OldTown   E   Vera   vera.swap
+Tue 1  07:00   OldTown   E   Vera   vera.wait
+Tue 1  07:00   OldTown   E   Elia   elia.swap
+Tue 1  07:00   OldTown   E   Elia   elia.again
+Tue 1  07:00   OldTown   E   Marco   marco.swap
+Tue 1  07:00   OldTown   E   Vera   vera.inside
+Tue 1  07:00   MeridianAtelierInterior   E   OldTown / MeridianDoor → MeridianAtelierInterior
+Tue 1  07:00   MeridianAtelierInterior   E   VeraInside   vera.again
+Tue 1  07:00   MeridianAtelierInterior   O1 sender and recipient recorded. O2 seeds → paint → tools. O3 code and cutoff learned.
+Tue 1  07:00   OldTown   E   MeridianAtelierInterior / AtelierExit → OldTown
+Tue 1  07:00   CanalDocks   E   OldTown / OldRoadWest → CanalDocks
+Tue 1  07:00   Main   E   CanalDocks / SquareRoad → Main
+Tue 1  07:00   PostOfficeInterior   E   Main / OfficeDoor → PostOfficeInterior
+Tue 1  07:00   PostOfficeInterior   E   Counter   parcel.claim
+Tue 1  07:30   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 2  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, normal briefing
+Tue 2  07:00   PostOfficeInterior   E   Counter   parcel.claim
+Tue 2  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 2  07:00   CanalDocks   E   Main / DocksRoad → CanalDocks
+Tue 2  07:00   OldTown   E   CanalDocks / OldRoad → OldTown
+Tue 2  07:00   ClockTowerHill   E   OldTown / Gate → ClockTowerHill
+Tue 2  07:00   ClockTowerWorkshop   E   ArthurInside   arthur.switch
+Tue 2  07:00   ClockTowerWorkshop   T1 mainspring delivered and fitted, blue switch operated and receipt obtained
+Wed  07:00   PostOfficeInterior   Wednesday   ordinary briefing   passed 00:01, staff pass issued, free walk
+Wed  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Wed  07:00   Main   E   Teo   wed.teo
+Wed  07:00   Main   E   Teo   wed.teo.again
+Wed  07:00   Main   Early knowledge, automatic reset, no optional errands, E ending and distinct Wednesday dialogue.
+PASS   257 checks, 7 scenes, 2 Tuesdays, Wednesday with staff pass.

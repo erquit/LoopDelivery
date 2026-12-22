@@ -1,0 +1,96 @@
+Play Mode   /   Four Tuesdays to Wednesday
+Accelerated approaches on connected walkable cells. Input System keys for interactions and selections. Clock jumps for boundary checks.
+Tue 0  23:59   PostOfficeInterior   Torn parcel targeted. Map unavailable before dawn.
+Tue 1  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, normal briefing
+Tue 1  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 1  07:00   Main   Courier and artwork aligned. Mini and screen arrows point to Rosa
+Tue 1  07:00   Main   Tab wait cancelled, notebook pin retained at door, M + arrow + Enter locked Ivo
+Tue 1  07:00   Main   E   Teo   teo.busy
+Tue 1  07:00   Main   E   Teo   teo.later
+Tue 1  07:30   Main   S1 fire started at the cutoff without the valve
+Tue 1  07:34   Main   E   Rosa   rosa.late
+Tue 1  07:34   Main   E   Rosa   rosa.after
+Tue 1  07:34   Main   E   Ivo   ivo
+Tue 1  07:34   Main   Marta cancelled, returned with a reminder, continued the unread dialogue and acknowledged delivery
+Tue 1  07:34   Main   E   Nico   nico.intro
+Tue 1  07:34   Main   E   Teo   teo.coffee
+Tue 1  07:34   Main   E   Teo   teo.wait
+Tue 1  07:34   Main   E   Ada   ada.gelato
+Tue 1  07:34   Main   E   Teo   teo.finish
+Tue 1  07:34   Main   E   Ada   ada.thanks
+Tue 1  07:34   PostOfficeInterior   E   Main / OfficeDoor → PostOfficeInterior
+Tue 1  07:34   PostOfficeInterior   E   Board   board.borrow
+Tue 1  07:34   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 1  07:35   Main   C mount, move 1.26 tiles, park
+Tue 1  07:35   PostOfficeInterior   E   Main / OfficeDoor → PostOfficeInterior
+Tue 2  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, Predict + new reply
+Tue 2  07:00   PostOfficeInterior   E   Board   board.borrow
+Tue 2  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 2  07:00   Main   E   Rosa   rosa.early
+Tue 2  07:30   Main   E   Rosa   rosa.safe
+Tue 2  07:30   Main   E   Ivo   ivo.nico
+Tue 2  07:30   Main   S1 warm window, normal Marta Predict, Nico returned the board and signed off Ivo's maps
+Tue 2  07:30   CanalDocks   E   Main / DocksRoad → CanalDocks
+Tue 2  07:30   GinoHouseInterior   E   CanalDocks / GinoDoor → GinoHouseInterior
+Tue 2  07:30   GinoHouseInterior   E   Gino   gino.reel
+Tue 2  07:30   GinoHouseInterior   E   Gino   gino.wait
+Tue 2  07:30   CanalDocks   E   GinoHouseInterior / GinoExit → CanalDocks
+Tue 2  07:30   CanalDocks   Resumed the angler's directions and heard the Old Town clue after cancelling.
+Tue 2  07:30   CanalDocks   E   Fisherman   fisherman.again
+Tue 2  08:15   CanalDocks   Q1 bridge blocked access to Simo at 08:15
+Tue 2  08:15   CanalDocks   E   BridgeWest   bridge.closed
+Tue 2  08:45   CanalDocks   Q1 bridge reopened on schedule
+Tue 2  08:45   CanalDocks   E   Simo   simo.sign
+Tue 2  08:45   CanalDocks   E   Clipboard   clipboard
+Tue 2  08:45   CanalDocks   E   Simo   simo.signed
+Tue 2  08:45   GinoHouseInterior   E   CanalDocks / GinoDoor → GinoHouseInterior
+Tue 2  08:45   GinoHouseInterior   E   Gino   gino.again
+Tue 2  08:45   GinoHouseInterior   Q2 fishing reel, lunch, signed photo, shipping clipboard and saved bike combination. Q3 fisherman gossip retained.
+Tue 3  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, Predict + new reply
+Tue 3  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 3  07:00   Main   Space mount, move 1.64 tiles, park
+Tue 3  07:00   CanalDocks   E   Main / DocksRoad → CanalDocks
+Tue 3  07:00   OldTown   E   CanalDocks / OldRoad → OldTown
+Tue 3  07:00   OldTown   E   Gate   gate.locked
+Tue 3  07:00   OldTown   E   Vera   vera.swap
+Tue 3  07:00   OldTown   E   Vera   vera.wait
+Tue 3  07:00   OldTown   E   Elia   elia.swap
+Tue 3  07:00   OldTown   E   Elia   elia.again
+Tue 3  07:00   OldTown   E   Marco   marco.swap
+Tue 3  07:00   OldTown   E   Vera   vera.inside
+Tue 3  07:00   MeridianAtelierInterior   E   OldTown / MeridianDoor → MeridianAtelierInterior
+Tue 3  07:00   MeridianAtelierInterior   E   VeraInside   vera.again
+Tue 3  07:00   MeridianAtelierInterior   O1 sender and recipient recorded. O2 seeds → paint → tools. O3 code and cutoff learned.
+Tue 3  07:00   OldTown   E   MeridianAtelierInterior / AtelierExit → OldTown
+Tue 3  07:00   ClockTowerHill   E   OldTown / Gate → ClockTowerHill
+Tue 3  07:00   ClockTowerHill   E   Arthur   arthur.wait
+Tue 3  09:00   ClockTowerHill   09:00 lockout
+Tue 3  09:00   ClockTowerHill   E   Arthur   tower.again
+Tue 4  07:00   PostOfficeInterior   Dawn, physical state reset, label remembered, Predict + new reply
+Tue 4  07:00   PostOfficeInterior   E   Parcel   parcel.claim
+Tue 4  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Tue 4  07:00   Main   E   Rosa   rosa.early
+Tue 4  07:00   CanalDocks   E   Main / DocksRoad → CanalDocks
+Tue 4  07:00   OldTown   E   CanalDocks / OldRoad → OldTown
+Tue 4  07:00   ClockTowerHill   E   OldTown / Gate → ClockTowerHill
+Tue 4  07:00   ClockTowerWorkshop   E   ArthurInside   arthur.switch
+Tue 4  07:00   ClockTowerWorkshop   T1 mainspring delivered and fitted, blue switch operated and receipt obtained
+Wed  07:00   PostOfficeInterior   Wednesday   Predict   passed 00:01, staff pass issued, free walk
+Wed  07:00   Main   E   PostOfficeInterior / OfficeExit → Main
+Wed  07:00   Main   E   Marta   wed.marta
+Wed  07:00   Main   E   Marta   wed.marta.again
+Wed  07:00   Main   E   Teo   wed.twins
+Wed  07:00   Main   E   Ada   wed.twins.again
+Wed  07:00   CanalDocks   E   Main / DocksRoad → CanalDocks
+Wed  07:00   CanalDocks   E   Simo   wed.brothers
+Wed  07:00   CanalDocks   E   RailGino   wed.brothers.again
+Wed  07:00   OldTown   E   CanalDocks / OldRoad → OldTown
+Wed  07:00   ClockTowerHill   E   OldTown / Gate → ClockTowerHill
+Wed  07:00   ClockTowerWorkshop   E   ClockTowerHill / TowerDoor → ClockTowerWorkshop
+Wed  07:00   ClockTowerWorkshop   E   ArthurInside   wed.arthur
+Wed  07:00   ClockTowerHill   E   ClockTowerWorkshop / WorkshopExit → ClockTowerHill
+Wed  07:00   OldTown   E   ClockTowerHill / HillRoad → OldTown
+Wed  07:00   CanalDocks   E   OldTown / OldRoadWest → CanalDocks
+Wed  07:00   Main   E   CanalDocks / SquareRoad → Main
+Wed  07:00   Main   All eight scenes, rolls, coffee, photograph, flowers, sit, credits and free walk checked.
+PASS   730 checks, 8 scenes, 4 Tuesdays, Wednesday with staff pass.

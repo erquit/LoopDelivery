@@ -10,7 +10,7 @@ Both files are completely self-contained and bundled together in **[output/Loop_
 
 Our existing prototype of *Loop Delivery* gives players a working Tuesday morning in Oakhaven's town square, stopping before mystery parcel **#0000** can be solved or delivered.
 
-This folder proposes a complete, grounded **~20-minute game** across three districts plus a dedicated ending—without spending a single extra euro on assets or touching the existing Unity project files.
+This folder specifies a complete, grounded **~20-minute game** across three separate exterior districts plus a dedicated Clock Tower ending scene (and four enterable interior scenes), using our licensed LimeZu packs, local vetted free assets, and free web assets if needed.
 
 At **23:59**, you lift an undeliverable parcel (**#0000**) whose label is torn diagonally so only the top-left corner survives: a **sun over three waves** and the word **`… House`**. Midnight fog snaps you back to **07:00** on the same Tuesday, with your own sketch of that torn label already sitting in your notebook. Each district builds naturally toward one crisp final morning run:
 
@@ -51,4 +51,4 @@ Everything in the HTML guide works 100% offline—all eight pixel-art concept sc
 
 ---
 
-*ASTRA design collection · December 2026 · €0 extra spend · Concept art only (game files untouched; proposed timings still need a live playthrough).*
+*ASTRA design collection · December 2026 · Full-game implementation spec (concept art is decorative; district layouts are fleshed out in separate Unity scenes and timings tuned to match).*

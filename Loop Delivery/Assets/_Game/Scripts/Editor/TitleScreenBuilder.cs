@@ -516,7 +516,7 @@ public static class TitleScreenBuilder
         var ctrlBody = CreateTMP(
             "ControlsText",
             card.transform,
-            "WASD / Arrows: Move    •    E: Interact / Door\nSpace: Bike    •    Tab: Notebook    •    M: Map    •    Esc: Pause",
+            "WASD / Arrows  Move   •   E  Interact   •   Enter  Predict\nC  Skateboard   •   Space  Bike\nTab  Notebook   •   M  Map   •   Esc  Pause",
             bodyFont,
             16.5f,
             Ink,

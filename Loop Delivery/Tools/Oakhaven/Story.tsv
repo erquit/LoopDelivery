@@ -1,0 +1,216 @@
+id	speaker	text	prediction	reply	skip
+opening	You	Who were you meant for?
+opening	Torn label	#0000 — … House. A sun rising over three waves in the top-left corner.
+wake.first	You	Seven? Wait—I was just closing up.
+briefing	Beppe	First-day jitters, new kid? Take a breath. Monday's temp quit before dinner, so expect a few mix-ups out there.	Four parcels. Valve on top. Bakery past the fountain.	Look at you—been practicing in the mirror? Here you go.	1
+briefing	Beppe	Four parcels for the square. Get that valve to Rosa <b>before {fire}</b>. Her bakery's <b>past the fountain, on the left</b>. The fishing reel's for Gino at Canal Docks.
+parcel.look	You	The whole name's ripped off. Just this sun mark in the corner.
+parcel.look	Beppe	Been sitting there since yesterday afternoon. Can't send it out until someone figures out whose it is.
+board.unknown	Beppe	The blue skateboard? Monday's temp left the tag blank. Bring me the owner's name and a description.
+board.borrow	Beppe	That blue board? I'll need the owner's name and a description.	Nico's. Blue, three scratches, crooked sun.	Right you are. He says couriers can borrow it.	2
+board.borrow	You	It's Nico's board. Blue deck, three scratches near the tail and a crooked sun sticker.
+board.borrow	Beppe	That's the one. He left a note saying whoever works the shift can borrow it.
+office.done	Beppe	Four out of four. Ready to call it a day?
+rosa.early	Rosa	If you're here for sourdough, you're early. If you've got my shutoff valve, you're a lifesaver.	One shutoff valve. Listen to that lovely silence.	Music to my ears, love. First roll's yours.	4
+rosa.early	You	One shutoff valve, right on time.
+rosa.early	Rosa	There. Hear that?
+rosa.early	You	I don't hear anything.
+rosa.early	Rosa	Exactly. First roll out of the oven is yours.
+rosa.late	Rosa	Everyone's out safe. Watch your shoes near the glass.	Is everyone out? I've got the valve.	All safe, love. Here—I'll sign right here.	2
+rosa.late	You	I brought your valve.
+rosa.late	Rosa	Oh, love. I needed it before {fire} to shut the oven off. Pass me the pen—even a rough morning deserves a receipt.
+rosa.roll	You	You wouldn't happen to have a warm roll set aside for me?
+rosa.roll	Rosa	Did I promise you one? Hmm… well, I like the sound of it. Take one.
+ivo	Ivo	Monday's guy hung my window map upside down. Only the pigeon outside noticed.	Fresh street maps. North goes at the top this time.	Ha! You and that pigeon.	1
+ivo	Ivo	Ah, fresh street maps! See those little lanes across the canal? That's where all the old workshops are.
+marta	Marta	Please, just tell me it's Wednesday.	New date wheel. Thirty-seven forms stamped with the wrong day, right?	Don't remind me—here, I'll sign right away.	2
+marta	You	Tuesday.
+marta	Marta	Wonderful. There go thirty-seven forms.
+marta.again	Marta	Back again? Still Tuesday, unfortunately. At least the new date wheel works.
+nico.intro	Nico	Hey—you didn't happen to see a blue skateboard at the post office? Three scratches near the tail.	Blue deck, three scratches, crooked sun sticker?	It was straight once! You can borrow it from Lost & Found.	2
+nico.intro	You	With a crooked sun sticker?
+nico.intro	Nico	I put that sticker on straight! It just… migrated. Go ahead and ride it—I left a note at <b>Lost & Found</b>.
+wake.loop	You	Seven o'clock? That's my handwriting—and I haven't even stepped outside yet.
+wake.fire	You	The valve! If I run straight to Rosa's first, I can stop the fire.
+wake.roll	You	Wait—if Tuesday started over, does Rosa still owe me a roll?
+wake.docks	You	That sun on the cargo boxes… I need to get down to Canal Docks.
+wake.vera	You	Meridian House. Someone in Old Town must know who that parcel's for.
+wake.tower	You	Meridian House sent it. Grab #0000, beat the drawbridge and reach the Clock Tower before {cutoff}.
+office.again	Beppe	Checking in? Four signatures from the square and I can stamp your shift card.
+parcel.again	Beppe	Still looking at that sun? Try asking around the square. Someone's bound to know it.
+parcel.claim	You	Found the recipient—Arthur Finch at the Clock Tower. Meridian House checked Monday's outgoing book.
+parcel.claim	Beppe	Clock Tower, eh? Give me a second to write his name on it. All yours, kid.
+parcel.held	Beppe	It's in your bag, kid. Give my regards to Arthur.
+board.hint	Beppe	Still no name? Try the fountain. There's usually a kid there doing tricks.
+board.held	You	I've got Nico's board. I can ride it with C.
+board.returned	You	Back where it belongs. With Nico.
+bike.locked	Bike tag	Donated to Oakhaven Express by Gino, retired postman. Ask at the canal house for the combination.
+bike.hint	You	Still locked. I'll have to ask Gino at Canal Docks.
+bike.unlock	You	<b>{bike}</b>… click! Thanks, Gino.
+bike.taken	You	Got the bike. Space to ride or park.
+rosa.safe	Rosa	Come to check on us? Quiet as a mouse in there, apart from the crusts cracking.
+rosa.after	Rosa	Sweet of you to check back. We're all safe. The next batch will have to wait.
+rosa.offer	You	She promised me the first warm roll. Does it count if it was a different Tuesday?
+rosa.ate	Rosa	A little evidence of that roll on your collar, love.
+ivo.again	Ivo	Back for a second opinion? Our friend on the sill approves of the new map.
+ivo.nico	Ivo	Nico got the maps here in one piece. I wish I could say the same for the pigeon's dignity.
+nico.bearings	Nico	New bearings! Funny—I still had a whole skateboard attached when I ordered these.	Got your bearings. And I know exactly where your board is.	Sweet! That's the whole set.
+nico.again	Nico	Hey again! If you see my board at Lost & Found, take it for a spin.
+nico.return	Nico	There's my board! Want to hand it back so I can fix that squeaky wheel?
+nico.fixed	Nico	Beautiful. Give that wheel a spin. Hear anything? Me neither.
+nico.offer	Nico	I'm skating past the bookshop anyway. Want me to drop off those maps for you?
+nico.signed	Nico	Got Ivo's signature. And a deeply judgmental stare from a pigeon.
+nico.sent	Nico	Maps delivered, boss. Think that pigeon knows my name now.
+teo.busy	Teo	First day on the route? Get a delivery under your belt, then come see me. I could use a hand.
+teo.later	Teo	Still getting your bearings? Come back after your first delivery.
+teo.coffee	Teo	Mind running this hot coffee over to my sister Ada? Neither of us can leave our stall during the morning rush.	Coffee for Ada? I'll take it.	Thanks! Tell her I don't need anything.
+teo.wait	Teo	Ada's across the square, remember? The gelato stall.
+teo.finish	Teo	I told her I didn't want any. …Wait, did she give you a spoon?	Lemon gelato. Need a spoon?	You read my mind.
+teo.finish	Teo	That little sun in your notebook… I see it stamped on cargo boxes down at <b>Canal Docks</b>.
+teo.thanks	Teo	Thanks again for the run! Remember those cargo boxes at Canal Docks if you're still looking for that sun.
+ada.busy	Ada	See my brother over at the coffee stall? He keeps waving a cup at me. Try him first.
+ada.later	Ada	Still waving, is he? Ask Teo about that coffee.
+ada.gelato	Ada	Oh, bless him—and bless you! Take this <b>lemon gelato</b> back to my brother. He always swears he doesn't want any.	Coffee for you. Lemon gelato for Teo?	With a spoon, please!
+ada.wait	Ada	Back for a spoon? Here. Teo's at the coffee stall.
+ada.thanks	Ada	Thanks again! That sun you drew is on the cargo boxes at Canal Docks. We get our lemons there.
+fountain	You	There's a penny sitting right on the spout. Someone's wish is getting a good wash.
+fisherman	Fisherman	Mind the bell, kid—the drawbridge lifts from <b>{up} to {down}</b> for the morning barge.	Bridge up at {up}, down at {down}. Trouble in Old Town?	Aye. The repairer says the courier mixed up her street.	1
+fisherman	Fisherman	The repairer from Old Town looked frantic today. Said yesterday's courier mixed up her whole street.
+fisherman.again	Fisherman	Back already? Bridge goes up at {up}, down at {down}. Fish keep their own hours.
+bridge	Bridge notice	Morning barge crossing. Drawbridge raised from <b>{up} to {down}</b>.
+bridge.closed	You	The barge has the right of way. Bridge comes down at <b>{down}</b>.
+gino.reel	Gino	For me? Let's see what you've got in that bag.	Fishing reel for you. Thermos and photo for Simo across the bridge?	Right on time! Have him sign the back and bring it back to me.	4
+gino.reel	You	Package for Gino—looks like a new fishing reel.
+gino.reel	Gino	Hah! Right on time. I walked your exact route for thirty years before my knees gave out.
+gino.reel	Gino	My brother <b>Simo</b> works the freight dock across the bridge. Could you take his lunch thermos? Left it on my porch again.
+gino.reel	Gino	And bring this bridge photo back with his signature. He always wrote something rude on the back of photos. This one's blank!
+gino.wait	Gino	Still got that photo? Simo's at the freight dock across the bridge. Tell him to make it a good one.
+gino.photo	Gino	“Little brother.” The man is fifty-six.	Still late, apparently. Can I borrow your old green-basket bike?	It's the post office's now. The combination is {bike}.	1
+gino.photo	Gino	I gave my green-basket bike to the post office last week. Here's the lock combination—<b>{bike}</b>. It's yours to ride.
+gino.photo	Gino	That sun mark in your sketch… top-left corner? Funny place for a destination, kid. Ask <b>Meridian House</b> in Old Town.
+gino.again	Gino	Good to see you again. That green basket outside the post office used to carry half the town's letters.
+photo	Bridge photo	Opening day. Two brothers in their Sunday best, one with his eyes shut. Nothing on the back.
+photo.old	Bridge photo	“Still late. Love, your little brother.”
+thermos	Lunch thermos	Still warm. Someone's scratched SIMO into the lid.
+simo.greet	Simo	Looking for a delivery address? My brother Gino knows every door in town. Try the canal house across the bridge.
+simo.again	Simo	Any luck finding Gino? Ask him if I left something on his porch.
+simo.sign	Simo	My thermos! You're a lifesaver, kid. Wait—did Gino send that old bridge photo too? Give me that pen.	Your lunch. And Gino wants a few rude words on this photo.	“Still late. Love, your little brother.” There you go.	1
+simo.sign	Back of photo	“Still late. Love, your little brother.”
+simo.sign	Simo	He'll know who it's from. That sun over three waves you're asking about? Here, peek at my shipping clipboard.
+simo.signed	Simo	Thanks again for lunch. Give Gino that photo back, will you?
+clipboard	Shipping clipboard	Sun over three waves — <b>Meridian House</b>, Old Town.
+clipboard.again	You	Same sun, same three waves. Meridian House in Old Town.
+vera.swap	Vera	Another Oakhaven Express courier? Monday's temp scrambled three deliveries on this lane before he quit.	Seeds to Elia, paint to Marco, clock tools back to you. Then the ledger?	Exactly. Here are the seeds.	2
+vera.swap	Vera	I've got Elia's <b>flower seeds</b> and my clock tools are missing. Marco's looking for his paint cans, too.
+vera.swap	Vera	Here, take the seeds. Get all three boxes to the right people and I'll check my ledger for your torn parcel.
+vera.wait	Vera	Still sorting it out? Elia needs seeds, Marco needs paint and I need my clock tools.
+vera.inside	Vera	You found my tools! Bring them to the desk inside Meridian House. I'll get the ledger.
+vera.ledger	Vera	Well? Did everyone get the right box?	Everyone's sorted. You sent #0000 to Arthur Finch, right?	Right here in Monday's book. One mainspring for the Clock Tower.	3
+vera.ledger	You	Your clock tools—and everyone else has the right box now. Mind checking this torn label?
+vera.ledger	Vera	I take it back. You know what you're doing. Wait… that's our paper. We didn't order #0000—we <b>sent</b> it!
+vera.ledger	Vera	One box went out Monday afternoon. A replacement mainspring for <b>Arthur Finch</b>, the watchmaker up at the Clock Tower.
+vera.ledger	Vera	He hates visitors. The code for the ivy gate next door is <b>{gate}</b>. Get there before {cutoff} or he'll lock up for the clock test.
+vera.ledger	You	So I was reading the return address the whole time.
+vera.again	Vera	Checking the address again? Arthur Finch, Clock Tower. Ivy gate code {gate}. Get there before {cutoff}.
+elia.greet	Elia	Yesterday's courier left me paint cans instead of my flower seeds! Vera's sorting things out at Meridian House.
+elia.wait	Elia	Any sign of my seeds? Try Vera at Meridian House. I can hear something rattling in her box.
+elia.swap	Elia	My marigolds! You're miles better than yesterday's fellow. Here, take these <b>paint cans</b> to Marco.	Marigolds for you, paint for Marco?	Oh, thank goodness. Here you go!
+elia.again	Elia	Back to see if they've sprouted? Give them a little time, dear.
+marco.greet	Marco	Tell me you brought my paint cans. All I got yesterday was a heavy box of clock tools!
+marco.wait	Marco	Still hunting for paint? Try Elia across the lane. She's got blue fingerprints all over her gate.
+marco.swap	Marco	Finally! Take these <b>clock tools</b> back to Vera. I'd better get painting before the light goes.	Your paint. Got Vera's tools?	Right here. Thanks!
+marco.again	Marco	Good to see you again. Mind that gatepost. Still wet.
+gate.locked	You	Four digits. Maybe the repairer at Meridian House knows the code.
+gate.hint	You	Still locked. I should talk to Vera about those mixed-up deliveries.
+gate.open	You	<b>{gate}</b>… there we go.
+tower.late	Porch notice	Clock test in progress. Next collection on <b>Wednesday</b>.
+tower.late	You	Wednesday? There hasn't been a Wednesday.
+tower.again	You	Still closed. Next Tuesday I'll need to get here before {cutoff}.
+tower.hours	Porch notice	Deliveries accepted before <b>{cutoff}</b>. Please keep the gate clear.
+arthur.wait	Arthur	Oakhaven Express? I'm expecting a mainspring from Meridian House. Could you check the post office?
+arthur.hint	Arthur	Back empty-handed? Ask your postmaster for the parcel. Arthur Finch, Clock Tower. I lock up at {cutoff}.
+arthur.deliver	Arthur	There you are! Thank goodness—come inside for just a second.
+arthur.spring	Arthur	There. This tiny mainspring is the only thing that keeps the tower clock from winding itself backwards at midnight.
+arthur.spring	You	So that's what's been resetting Tuesday.
+arthur.spring	Arthur	See that downward curve on the blue console? Flip the <b>stabilizer switch</b> for me—you earned it.
+arthur.switch	Arthur	Go on. The switch on the blue console. I'll watch the hands.
+console	Signed receipt	Received — #0000 — Arthur Finch, watchmaker.
+wed.midnight	You	Wednesday. It's actually Wednesday.
+wed.choice	Beppe	Morning! Ready for your first round?
+wed.predict	You	Four parcels. The valve's on top.
+wed.predict	Beppe	Five, partner. This one's for you.
+wed.normal	Beppe	Four for the town—and one for you, partner.
+wed.beppe	Beppe	Tuck that pass somewhere safe, partner. You've got a whole town to get to know.
+wed.beppe.again	Beppe	Back so soon? Take your time today. The mail can wait a little.
+wed.rosa	Rosa	Wednesday's a cinnamon day, love. You can usually tell from halfway down the street.
+wed.rosa.again	Rosa	There you are again. Followed your nose, did you?
+wed.ivo	Ivo	The map's the right way up at last. Now the pigeon's got his head on sideways.
+wed.ivo.again	Ivo	Still watching him? I think he preferred it upside down.
+wed.marta	Marta	Please, just tell me it's Wednesday.
+wed.marta	You	It's Wednesday.
+wed.marta	Marta	Oh, say that again.
+wed.marta.again	You	Wednesday.
+wed.marta.again	Marta	Lovely.
+wed.nico	Nico	Hey, check it out! I can do a whole lap of the fountain without putting a foot down.
+wed.nico.again	Nico	You saw that, right? The bit before I hit the bench.
+wed.teo	Teo	One coffee for Ada, one for me. I might even get to drink mine hot today.
+wed.teo.again	Teo	Back for another? Give me a moment. I'm down to my last clean cup.
+wed.ada	Ada	Wednesday special. Lemon gelato with a little curl of peel on top. My brother eats the peel first.
+wed.ada.again	Ada	You came back! Here, try the peel. I candy it myself.
+wed.twins	Ada	Look at us. Two cups, one counter. When did we last do this?
+wed.twins	Teo	We were about eight. You had to stand on a crate.
+wed.twins.again	Teo	Still on our break. Ada says it only starts when we both sit down.
+wed.gino	Gino	Wednesday was always my favorite round. Letters from home for the crews down at the docks.
+wed.gino.again	Gino	Back for another story? Pull up a chair. My knees like a long one.
+wed.simo	Simo	Got my lunch, got my pen, got both boots on. Wednesday's off to a good start.
+wed.simo.again	Simo	Come to check on me? I've even got the lid for the thermos.
+wed.brothers	Gino	Look at that. Same spot as the old photo.
+wed.brothers	Simo	Think you can keep your eyes open this time?
+wed.brothers.again	Simo	You're back! Quick, get a picture while he's smiling.
+wed.fisherman	Fisherman	Quiet this morning. I can hear the clock all the way down here.
+wed.fisherman.again	Fisherman	Shh. Hear that? First bite of the day.
+wed.vera	Vera	Every clock in the shop struck seven together. For a moment I thought someone had dropped a piano.
+wed.vera.again	Vera	Back for the next performance? On the hour, every hour.
+wed.elia	Elia	Look who came up to say good morning! All those little orange faces.
+wed.elia.again	Elia	Back to visit the marigolds? They like a bit of conversation.
+wed.marco	Marco	I'm calling this shade Wednesday Blue. Hold it up against the sky. See?
+wed.marco.again	Marco	Changed your mind about the color? Too late. I've done the whole door.
+wed.arthur	Arthur	I stayed up to hear it strike midnight. Then I stayed up to hear it strike one.
+wed.arthur.again	Arthur	Back again? I think I can leave the clock to its own devices for a while.
+wed.fountain	You	I think this might be my favorite place to sit.
+wed.fountain.again	You	There's still a little sun on the stone.
+office.repeat	Beppe	Back at my counter already? Let me know when you've filled in that shift card.
+office.doneAgain	Beppe	Ready now? I can still stamp that card and close up for the night.
+office.light	Beppe	Arthur's parcel is yours. Taking the square route as well? The extra mail is still here.
+office.lightAgain	Beppe	Changed your mind? The other parcels are still on the shelf.
+office.last	Beppe	You've got Arthur's parcel. Get going, partner. The tower closes at {cutoff}.
+office.empty	Beppe	That roll of stamps is the only thing you haven't delivered. Time for a break?
+board.retry	Beppe	Still thinking about the board? Nico says you can take it for the shift.
+nico.returnAgain	Nico	Ready to give it back? I can still hear that wheel from here.
+nico.offerAgain	Nico	Changed your mind about Ivo's maps? I'm still headed that way.
+nico.back	Nico	Hey again! Smooth as glass now. Thanks for getting my wheels turning.
+nico.keep	Nico	I can hear you coming a block away. Ride it a little longer if you like.
+rosa.retry	Rosa	Checking on those rolls again, love? There's one here with your name on it.
+rosa.none	Rosa	Everyone's fine. I could really use a new shutoff valve, though.
+ivo.none	Ivo	If there are any fresh maps back at the depot, do send them over. This one's upside down.
+marta.none	Marta	No date wheel for me? I suppose it's one more day of stamping by hand.
+simo.sent	Simo	Did he laugh? I knew he would.
+simo.clue	Simo	Go on, check the clipboard by the truck. It's there beside the sun.
+gino.none	Gino	Ah, the new courier! Waiting on a reel from the post office. Might you have seen it?
+gino.noneAgain	Gino	Any word on that reel? It's the fish who get the day off, at this rate.
+vera.desk	Vera	Got the tools? I'll be inside at the desk. Let's check that ledger together.
+vera.remind	Vera	We're nearly there. Bring the tools inside to the desk, remember?
+bridge.again	Bridge notice	Morning barge. Crossing closed from {up} to {down}. Please wait behind the barrier.
+gate.ready	You	The lock's open. Straight ahead to the tower.
+tower.no	You	Arthur's name belongs on that parcel. I'll need to collect it at the post office.
+parcel.wed	You	The shelf's empty. Good.
+photo.wed	Bridge photo	This time, both of them are smiling.
+wed.board	You	Properly labeled now. Nico would be proud.
+wed.ledger	Outgoing ledger	Monday. One mainspring for Arthur Finch. A neat tick beside it.
+wed.clock	You	Still going forward.
+wed.street	You	I have a little time to walk before I go home.
+sit	You	Just a minute. I want to hear the water.
+night	You	Almost midnight. One more look at that torn label…
+lastchance	You	Arthur starts his daily test at {cutoff}. I'll have to try again tomorrow. Or today.
+wed.offer	Beppe	Before you go, partner. First round's on me.
+fountain.again	You	The water keeps falling. For a moment I can almost tell what time it is.

@@ -1,0 +1,224 @@
+{
+    "layers":  [
+                   {
+                       "name":  "Floor",
+                       "x":  0,
+                       "y":  0,
+                       "order":  -100,
+                       "file":  "Floor.png"
+                   },
+                   {
+                       "name":  "Walls",
+                       "x":  6,
+                       "y":  4,
+                       "order":  -99,
+                       "file":  "Walls.png"
+                   },
+                   {
+                       "name":  "Sill",
+                       "x":  6,
+                       "y":  239,
+                       "order":  1000,
+                       "file":  "Sill.png"
+                   },
+                   {
+                       "name":  "Mat",
+                       "x":  171,
+                       "y":  221,
+                       "order":  -90,
+                       "file":  "Mat.png"
+                   },
+                   {
+                       "name":  "Windows",
+                       "x":  33,
+                       "y":  13,
+                       "order":  -89,
+                       "file":  "Windows.png"
+                   },
+                   {
+                       "name":  "TackleAndStove",
+                       "x":  31,
+                       "y":  32,
+                       "order":  -88,
+                       "file":  "TackleAndStove.png"
+                   },
+                   {
+                       "name":  "Breakfast",
+                       "x":  60,
+                       "y":  119,
+                       "order":  0,
+                       "file":  "Breakfast.png"
+                   },
+                   {
+                       "name":  "Rug",
+                       "x":  196,
+                       "y":  125,
+                       "order":  -87,
+                       "file":  "Rug.png"
+                   },
+                   {
+                       "name":  "Sofa",
+                       "x":  221,
+                       "y":  123,
+                       "order":  0,
+                       "file":  "Sofa.png"
+                   },
+                   {
+                       "name":  "CoffeeTable",
+                       "x":  243,
+                       "y":  156,
+                       "order":  -84,
+                       "file":  "CoffeeTable.png"
+                   },
+                   {
+                       "name":  "EasyChair",
+                       "x":  317,
+                       "y":  152,
+                       "order":  0,
+                       "file":  "EasyChair.png"
+                   },
+                   {
+                       "name":  "FishingCase",
+                       "x":  299,
+                       "y":  199,
+                       "order":  0,
+                       "file":  "FishingCase.png"
+                   },
+                   {
+                       "name":  "Books",
+                       "x":  32,
+                       "y":  192,
+                       "order":  0,
+                       "file":  "Books.png"
+                   },
+                   {
+                       "name":  "Photo",
+                       "x":  247,
+                       "y":  154,
+                       "order":  -83,
+                       "file":  "Photo.png"
+                   },
+                   {
+                       "name":  "Sunlight",
+                       "x":  98,
+                       "y":  66,
+                       "order":  -74,
+                       "file":  "Sunlight.png"
+                   },
+                   {
+                       "name":  "Light",
+                       "x":  0,
+                       "y":  0,
+                       "order":  1000,
+                       "file":  "Light.png"
+                   }
+               ],
+    "solids":  [
+                   {
+                       "x":  0,
+                       "y":  0,
+                       "w":  384,
+                       "h":  64
+                   },
+                   {
+                       "x":  0,
+                       "y":  64,
+                       "w":  17,
+                       "h":  192
+                   },
+                   {
+                       "x":  367,
+                       "y":  64,
+                       "w":  17,
+                       "h":  192
+                   },
+                   {
+                       "x":  17,
+                       "y":  239,
+                       "w":  149,
+                       "h":  17
+                   },
+                   {
+                       "x":  218,
+                       "y":  239,
+                       "w":  149,
+                       "h":  17
+                   },
+                   {
+                       "x":  166,
+                       "y":  251,
+                       "w":  52,
+                       "h":  5
+                   },
+                   {
+                       "x":  17,
+                       "y":  64,
+                       "w":  350,
+                       "h":  16
+                   },
+                   {
+                       "x":  292,
+                       "y":  79,
+                       "w":  72,
+                       "h":  26
+                   },
+                   {
+                       "x":  60,
+                       "y":  128,
+                       "w":  33,
+                       "h":  25
+                   },
+                   {
+                       "x":  222,
+                       "y":  131,
+                       "w":  63,
+                       "h":  23
+                   },
+                   {
+                       "x":  244,
+                       "y":  161,
+                       "w":  23,
+                       "h":  17
+                   },
+                   {
+                       "x":  317,
+                       "y":  164,
+                       "w":  21,
+                       "h":  15
+                   },
+                   {
+                       "x":  32,
+                       "y":  207,
+                       "w":  117,
+                       "h":  28
+                   },
+                   {
+                       "x":  299,
+                       "y":  213,
+                       "w":  64,
+                       "h":  22
+                   }
+               ],
+    "anchors":  [
+                    {
+                        "name":  "Exit",
+                        "x":  192,
+                        "y":  238
+                    },
+                    {
+                        "name":  "Arrival",
+                        "x":  192,
+                        "y":  201
+                    },
+                    {
+                        "name":  "Gino",
+                        "x":  155,
+                        "y":  146
+                    },
+                    {
+                        "name":  "Photo",
+                        "x":  255,
+                        "y":  180
+                    }
+                ]
+}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: ivo
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 20400064ab9294c49ba978c5d3b6e11a, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 20400064ab9294c49ba978c5d3b6e11a, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Monday's guy hung my window map upside down. Only the pigeon outside noticed.
+    predictionText: Fresh street maps. North goes at the top this time.
+    predictionSkipLines: 1
+    predictionReply: Ha! You and that pigeon.
+  - speakerProfile: {fileID: 11400000, guid: 20400064ab9294c49ba978c5d3b6e11a, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Ah, fresh street maps! See those little lanes across the canal? That's
+      where all the old workshops are.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: Still got those maps for me? The pigeon and I are ready for them.
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

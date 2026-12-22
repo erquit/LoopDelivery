@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: simo.sign
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 2210a2691e701774f8b630d378083c59, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 2210a2691e701774f8b630d378083c59, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "My thermos! You're a lifesaver, kid. Wait\u2014did Gino send that old
+      bridge photo too? Give me that pen."
+    predictionText: Your lunch. And Gino wants a few rude words on this photo.
+    predictionSkipLines: 1
+    predictionReply: "\u201CStill late. Love, your little brother.\u201D There you
+      go."
+  - speakerProfile: {fileID: 11400000, guid: a767eb944b19c484e995f964764857d0, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "\u201CStill late. Love, your little brother.\u201D"
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: 2210a2691e701774f8b630d378083c59, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: He'll know who it's from. That sun over three waves you're asking about?
+      Here, peek at my shipping clipboard.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: Back with lunch and the photograph? I've still got the pen.
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

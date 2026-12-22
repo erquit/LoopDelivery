@@ -112,6 +112,7 @@ public class PauseMenuController : MonoBehaviour
 
     private bool IsAnyOtherModalOpen()
     {
+        if (Oakhaven.TownSession.Current) return Oakhaven.TownSession.Current.Occupied;
         ResolveSceneModals();
         return (tabMenu != null && tabMenu.IsOpen) ||
                (minimap != null && minimap.IsExpanded) ||

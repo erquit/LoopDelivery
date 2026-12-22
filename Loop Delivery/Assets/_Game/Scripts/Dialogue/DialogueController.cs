@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 // One scene-owned presenter. It never gives items or stores quest progress.
-public class DialogueController : MonoBehaviour
+public partial class DialogueController : MonoBehaviour
 {
     [SerializeField] private GameObject panel;
     [SerializeField] private TMP_Text speakerText;
@@ -43,6 +43,8 @@ public class DialogueController : MonoBehaviour
 
     private void Awake()
     {
+        // The street presentation is constructed once from the route's paper and font settings.
+        if (panel == null) return;
         portraitFrame = panel.transform.Find("PortraitFrame")?.gameObject;
         if (speakerText != null) defaultSpeakerMinX = speakerText.rectTransform.anchorMin.x;
         if (bodyText != null) defaultBodyMinX = bodyText.rectTransform.anchorMin.x;
@@ -53,12 +55,14 @@ public class DialogueController : MonoBehaviour
 
     private void OnDestroy()
     {
+        if (panel == null) return;
         continueButton.onClick.RemoveListener(Continue);
         optionalButton.onClick.RemoveListener(ChooseOptionalAction);
     }
 
     private void OnDisable()
     {
+        if (routeView != null) { if (IsOpen) EndStreet(Oakhaven.Choice.Cancel); return; }
         // Disabling/unloading the UI cancels without awarding completion effects.
         if (IsOpen) Close(false);
     }
@@ -98,7 +102,8 @@ public class DialogueController : MonoBehaviour
         else if (keyboard.eKey.wasPressedThisFrame) Continue();
         else if (keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame)
         {
-            if (CanPredict() || HasOptionalAction) ChooseOptionalAction();
+            if (routeView != null) ChooseOptionalAction();
+            else if (CanPredict() || HasOptionalAction) ChooseOptionalAction();
             else Continue();
         }
     }
@@ -121,6 +126,7 @@ public class DialogueController : MonoBehaviour
 
     private bool CanPredict()
     {
+        if (routeView != null) return StreetPrediction();
         if (!tracksPrediction || showingPrediction || HasOptionalAction ||
             string.IsNullOrWhiteSpace(dialogue.lines[lineIndex].predictionText))
             return false;
@@ -137,12 +143,14 @@ public class DialogueController : MonoBehaviour
     private void ShowLine()
     {
         showingPrediction = false;
+        predictedReply = false;
         nextLineIndex = lineIndex + 1;
         RefreshLine();
     }
 
     private void RefreshLine()
     {
+        if (routeView != null) { ShowStreet(); return; }
         DialogueDataSO.Line line = dialogue.lines[lineIndex];
         DialogueSpeakerSO speaker = showingPrediction ? courierSpeaker : SpeakerOf(line);
         speakerText.text = !showingPrediction && !string.IsNullOrWhiteSpace(line.speaker)
@@ -159,6 +167,12 @@ public class DialogueController : MonoBehaviour
 
     private void RememberCurrentLine()
     {
+        if (routeView != null)
+        {
+            if (!showingPrediction && !predictedReply && !showingReturn) courierMemory.RememberDialogueLine(dialogue, lineIndex);
+            showingReturn = false;
+            return;
+        }
         if (tracksPrediction && !showingPrediction && IsNpcLine(dialogue.lines[lineIndex]))
             courierMemory.RememberDialogueLine(dialogue, lineIndex);
     }
@@ -192,16 +206,24 @@ public class DialogueController : MonoBehaviour
     public void Continue()
     {
         if (!IsOpen) return;
+        if (routeView != null && ContinueStreet()) return;
         RememberCurrentLine();
         OnLineAdvanced?.Invoke();
         lineIndex = nextLineIndex;
-        if (lineIndex >= dialogue.lines.Length) Close(true);
+        if (lineIndex >= dialogue.lines.Length && routeView != null) EndStreet(Oakhaven.Choice.Continue);
+        else if (lineIndex >= dialogue.lines.Length) Close(true);
         else ShowLine();
     }
 
     public void ChooseOptionalAction()
     {
         if (!IsOpen) return;
+        if (routeView != null && CanChooseAlternate)
+        {
+            RememberCurrentLine();
+            EndStreet(Oakhaven.Choice.Alternative);
+            return;
+        }
         if (CanPredict())
         {
             showingPrediction = true;
@@ -218,6 +240,17 @@ public class DialogueController : MonoBehaviour
 
     public void Cancel()
     {
+        if (routeView != null)
+        {
+            if (IsOpen && !string.IsNullOrEmpty(cancelLabel))
+            {
+                // This line was visible even if the player declined the action. Unseen lines
+                // are still required before a Predict shortcut may cover the whole exchange.
+                RememberCurrentLine();
+                EndStreet(Oakhaven.Choice.Cancel);
+            }
+            return;
+        }
         if (IsOpen) Close(false);
     }
 

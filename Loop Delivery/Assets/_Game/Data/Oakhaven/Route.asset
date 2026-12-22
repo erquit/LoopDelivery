@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1e2097dc7ab2f74da6a0ca6d7e19f88, type: 3}
+  m_Name: Route
+  m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.TownSettings
+  walk: 3.5
+  skate: 4.75
+  cycle: 6
+  gameMinutesPerSecond: 1.14
+  start: 420
+  fire: 450
+  bridgeUp: 495
+  bridgeDown: 525
+  towerCutoff: 540
+  waitMinutes: 30
+  bikeCode: 1956
+  gateCode: 2417
+  fadeSeconds: 0.16
+  rewindSeconds: 1.65
+  midnightSeconds: 2.8
+  sunriseSeconds: 1.25
+  cameraReferenceHeight: 250
+  body: {fileID: 11400000, guid: f5a77ad884daf9545b51005ad14c5d4b, type: 2}
+  heading: {fileID: 11400000, guid: 6072c12cde38c4445a4318bfdb0444b5, type: 2}
+  paper: {fileID: 21300000, guid: e1c90735f86d7b142abd4cefbbf4d950, type: 3}
+  courier: {fileID: 21300000, guid: 38f30c1381c7fde41a12f27a47432df6, type: 3}
+  pages:
+  - id: Main
+    title: Fountain Square
+    map: {fileID: 11400000, guid: d6e5f22ce71dffb4c808dd4df895efe8, type: 2}
+    art: {fileID: 0}
+    stops: []
+  - id: PostOfficeInterior
+    title: Post Office
+    map: {fileID: 11400000, guid: cfe796830e2a04049987560515f65abe, type: 2}
+    art: {fileID: 0}
+    stops: []
+  - id: CanalDocks
+    title: Canal Docks
+    map: {fileID: 11400000, guid: 09d9fce51049a544ca10aa0eb5fa5f70, type: 2}
+    art: {fileID: 0}
+    stops: []
+  - id: GinoHouseInterior
+    title: Gino's Canal House
+    map: {fileID: 11400000, guid: ac558ffc104bf334981ade30eb469c9b, type: 2}
+    art: {fileID: 0}
+    stops: []
+  - id: OldTown
+    title: Old Town
+    map: {fileID: 11400000, guid: 452c340e2648b3e43a604a0a32ad68c3, type: 2}
+    art: {fileID: 0}
+    stops: []
+  - id: MeridianAtelierInterior
+    title: Meridian Atelier
+    map: {fileID: 11400000, guid: 6e2e07550fdeefa439d21893cb1b2157, type: 2}
+    art: {fileID: 0}
+    stops: []
+  - id: ClockTowerHill
+    title: Clock Tower Hill
+    map: {fileID: 11400000, guid: 6e939e1567d5e37438f0ac428976d978, type: 2}
+    art: {fileID: 0}
+    stops: []
+  - id: ClockTowerWorkshop
+    title: Tower Workshop
+    map: {fileID: 11400000, guid: 8a978e2fe05b9ab4e8f488015c97c07d, type: 2}
+    art: {fileID: 0}
+    stops: []
+  icons:
+  - {fileID: 21300000, guid: c2655fd37780f1641a2ae86e30b06557, type: 3}
+  - {fileID: 21300000, guid: 4dd8174e1c9141f42aef2733fcbd3d73, type: 3}
+  - {fileID: 21300000, guid: 9a10d0f3c8717134486842ce3ecacc31, type: 3}
+  - {fileID: 21300000, guid: bc4a296e1cdbe384eb9a9c9694d65077, type: 3}
+  - {fileID: 21300000, guid: f43c5d7254a7ffd4bb93be0265af9c61, type: 3}
+  - {fileID: 21300000, guid: aff106f9fed07d34581130ad06f0f494, type: 3}
+  - {fileID: 21300000, guid: 38f30c1381c7fde41a12f27a47432df6, type: 3}
+  - {fileID: 21300000, guid: 368819ac39c21a546a06d6c6cf856d8d, type: 3}
+  - {fileID: 21300000, guid: 4230c0ad45e59da4ea2c2e08ba363c99, type: 3}
+  - {fileID: 21300000, guid: 759584c098715784cb1fc0248830a109, type: 3}
+  - {fileID: 21300000, guid: c75b420fcbbb9ec4497921860eaa6af2, type: 3}
+  - {fileID: 21300000, guid: ddb2f33cc5f2c9b45a7d56d7814e497a, type: 3}
+  - {fileID: 21300000, guid: 881f2beb5e17c23458bcff84fde59f01, type: 3}
+  - {fileID: 21300000, guid: 19b29099f131e5c4a9b5340dbe6f5a04, type: 3}
+  - {fileID: 21300000, guid: 987b09c7d2323ff45abe12be497a94ba, type: 3}
+  - {fileID: 21300000, guid: 428785ea65d8a4e4882b73678beaec7a, type: 3}
+  - {fileID: 21300000, guid: cfcf23e281ed4b94297be318d55e525c, type: 3}
+  - {fileID: 21300000, guid: c9b6db267cd65be4aba82bfa03dbd4ca, type: 3}
+  - {fileID: 21300000, guid: 7ffc28da39f6fa94ab6f3af1618ab9bd, type: 3}
+  - {fileID: 21300000, guid: b79f7e904fede43468b9447e8ea851fd, type: 3}
+  - {fileID: 21300000, guid: c6c22e27db273234b96eef93fab85cf8, type: 3}
+  - {fileID: 21300000, guid: 77ac25fff324f594da8d2e1e0d41a689, type: 3}
+  - {fileID: 21300000, guid: 0a5db2864375d3940ad0cbce4b0e0fd7, type: 3}
+  - {fileID: 21300000, guid: e6e36a635f9a59f4a9d3feeb6116fbe6, type: 3}
+  - {fileID: 21300000, guid: f90c1898ea8574b40a33a7498d682c3d, type: 3}
+  - {fileID: 21300000, guid: 6d8a7f616044a4046ad14d4d638506ff, type: 3}
+  - {fileID: 21300000, guid: 6fdbce369a83a2a458a49f2a216f76d5, type: 3}
+  - {fileID: 21300000, guid: 65fa24e6443b6cc4da70604bcf4d0081, type: 3}

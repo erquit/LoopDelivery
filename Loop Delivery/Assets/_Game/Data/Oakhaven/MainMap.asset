@@ -1,0 +1,76 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa3589c61ece35f4e8eee1fd143393f7, type: 3}
+  m_Name: MainMap
+  m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
+  worldBounds:
+    serializedVersion: 2
+    x: -35.5
+    y: -29
+    width: 71
+    height: 58
+  paths: []
+  art: {fileID: 21300000, guid: 966c2236c6f65674cbee9955bb87a8c1, type: 3}
+  stops:
+  - id: OfficeDoor
+    label: Post Office
+    leadsTo: PostOfficeInterior
+    position: {x: 15.5, y: -18.3125}
+    hidden: 0
+  - id: Bike
+    label: Gino's bicycle
+    leadsTo: 
+    position: {x: 12.25, y: -19.125}
+    hidden: 0
+  - id: Rosa
+    label: "Rosa \xB7 Bakery"
+    leadsTo: 
+    position: {x: -10.125, y: 15.375}
+    hidden: 0
+  - id: Ivo
+    label: "Ivo \xB7 Bookshop"
+    leadsTo: 
+    position: {x: -10.1875, y: -6.9375}
+    hidden: 0
+  - id: Marta
+    label: "Marta \xB7 Town Hall"
+    leadsTo: 
+    position: {x: 11.125, y: 15.5}
+    hidden: 0
+  - id: Fountain
+    label: Fountain
+    leadsTo: 
+    position: {x: 0, y: 4.75}
+    hidden: 0
+  - id: Nico
+    label: "Nico \xB7 Fountain"
+    leadsTo: 
+    position: {x: 3.625, y: 3.625}
+    hidden: 0
+  - id: Teo
+    label: "Teo \xB7 Coffee"
+    leadsTo: 
+    position: {x: -20.75, y: 5}
+    hidden: 0
+  - id: Ada
+    label: "Ada \xB7 Gelato"
+    leadsTo: 
+    position: {x: 20.5, y: 5}
+    hidden: 0
+  - id: DocksRoad
+    label: Canal Docks
+    leadsTo: CanalDocks
+    position: {x: -27.5, y: 27.875}
+    hidden: 0
+  hasBridge: 0
+  bridgeWest: {x: 0, y: 0}
+  bridgeEast: {x: 0, y: 0}
