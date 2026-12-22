@@ -32,6 +32,8 @@ namespace Oakhaven.EditorTools
             var root = Game.canvas.Find("OakhavenMap");
             var needle = root.Find("CornerMap/CornerRoute/CompassNeedle");
             var edge = root.Find("OffscreenWaypoint/Needle");
+            var route = root.Find("CornerMap/CornerChart/Plot/Route").GetComponent<CanvasRenderer>();
+            Check(route && !route.cull && route.GetMesh() is { vertexCount: > 0 }, "Missing dashed route on the corner map.");
             Vector2 bearing = (Game.Zone.Find(point).Position-Feet).normalized;
             var distance = root.Find("CornerMap/CornerRoute/Distance").GetComponent<TMPro.TMP_Text>();
             Check(!string.IsNullOrWhiteSpace(distance.text) && distance.text.Contains(" m"),"Missing route distance.");

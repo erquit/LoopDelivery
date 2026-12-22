@@ -72,9 +72,7 @@ namespace Oakhaven
                 stops = page.map.stops.Select(s => new TownMapStop
                 { id = s.id, label = s.label, leadsTo = s.leadsTo, position = s.position, hidden = s.hidden }).ToArray()
             }).ToArray();
-            map.Initialize(canvas, settings.body, settings.heading, settings.courier, settings.paper,
-                player.transform, pages);
-            map.SetWorldCamera(lens);
+            map.Initialize(canvas, ui, player.transform, lens, pages);
             map.OpenRequested += OpenMap;
             map.CloseRequested += CloseMap;
         }

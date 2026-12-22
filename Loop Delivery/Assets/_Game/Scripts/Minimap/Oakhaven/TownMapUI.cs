@@ -1,329 +1,278 @@
 using System;
 using System.Collections.Generic;
-using TMPro;
+using System.Linq;
 using UnityEngine;
-using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
+using static Oakhaven.PaperUI;
 
 namespace Oakhaven
 {
     [DisallowMultipleComponent]
     public sealed partial class TownMapUI : MonoBehaviour
     {
-        private readonly Dictionary<string, string> pageSelections = new(StringComparer.Ordinal);
-        private readonly List<TownMapStop> visibleStops = new();
-        private TownMapNavigation navigation;
-        private TownMapPage current;
-        private TownMapPage viewed;
-        private Transform courier;
-        private Camera routeCamera;
-        private string selectedId;
-        private float pinAnimationTime = -2f;
-        private bool visible = true;
-        private int lastDistance = -1;
-        private string lastLegName;
-        private bool lastArrived;
-
+        public event Action OpenRequested, CloseRequested;
         public bool IsExpanded { get; private set; }
-        public string PinnedId { get; private set; }
-        public event Action CloseRequested;
+        public string PinnedId => pin?.id;
 
-        public void Initialize(RectTransform canvas, TMP_FontAsset body, TMP_FontAsset heading,
-            Sprite courier, Sprite paper, Transform player, TownMapPage[] pages)
+        TownMapNavigation nav;
+        Transform player;
+        Camera lens;
+        TownMapPage viewed;
+        TownMapPage Page => IsExpanded ? viewed : nav.Current;
+        TownMapStop pin;
+        readonly Dictionary<TownMapPage, TownMapStop> selections = new();
+        int count, selected;
+        Rect area;
+        int lastDistance = -1;
+        string lastLabel;
+        float pinTime;
+
+        public void Initialize(RectTransform canvas, PaperUI paper, Transform courier, Camera camera, TownMapPage[] pages)
         {
-            if (canvas == null || root != null) return;
-            navigation = new TownMapNavigation(pages);
-            current = navigation.FindPage("Main");
-            if (current == null && navigation.Districts.Count > 0) current = navigation.Districts[0];
-            viewed = current;
-            this.courier = player;
-            BuildVisuals(canvas, body, heading, courier, paper);
-            RefreshCurrent();
-            RefreshViewed();
-            RefreshVisibility();
+            ui = paper;
+            player = courier;
+            lens = camera;
+            nav = new TownMapNavigation(pages);
+            viewed = nav.Current;
+            Build(canvas, pages.Max(p => p.stops.Length));
+            Show(false);
         }
 
         public void SetLocation(string zone)
         {
-            if (navigation == null) return;
-            TownMapPage page = navigation.FindPage(zone);
-            if (page == null || page == current) return;
-            current = page;
-            RefreshCurrent();
-            if (viewed == current) RefreshViewed();
-            else ViewPage(current);
+            if (zone == nav.Current.id) return;
+            nav.SetLocation(zone);
+            viewed = nav.Current;
+            Refresh();
         }
+
+        public void SetVisible(bool visible) => root.gameObject.SetActive(visible);
 
         public void Show(bool expanded)
         {
-            if (root == null || IsExpanded == expanded) return;
             IsExpanded = expanded;
-            if (expanded)
-            {
-                root.SetAsLastSibling();
-                RefreshViewed();
-                ScrollToSelection();
-            }
-            RefreshVisibility();
-        }
-
-        public void Pin(string id)
-        {
-            if (id != null && (navigation == null || !navigation.TryFindDestination(id, out _))) return;
-            if (id == PinnedId) return;
-            PinnedId = id;
-            pinAnimationTime = Time.unscaledTime;
-            lastDistance = -1;
-            lastLegName = null;
-            RefreshPinLabels();
-            RefreshHighlights();
-        }
-
-        public void SetVisible(bool visible)
-        {
-            this.visible = visible;
-            RefreshVisibility();
+            if (expanded) root.SetAsLastSibling();
+            plot.SetParent(expanded ? largeSlot : smallSlot, false);
+            corner.gameObject.SetActive(!expanded);
+            overlay.gameObject.SetActive(expanded);
+            Refresh();
         }
 
         public void SetStopVisible(string id, bool shown)
         {
-            if (navigation == null || string.IsNullOrEmpty(id)) return;
-            navigation.SetVisible(id, shown);
-            if (!shown && PinnedId == id) Pin(null);
-            RefreshCurrent();
-            RefreshViewed();
+            var stop = nav.Find(id);
+            if (stop == null || stop.hidden == !shown) return;
+            stop.hidden = !shown;
+            if (!shown && stop == pin) pin = null;
+            Refresh();
         }
 
-        public void SetWorldCamera(Camera camera) => routeCamera = camera;
-
-        // Pages are runtime copies. A Wednesday visit never changes the map on disk.
         public void MoveStop(string id, Vector2 position)
         {
-            if (navigation == null || !navigation.TryFindDestination(id, out var location)) return;
-            location.Stop.position = position;
-            if (current == location.Page) RefreshCurrent();
-            if (viewed == location.Page) RefreshViewed();
+            var stop = nav.Find(id);
+            if (stop == null) return;
+            stop.position = position;
+            if (nav.PageOf(stop) == Page) Refresh();
         }
 
-        private void Update()
+        public void Pin(string id)
         {
-            if (!IsExpanded || !visible || Keyboard.current == null) return;
-            Keyboard keyboard = Keyboard.current;
-            if (keyboard.leftArrowKey.wasPressedThisFrame) CycleDistrict(-1);
-            else if (keyboard.rightArrowKey.wasPressedThisFrame) CycleDistrict(1);
-            else if (keyboard.upArrowKey.wasPressedThisFrame) StepSelection(-1);
-            else if (keyboard.downArrowKey.wasPressedThisFrame) StepSelection(1);
-            else if (keyboard.enterKey.wasPressedThisFrame || keyboard.numpadEnterKey.wasPressedThisFrame)
-                TogglePin(selectedId);
+            var stop = nav.Find(id);
+            if (id != null && (stop == null || stop.hidden)) return;
+            pin = stop;
+            pinTime = Time.unscaledTime;
+            UpdatePin();
+            Highlight();
         }
 
-        private void LateUpdate()
+        void UpdatePin()
         {
-            if (root == null || !visible) return;
-            if (IsExpanded) FitBoard();
-            bool hasPosition = courier != null;
-            Vector2 position = hasPosition ? (Vector2)courier.position : Vector2.zero;
-            TownMapLeg leg = default;
-            bool hasLeg = hasPosition && navigation.TryGetLeg(current, PinnedId, position, out leg);
-            float sincePin = Time.unscaledTime - pinAnimationTime;
-            float bounce = Mathf.Max(0f, 1f - sincePin * 1.65f) * Mathf.Abs(Mathf.Sin(sincePin * 18f));
-            if (IsExpanded)
-            {
-                UpdatePlot(expandedChart, hasPosition && viewed == current, position, hasLeg, leg, bounce);
-                return;
-            }
-
-            UpdatePlot(miniChart, hasPosition, position, hasLeg, leg, bounce);
-            UpdateCompass(hasLeg, position, leg, bounce);
+            lockTitle.text = pin?.label ?? "No destination locked";
+            lockDetail.text = pin == null ? "Choose a stop and press Enter." : nav.PageOf(pin).title;
+            clear.gameObject.SetActive(pin != null);
+            miniPin.text = pin?.label ?? "Open map";
+            distance.text = pin == null ? "Stops and routes" : "Route unavailable";
+            lastDistance = -1;
+            compass.gameObject.SetActive(false);
+            edge.gameObject.SetActive(false);
         }
 
-        private void ViewPage(TownMapPage page)
+        void Browse(TownMapPage page)
         {
             if (page == null || viewed == page) return;
             viewed = page;
-            RefreshViewed();
-            ScrollToSelection();
+            Refresh();
         }
 
-        private void CycleDistrict(int step)
+        Vector2 Project(Vector2 position) => Page.map.Project(position, area);
+
+        void Refresh()
         {
-            int count = navigation.Districts.Count;
-            if (count < 2) return;
-            int index = navigation.Districts.IndexOf(navigation.GetExterior(viewed));
-            ViewPage(navigation.Districts[(Mathf.Max(0, index) + step + count) % count]);
-        }
+            var page = Page;
+            title.text = nav.Current.title;
+            location.text = "You are in " + nav.Current.title;
+            var district = nav.Exterior(page);
+            var room = nav.Interior(district);
+            foreach (var tab in tabs) tab.Value.color = tab.Key == district ? Gold : Rule;
+            outside.color = page == district ? Gold : Rule;
+            inside.gameObject.SetActive(room != null);
+            inside.color = page == room ? Gold : Rule;
+            inside.GetComponentInChildren<TMPro.TMP_Text>(true).text = room?.title;
 
-        private void StepSelection(int step)
-        {
-            int count = visibleStops.Count;
-            if (count == 0) return;
-            int index = visibleStops.FindIndex(stop => stop.id == selectedId);
-            Select(visibleStops[(Mathf.Max(0, index) + step + count) % count].id);
-            ScrollToSelection();
-        }
+            area = plot.rect;
+            area.size -= Vector2.one * (IsExpanded ? 40 : 14);
+            area.center = Vector2.zero;
+            artwork.sprite = page.art;
+            artwork.rectTransform.sizeDelta = Project(page.map.worldBounds.max) - Project(page.map.worldBounds.min);
+            courier.localScale = Vector3.one * (IsExpanded ? 1 : .65f);
+            courier.gameObject.SetActive(page == nav.Current);
 
-        private void Select(string id)
-        {
-            if (id == null || selectedId == id || viewed == null) return;
-            selectedId = id;
-            pageSelections[viewed.id] = id;
-            RefreshHighlights();
-        }
-
-        private void TogglePin(string id)
-        {
-            if (id == null) return;
-            Select(id);
-            Pin(PinnedId == id ? null : id);
-        }
-
-        private void RefreshCurrent()
-        {
-            if (root == null) return;
-            miniTitle.text = current?.title ?? "Oakhaven";
-            BindChart(miniChart, current);
-            lastDistance = -1;
-            lastLegName = null;
-            RefreshPinLabels();
-        }
-
-        private void RefreshViewed()
-        {
-            if (root == null) return;
-            visibleStops.Clear();
-            if (viewed?.stops != null)
-                foreach (TownMapStop stop in viewed.stops)
-                    if (navigation.IsVisible(stop)) visibleStops.Add(stop);
-
-            string remembered = null;
-            if (viewed != null) pageSelections.TryGetValue(viewed.id, out remembered);
-            selectedId = visibleStops.Exists(stop => stop.id == remembered) ? remembered :
-                visibleStops.Exists(stop => stop.id == PinnedId) ? PinnedId :
-                visibleStops.Count > 0 ? visibleStops[0].id : null;
-
-            SetPageLabels();
-            BindChart(expandedChart, viewed);
-            BindStopRows();
-            RefreshPinLabels();
-            RefreshHighlights();
-        }
-
-        private void RefreshPinLabels()
-        {
-            if (root == null) return;
-            bool locked = navigation.TryFindDestination(PinnedId, out TownMapDestination destination);
-            lockTitle.text = locked ? destination.Stop.label : "No destination locked";
-            lockDetail.text = locked ? "LOCKED  •  " + destination.Page.title : "Select a stop and press Enter to lock.";
-            lockDetail.color = locked ? TownMapInk.Red : TownMapInk.Quiet;
-            lockGlyph.Glyph = locked ? TownMapGlyph.Locked : TownMapGlyph.Preview;
-            clearPin.SetActive(locked);
-            miniPin.text = locked ? destination.Stop.label : "Open map";
-            // Opening the map can clear the caption without moving the courier.
-            lastDistance = -1;
-            miniDistance.text = locked ? string.Empty : "Stops and routes";
-            miniArrow.Glyph = locked ? TownMapGlyph.Arrow : TownMapGlyph.Rose;
-            miniArrow.rectTransform.localRotation = Quaternion.identity;
-            miniArrow.rectTransform.localScale = Vector3.one;
-        }
-
-        private void RefreshVisibility()
-        {
-            if (root == null) return;
-            miniPanel.SetActive(visible && !IsExpanded);
-            expandedPanel.SetActive(visible && IsExpanded);
-            edgeArrow.gameObject.SetActive(false);
-        }
-
-        private void UpdateCompass(bool hasLeg, Vector2 position, TownMapLeg leg, float bounce)
-        {
-            bool active = hasLeg && !leg.Arrived;
-            if (!hasLeg)
+            selections.TryGetValue(page, out var remembered);
+            if (remembered == null || remembered.hidden) remembered = pin;
+            count = selected = 0;
+            foreach (var stop in page.stops)
             {
-                if (PinnedId != null) miniDistance.text = "Route unavailable";
-                edgeArrow.gameObject.SetActive(false);
-                return;
+                if (stop.hidden) continue;
+                if (stop == remembered) selected = count;
+                var slot = slots[count++];
+                slot.stop = stop;
+                slot.label.text = stop.label;
+                var marker = slot.marker.rectTransform;
+                slot.hit.raycastTarget = IsExpanded;
+                slot.hit.rectTransform.anchoredPosition = Project(stop.position);
+                marker.localRotation = Quaternion.Euler(0, 0, stop.IsExit ? 45 : 0);
             }
-
-            int distance = Mathf.CeilToInt(leg.Distance);
-            if (distance != lastDistance || leg.Name != lastLegName || leg.Arrived != lastArrived)
+            for (int i = 0; i < slots.Count; i++)
             {
-                string text = leg.Arrived ? "Destination reached" : distance + " m";
-                if (!leg.Arrived && !string.IsNullOrEmpty(leg.Name) && leg.Name != miniPin.text)
-                    text = distance + " m  ·  " + leg.Name;
-                miniDistance.text = text;
-                lastDistance = distance;
-                lastLegName = leg.Name;
-                lastArrived = leg.Arrived;
+                slots[i].row.gameObject.SetActive(i < count);
+                slots[i].hit.gameObject.SetActive(i < count);
             }
-
-            Vector2 direction = leg.Waypoint - position;
-            miniArrow.Glyph = active ? TownMapGlyph.Arrow : TownMapGlyph.Locked;
-            miniArrow.rectTransform.localRotation = active ? Rotation(direction) : Quaternion.identity;
-            miniArrow.rectTransform.localScale = Vector3.one * (1f + .27f * bounce);
-            UpdateEdgeArrow(active && leg.Distance > 4.5f, leg.Waypoint, distance, bounce);
+            scroll.content.sizeDelta = new Vector2(304, count * RowHeight);
+            UpdatePin();
+            Highlight();
+            RevealSelection();
         }
 
-        private void UpdateEdgeArrow(bool active, Vector2 waypoint, int distance, float bounce)
+        void Select(int index)
         {
-            if (!active)
+            selected = index;
+            selections[viewed] = slots[index].stop;
+            Highlight();
+        }
+
+        void Highlight()
+        {
+            hint.text = count > 0 ? slots[selected].stop.label : "No stops marked";
+            for (int i = 0; i < count; i++)
             {
-                edgeArrow.gameObject.SetActive(false);
-                return;
+                var slot = slots[i];
+                bool locked = slot.stop == pin;
+                bool focused = IsExpanded && i == selected;
+                slot.row.color = locked ? Red : focused ? Gold : Cream;
+                slot.label.color = locked ? Cream : Ink;
+                slot.marker.color = locked ? Red : focused ? Gold : Ink;
+                float scale = IsExpanded ? 1 : .45f;
+                slot.marker.transform.localScale = Vector3.one * scale * (locked || focused ? 1.3f : 1);
             }
-            Camera camera = routeCamera != null ? routeCamera : Camera.main;
-            if (camera != null)
+        }
+
+        void RevealSelection()
+        {
+            if (!IsExpanded) return;
+            scroll.StopMovement();
+            float limit = Mathf.Max(0, scroll.content.rect.height - scroll.viewport.rect.height);
+            scroll.content.anchoredPosition = Vector2.up * Mathf.Clamp((selected - 2) * RowHeight, 0, limit);
+        }
+
+        void TogglePin()
+        {
+            if (count > 0) Pin(slots[selected].stop == pin ? null : slots[selected].stop.id);
+        }
+
+        void Update()
+        {
+            var k = Keyboard.current;
+            if (!IsExpanded || !root.gameObject.activeSelf || k == null) return;
+            int horizontal = k.leftArrowKey.wasPressedThisFrame ? -1 : k.rightArrowKey.wasPressedThisFrame ? 1 : 0;
+            int vertical = k.upArrowKey.wasPressedThisFrame ? -1 : k.downArrowKey.wasPressedThisFrame ? 1 : 0;
+            if (horizontal != 0)
             {
-                Vector3 target = camera.WorldToViewportPoint(new Vector3(waypoint.x, waypoint.y, courier.position.z));
-                if (target.z > 0f)
-                {
-                    Rect area = root.rect;
-                    Vector2 direction = (waypoint - (Vector2)courier.position).normalized;
-                    Vector2 onScreen = new Vector2((target.x - .5f) * area.width, (target.y - .5f) * area.height);
-                    float horizontal = (area.width * .5f - 43f) / Mathf.Max(.001f, Mathf.Abs(direction.x));
-                    float vertical = (area.height * .5f - (direction.y > 0f ? 64f : 112f)) /
-                                     Mathf.Max(.001f, Mathf.Abs(direction.y));
-                    bool inView = target.x >= .05f && target.x <= .95f && target.y >= .14f && target.y <= .87f;
-                    // Inside the frame, keep the card above the person's head and point down to them.
-                    Vector2 placement = inView ? onScreen + Vector2.up * Mathf.Min(115, area.height * .16f)
-                        : direction * Mathf.Min(horizontal, vertical);
-                    placement.y = Mathf.Min(placement.y, area.height * .5f - 45f);
-                    if (Mathf.Abs(placement.x) > area.width * .5f - 250f)
-                        placement.y = Mathf.Min(placement.y, area.height * .5f - 211f);
-                    edgeArrow.anchoredPosition = placement;
-                    edgeNeedle.rectTransform.localRotation = Rotation(inView ? onScreen - placement : direction);
-                    float pulse = .07f * Mathf.Sin(Time.unscaledTime * 5.5f);
-                    edgeNeedle.rectTransform.localScale = Vector3.one * (1f + bounce * .34f + pulse);
-                    if (displayedEdgeDistance != distance)
-                    {
-                        edgeDistance.text = distance + " m";
-                        displayedEdgeDistance = distance;
-                    }
-                    edgeArrow.gameObject.SetActive(true);
-                    return;
-                }
+                var districts = nav.districts;
+                int index = districts.IndexOf(nav.Exterior(viewed));
+                Browse(districts[(index + horizontal + districts.Count) % districts.Count]);
             }
-            edgeArrow.gameObject.SetActive(false);
+            else if (vertical != 0 && count > 0)
+            {
+                Select((selected + vertical + count) % count);
+                RevealSelection();
+            }
+            else if (k.enterKey.wasPressedThisFrame || k.numpadEnterKey.wasPressedThisFrame) TogglePin();
         }
 
-        private static Quaternion Rotation(Vector2 direction) =>
-            Quaternion.Euler(0f, 0f, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg);
-
-        private void OnDestroy()
+        void LateUpdate()
         {
-            if (root != null) Destroy(root.gameObject);
+            if (!root || !root.gameObject.activeSelf) return;
+            if (IsExpanded)
+            {
+                var size = root.rect.size;
+                board.localScale = Vector3.one * Mathf.Min(1, Mathf.Min(size.x / 1154, size.y / 632));
+            }
+            Vector2 position = player.position;
+            courier.anchoredPosition = Project(position);
+            var leg = nav.Route(position, pin);
+            bool guiding = leg.HasValue && !leg.Value.arrived;
+            bool draw = guiding && Page == nav.Current;
+            route.enabled = draw;
+            waypoint.gameObject.SetActive(draw && leg.Value.waypoint != pin.position);
+            if (draw)
+            {
+                var path = leg.Value;
+                waypoint.anchoredPosition = Project(path.waypoint);
+                route.Draw(courier.anchoredPosition, waypoint.anchoredPosition,
+                    Project(path.farBank ?? path.waypoint), Project(path.end), IsExpanded);
+            }
+            if (!IsExpanded && leg.HasValue) Guide(position, leg.Value);
         }
-    }
 
-    internal sealed class TownMapPointer : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler
-    {
-        public Action Click;
-        public Action Hover;
-
-        public void OnPointerClick(PointerEventData eventData)
+        void Guide(Vector2 from, TownMapLeg leg)
         {
-            if (eventData.button == PointerEventData.InputButton.Left) Click?.Invoke();
+            int meters = leg.arrived ? 0 : Mathf.CeilToInt(leg.distance);
+            if (meters != lastDistance || leg.label != lastLabel)
+            {
+                lastDistance = meters;
+                lastLabel = leg.label;
+                edgeDistance.text = meters + " m";
+                distance.text = leg.arrived ? "Destination reached" : leg.label == pin.label ?
+                    edgeDistance.text : edgeDistance.text + "  ·  " + leg.label;
+            }
+            compass.gameObject.SetActive(!leg.arrived);
+            edge.gameObject.SetActive(!leg.arrived && leg.distance > 4.5f);
+            if (leg.arrived) return;
+            Vector2 direction = (leg.waypoint - from).normalized;
+            compass.localRotation = Rotation(direction);
+            float pulse = Mathf.Max(0, 1 - (Time.unscaledTime - pinTime) * 2);
+            compass.localScale = Vector3.one * (1 + pulse * .3f);
+            if (!edge.gameObject.activeSelf) return;
+
+            // Point to the target inside the camera, or to the next turn at the screen edge.
+            Vector2 viewport = lens.WorldToViewportPoint(new Vector3(leg.waypoint.x, leg.waypoint.y, player.position.z));
+            Vector2 size = root.rect.size;
+            Vector2 target = (viewport - Mid) * size;
+            bool visible = new Rect(.05f, .14f, .9f, .73f).Contains(viewport);
+            float x = (size.x / 2 - 43) / Mathf.Max(.001f, Mathf.Abs(direction.x));
+            float y = (size.y / 2 - (direction.y > 0 ? 64 : 112)) / Mathf.Max(.001f, Mathf.Abs(direction.y));
+            Vector2 card = visible ? target + Vector2.up * Mathf.Min(115, size.y * .16f) : direction * Mathf.Min(x, y);
+            card.y = Mathf.Min(card.y, size.y / 2 - (Mathf.Abs(card.x) > size.x / 2 - 250 ? 211 : 45));
+            edge.anchoredPosition = card;
+            needle.localRotation = Rotation(visible ? target - card : direction);
         }
 
-        public void OnPointerEnter(PointerEventData eventData) => Hover?.Invoke();
+        static Quaternion Rotation(Vector2 direction) =>
+            Quaternion.Euler(0, 0, Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg);
+
+        void OnDestroy()
+        {
+            if (root) Destroy(root.gameObject);
+        }
     }
 }
