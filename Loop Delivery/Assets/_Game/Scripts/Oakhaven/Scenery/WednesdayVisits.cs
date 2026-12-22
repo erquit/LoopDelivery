@@ -141,11 +141,11 @@ namespace Oakhaven
         static void Garden(Transform bloom, Sprite[] blossoms)
         {
             if (blossoms == null || blossoms.Length == 0 || bloom.Find("Blossoms")) return;
-            // Follow the three beds around the garden path, leaving Elia's gate clear.
+            // Fill the three flower beds beside Elia's greenhouse.
             Vector2[] beds = {
-                new(-9.9f, 3f), new(-6.95f, 3f), new(2.5f, 3f), new(5.45f, 3f),
-                new(-7.9f, -.85f), new(-4.95f, -.85f), new(-2f, -.85f),
-                new(.95f, -.85f), new(3.9f, -.85f)
+                new(-4f, 3.75f), new(-4.9f, 1f), new(-2.1f, 1f),
+                new(-4.9f, -.6f), new(-2.1f, -.6f), new(-4.9f, -2.2f),
+                new(-2.1f, -2.2f), new(3f, 0f), new(3f, -1.7f)
             };
             for (int i = 0; i < beds.Length; i++)
             {
