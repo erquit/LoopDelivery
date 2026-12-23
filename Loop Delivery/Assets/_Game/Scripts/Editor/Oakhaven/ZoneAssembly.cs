@@ -130,9 +130,13 @@ namespace Oakhaven.EditorTools
                 var size = new Vector2(b.w, b.h) / 16;
                 Transform parent = b.owner > 0 ? layers[b.owner - 1] : null;
                 if (!parent && zone.interior) parent = RoomFootprint(n);
-                if (!parent && zone.id == "OldTown" && n >= 4 && b.y >= 225 && b.y < 300 && b.x > 790)
+                if (!parent && zone.id == "OldTown" && n >= 4 &&
+                    Mathf.Abs(position.x - points["Gate"].Position.x) < 4 &&
+                    position.y > points["Gate"].Position.y && position.y < points["Gate"].Position.y + 6)
                     parent = sites["Arch"];
-                if (!parent && zone.id == "CanalDocks" && b.x > 840 && b.x < 862 && b.y > 320 && b.y < 340)
+                if (!parent && zone.id == "CanalDocks" &&
+                    Mathf.Abs(position.x - points["Truck"].Position.x) < .25f &&
+                    Mathf.Abs(position.y - points["Truck"].Position.y - 1f) < .25f)
                     parent = sites["Freight"];
                 if (!parent) parent = Group("Boundaries");
                 var collider = Child(parent, $"Footprint {n++:000}", position).gameObject.AddComponent<BoxCollider2D>();

@@ -1,1 +1,3454 @@
-{"width":70,"height":56,"layers":[{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":-48,"y":-30,"order":0,"sortY":46,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":-14,"y":-18,"order":0,"sortY":58,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":33,"y":-8,"order":0,"sortY":52,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":90,"y":5,"order":0,"sortY":65,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":97,"y":-24,"order":0,"sortY":52,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":155,"y":-3,"order":0,"sortY":57,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":172,"y":3,"order":0,"sortY":63,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":213,"y":-11,"order":0,"sortY":49,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":217,"y":-12,"order":0,"sortY":48,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":255,"y":4,"order":0,"sortY":64,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":311,"y":-3,"order":0,"sortY":57,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":355,"y":-6,"order":0,"sortY":54,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":381,"y":0,"order":0,"sortY":60,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":419,"y":-15,"order":0,"sortY":45,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":439,"y":2,"order":0,"sortY":62,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":478,"y":4,"order":0,"sortY":64,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":481,"y":-28,"order":0,"sortY":48,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":508,"y":-12,"order":0,"sortY":64,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":553,"y":-2,"order":0,"sortY":58,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":577,"y":-24,"order":0,"sortY":52,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":640,"y":-15,"order":0,"sortY":45,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":657,"y":0,"order":0,"sortY":60,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":703,"y":-11,"order":0,"sortY":49,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":740,"y":8,"order":0,"sortY":68,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":782,"y":4,"order":0,"sortY":64,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":813,"y":5,"order":0,"sortY":65,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":912,"y":-5,"order":0,"sortY":71,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":972,"y":15,"order":0,"sortY":75,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":1013,"y":18,"order":0,"sortY":78,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":1033,"y":10,"order":0,"sortY":70,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":1066,"y":18,"order":0,"sortY":78,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":-32,"y":644,"order":0,"sortY":704,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":3,"y":627,"order":0,"sortY":687,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":48,"y":621,"order":0,"sortY":681,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":52,"y":633,"order":0,"sortY":693,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":94,"y":621,"order":0,"sortY":681,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":147,"y":643,"order":0,"sortY":703,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":163,"y":627,"order":0,"sortY":687,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":190,"y":608,"order":0,"sortY":684,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":247,"y":620,"order":0,"sortY":680,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":298,"y":623,"order":0,"sortY":683,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":300,"y":640,"order":0,"sortY":700,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":343,"y":630,"order":0,"sortY":690,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":398,"y":626,"order":0,"sortY":686,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":-16,"y":805,"order":0,"sortY":881,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":48,"y":801,"order":0,"sortY":861,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":87,"y":810,"order":0,"sortY":870,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":94,"y":808,"order":0,"sortY":884,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":121,"y":796,"order":0,"sortY":872,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":185,"y":818,"order":0,"sortY":878,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":195,"y":804,"order":0,"sortY":864,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":230,"y":804,"order":0,"sortY":864,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":284,"y":802,"order":0,"sortY":862,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":327,"y":824,"order":0,"sortY":884,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":355,"y":824,"order":0,"sortY":884,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":352,"y":807,"order":0,"sortY":883,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":409,"y":804,"order":0,"sortY":864,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":449,"y":815,"order":0,"sortY":875,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":455,"y":821,"order":0,"sortY":881,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":486,"y":824,"order":0,"sortY":884,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":550,"y":805,"order":0,"sortY":865,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":568,"y":806,"order":0,"sortY":866,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":606,"y":809,"order":0,"sortY":869,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":623,"y":803,"order":0,"sortY":863,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":639,"y":793,"order":0,"sortY":869,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":706,"y":815,"order":0,"sortY":875,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":754,"y":822,"order":0,"sortY":882,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":796,"y":824,"order":0,"sortY":884,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":832,"y":803,"order":0,"sortY":863,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":837,"y":806,"order":0,"sortY":882,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":883,"y":810,"order":0,"sortY":870,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":939,"y":804,"order":0,"sortY":864,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":982,"y":802,"order":0,"sortY":862,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":1018,"y":825,"order":0,"sortY":885,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":1049,"y":825,"order":0,"sortY":885,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":1061,"y":800,"order":0,"sortY":860,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":-20,"y":69,"order":0,"sortY":129,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":18,"y":23,"order":0,"sortY":83,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":38,"y":81,"order":0,"sortY":141,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":-17,"y":21,"order":0,"sortY":97,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":-8,"y":136,"order":0,"sortY":212,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":36,"y":213,"order":0,"sortY":273,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":52,"y":70,"order":0,"sortY":130,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":-40,"y":162,"order":0,"sortY":222,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":-14,"y":262,"order":0,"sortY":322,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":-4,"y":278,"order":0,"sortY":338,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":-18,"y":28,"order":0,"sortY":104,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":11,"y":167,"order":0,"sortY":227,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":549,"y":160,"order":0,"sortY":220,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":538,"y":29,"order":0,"sortY":105,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":609,"y":107,"order":0,"sortY":167,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":467,"y":72,"order":0,"sortY":132,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":508,"y":42,"order":0,"sortY":102,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":513,"y":4,"order":0,"sortY":64,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":531,"y":51,"order":0,"sortY":111,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":589,"y":41,"order":0,"sortY":101,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":570,"y":128,"order":0,"sortY":188,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":554,"y":2,"order":0,"sortY":62,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":936,"y":31,"order":0,"sortY":91,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":978,"y":52,"order":0,"sortY":112,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":1033,"y":84,"order":0,"sortY":144,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":965,"y":47,"order":0,"sortY":107,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":1027,"y":22,"order":0,"sortY":98,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":1091,"y":156,"order":0,"sortY":216,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":965,"y":20,"order":0,"sortY":80,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":986,"y":30,"order":0,"sortY":90,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Shaded mews","x":1016,"y":151,"order":0,"sortY":211,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":1095,"y":184,"order":0,"sortY":244,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":972,"y":55,"order":0,"sortY":115,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":1019,"y":34,"order":0,"sortY":94,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":984,"y":508,"order":0,"sortY":568,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":1042,"y":574,"order":0,"sortY":634,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":972,"y":505,"order":0,"sortY":565,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":1064,"y":498,"order":0,"sortY":558,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":1049,"y":583,"order":0,"sortY":643,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":1039,"y":536,"order":0,"sortY":596,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":1080,"y":558,"order":0,"sortY":618,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":1031,"y":557,"order":0,"sortY":633,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Shaded mews","x":961,"y":551,"order":0,"sortY":627,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":72,"y":723,"order":0,"sortY":783,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Shaded mews","x":66,"y":726,"order":0,"sortY":786,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":50,"y":771,"order":0,"sortY":831,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Shaded mews","x":90,"y":762,"order":0,"sortY":822,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Shaded mews","x":72,"y":745,"order":0,"sortY":805,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Shaded mews","x":50,"y":765,"order":0,"sortY":825,"hidden":false},{"name":"Tree 11","file":"Pieces/3-Tree_11.png","group":"Shaded mews","x":726,"y":556,"order":0,"sortY":616,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Shaded mews","x":723,"y":571,"order":0,"sortY":631,"hidden":false},{"name":"Tree 12","file":"Pieces/3-Tree_12.png","group":"Shaded mews","x":731,"y":580,"order":0,"sortY":640,"hidden":false},{"name":"Tree 12","file":"Pieces/3-Tree_12.png","group":"Shaded mews","x":701,"y":565,"order":0,"sortY":625,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Shaded mews","x":88,"y":303,"order":0,"sortY":363,"hidden":false},{"name":"Tree 12","file":"Pieces/3-Tree_12.png","group":"Shaded mews","x":440,"y":306,"order":0,"sortY":366,"hidden":false},{"name":"Tree 11","file":"Pieces/3-Tree_11.png","group":"Shaded mews","x":786,"y":317,"order":0,"sortY":377,"hidden":false},{"name":"Marco\u0027s studio","file":"Pieces/HomeA.png","group":"Letterbox lane","x":176,"y":122,"order":0,"sortY":362,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Letterbox lane","x":170,"y":336,"order":0,"sortY":368,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Letterbox lane","x":358,"y":336,"order":0,"sortY":368,"hidden":false},{"name":"Tool Box 1","file":"Pieces/8-Tool_Box_1.png","group":"Letterbox lane","x":279,"y":336,"order":0,"sortY":368,"hidden":false},{"name":"Hanging Clothes 5","file":"Pieces/3-Hanging_Clothes_5.png","group":"Letterbox lane","x":376,"y":276,"order":0,"sortY":324,"hidden":false},{"name":"Hanging Clothes 7","file":"Pieces/3-Hanging_Clothes_7.png","group":"Letterbox lane","x":389,"y":237,"order":0,"sortY":285,"hidden":false},{"name":"Wood Box Empty","file":"Pieces/17-Wood_Box_Empty.png","group":"Letterbox lane","x":231,"y":335,"order":0,"sortY":367,"hidden":false},{"name":"Red Mailbox 1 Side 1","file":"Pieces/22-Red_Mailbox_1_Side_1.png","group":"Letterbox lane","x":130,"y":344,"order":0,"sortY":376,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Letterbox lane","x":380,"y":358,"order":0,"sortY":390,"hidden":false},{"name":"Meridian House","file":"Pieces/Meridian_House.png","group":"Letterbox lane","x":482,"y":128,"order":0,"sortY":396,"hidden":false},{"name":"Info Sign 3","file":"Pieces/3-Info_Sign_3.png","group":"Letterbox lane","x":695,"y":369,"order":0,"sortY":401,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Letterbox lane","x":533,"y":373,"order":0,"sortY":405,"hidden":false},{"name":"Big Sunflower Vase","file":"Pieces/17-Big_Sunflower_Vase.png","group":"Letterbox lane","x":769,"y":352,"order":0,"sortY":384,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Letterbox lane","x":500,"y":373,"order":0,"sortY":405,"hidden":false},{"name":"Big Sunflower Vase","file":"Pieces/17-Big_Sunflower_Vase.png","group":"Letterbox lane","x":610,"y":373,"order":0,"sortY":405,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Letterbox lane","x":732,"y":373,"order":0,"sortY":405,"hidden":false},{"name":"Sign 5","file":"Pieces/11-Sign_5.png","group":"Letterbox lane","x":30,"y":376,"order":0,"sortY":408,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":83,"y":346,"order":0,"sortY":410,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":206,"y":346,"order":0,"sortY":410,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":481,"y":346,"order":0,"sortY":410,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":781,"y":346,"order":0,"sortY":410,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":986,"y":346,"order":0,"sortY":410,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":43,"y":492,"order":0,"sortY":556,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":94,"y":492,"order":0,"sortY":556,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":470,"y":492,"order":0,"sortY":556,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":599,"y":492,"order":0,"sortY":556,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":847,"y":492,"order":0,"sortY":556,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Letterbox lane","x":1032,"y":492,"order":0,"sortY":556,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_1.png","group":"Letterbox lane","x":529,"y":439,"order":0,"sortY":455,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_2.png","group":"Letterbox lane","x":549,"y":447,"order":0,"sortY":463,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_1.png","group":"Letterbox lane","x":243,"y":498,"order":0,"sortY":514,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_2.png","group":"Letterbox lane","x":263,"y":505,"order":0,"sortY":521,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_1.png","group":"Letterbox lane","x":794,"y":469,"order":0,"sortY":485,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_2.png","group":"Letterbox lane","x":814,"y":476,"order":0,"sortY":492,"hidden":false},{"name":"Pergola Example","file":"Pieces/17-Pergola_Example.png","group":"Elia\u0027s flower garden","x":242,"y":527,"order":0,"sortY":591,"hidden":false},{"name":"Grass Arch 2","file":"Pieces/17-Grass_Arch_2.png","group":"Elia\u0027s flower garden","x":330,"y":515,"order":0,"sortY":579,"hidden":false},{"name":"Flower Bush 4","file":"Pieces/3-Flower_Bush_4.png","group":"Elia\u0027s flower garden","x":156,"y":538,"order":0,"sortY":554,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Elia\u0027s flower garden","x":203,"y":538,"order":0,"sortY":554,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Elia\u0027s flower garden","x":366,"y":539,"order":0,"sortY":555,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Elia\u0027s flower garden","x":414,"y":539,"order":0,"sortY":555,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Elia\u0027s flower garden","x":200,"y":591,"order":0,"sortY":607,"hidden":false},{"name":"Flower Bush 4","file":"Pieces/3-Flower_Bush_4.png","group":"Elia\u0027s flower garden","x":247,"y":591,"order":0,"sortY":607,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Elia\u0027s flower garden","x":294,"y":591,"order":0,"sortY":607,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Elia\u0027s flower garden","x":342,"y":591,"order":0,"sortY":607,"hidden":false},{"name":"Flower Bush 4","file":"Pieces/3-Flower_Bush_4.png","group":"Elia\u0027s flower garden","x":389,"y":591,"order":0,"sortY":607,"hidden":false},{"name":"Red Flower Bench","file":"Pieces/17-Red_Flower_Bench.png","group":"Elia\u0027s flower garden","x":200,"y":541,"order":0,"sortY":589,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Elia\u0027s flower garden","x":308,"y":557,"order":0,"sortY":589,"hidden":false},{"name":"Bush Potted 3","file":"Pieces/17-Bush_Potted_3.png","group":"Elia\u0027s flower garden","x":388,"y":557,"order":0,"sortY":589,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Elia\u0027s flower garden","x":115,"y":525,"order":0,"sortY":557,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Elia\u0027s flower garden","x":681,"y":522,"order":0,"sortY":554,"hidden":false},{"name":"Hanging Clothes 3","file":"Pieces/3-Hanging_Clothes_3.png","group":"Elia\u0027s flower garden","x":736,"y":533,"order":0,"sortY":581,"hidden":false},{"name":"Flowers Bench Horizontal","file":"Pieces/17-Flowers_Bench_Horizontal.png","group":"Elia\u0027s flower garden","x":488,"y":500,"order":0,"sortY":548,"hidden":false},{"name":"Flowers Bench Horizontal","file":"Pieces/17-Flowers_Bench_Horizontal.png","group":"Elia\u0027s flower garden","x":904,"y":498,"order":0,"sortY":546,"hidden":false},{"name":"Weaver\u0027s row","file":"Pieces/HomeB.png","group":"Repairer\u0027s court","x":932,"y":135,"order":0,"sortY":367,"hidden":false},{"name":"Potted Flowers 5","file":"Pieces/7-Potted_Flowers_5.png","group":"Repairer\u0027s court","x":949,"y":367,"order":0,"sortY":383,"hidden":false},{"name":"Potted Flowers 5","file":"Pieces/7-Potted_Flowers_5.png","group":"Repairer\u0027s court","x":1092,"y":367,"order":0,"sortY":383,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Repairer\u0027s court","x":1000,"y":368,"order":0,"sortY":400,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Repairer\u0027s court","x":842,"y":298,"order":0,"sortY":362,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Repairer\u0027s court","x":934,"y":298,"order":0,"sortY":362,"hidden":false},{"name":"Sign 5","file":"Pieces/11-Sign_5.png","group":"Repairer\u0027s court","x":924,"y":361,"order":0,"sortY":393,"hidden":false},{"name":"Tree 6","file":"Pieces/3-Tree_6.png","group":"Repairer\u0027s court","x":815,"y":226,"order":0,"sortY":286,"hidden":false},{"name":"Tree 12","file":"Pieces/3-Tree_12.png","group":"Repairer\u0027s court","x":932,"y":206,"order":0,"sortY":266,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Repairer\u0027s court","x":807,"y":180,"order":0,"sortY":240,"hidden":false},{"name":"Tree 11","file":"Pieces/3-Tree_11.png","group":"Repairer\u0027s court","x":932,"y":164,"order":0,"sortY":224,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Repairer\u0027s court","x":807,"y":134,"order":0,"sortY":194,"hidden":false},{"name":"Tree 6","file":"Pieces/3-Tree_6.png","group":"Repairer\u0027s court","x":940,"y":122,"order":0,"sortY":182,"hidden":false},{"name":"Tree 12","file":"Pieces/3-Tree_12.png","group":"Repairer\u0027s court","x":807,"y":89,"order":0,"sortY":149,"hidden":false},{"name":"Tree 6","file":"Pieces/3-Tree_6.png","group":"Repairer\u0027s court","x":940,"y":80,"order":0,"sortY":140,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Repairer\u0027s court","x":807,"y":43,"order":0,"sortY":103,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Repairer\u0027s court","x":932,"y":37,"order":0,"sortY":97,"hidden":false},{"name":"Tree 6","file":"Pieces/3-Tree_6.png","group":"Repairer\u0027s court","x":815,"y":-2,"order":0,"sortY":58,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Repairer\u0027s court","x":932,"y":-5,"order":0,"sortY":55,"hidden":false},{"name":"Large Greenhouse Example","file":"Pieces/17-Large_Greenhouse_Example.png","group":"Lower courtyards","x":576,"y":634,"order":0,"sortY":746,"hidden":false},{"name":"Hanging Clothes 5","file":"Pieces/3-Hanging_Clothes_5.png","group":"Lower courtyards","x":776,"y":648,"order":0,"sortY":696,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Lower courtyards","x":558,"y":715,"order":0,"sortY":747,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Lower courtyards","x":708,"y":715,"order":0,"sortY":747,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Lower courtyards","x":868,"y":715,"order":0,"sortY":747,"hidden":false},{"name":"Benched Table 2","file":"Pieces/11-Benched_Table_2.png","group":"Lower courtyards","x":922,"y":616,"order":0,"sortY":648,"hidden":false},{"name":"Fruit Flowers Cart 4","file":"Pieces/10-Fruit_Flowers_Cart_4.png","group":"Lower courtyards","x":888,"y":649,"order":0,"sortY":719,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Lower courtyards","x":237,"y":740,"order":0,"sortY":772,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Lower courtyards","x":237,"y":765,"order":0,"sortY":781,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Lower courtyards","x":356,"y":761,"order":0,"sortY":821,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Lower courtyards","x":465,"y":740,"order":0,"sortY":772,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Lower courtyards","x":465,"y":765,"order":0,"sortY":781,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Lower courtyards","x":553,"y":745,"order":0,"sortY":821,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Lower courtyards","x":693,"y":740,"order":0,"sortY":772,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Lower courtyards","x":693,"y":765,"order":0,"sortY":781,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Lower courtyards","x":806,"y":761,"order":0,"sortY":821,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Lower courtyards","x":60,"y":684,"order":0,"sortY":748,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Lower courtyards","x":413,"y":684,"order":0,"sortY":748,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Lower courtyards","x":776,"y":684,"order":0,"sortY":748,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Lower courtyards","x":1027,"y":684,"order":0,"sortY":748,"hidden":false}],"solids":[{"x":0,"y":0,"w":1120,"h":7,"owner":0,"shadow":0},{"x":0,"y":889,"w":1120,"h":7,"owner":0,"shadow":0},{"x":0,"y":0,"w":7,"h":896,"owner":0,"shadow":0},{"x":1113,"y":0,"w":7,"h":896,"owner":0,"shadow":0},{"x":-8,"y":36,"w":15,"h":12,"owner":1,"shadow":3},{"x":26,"y":49,"w":15,"h":12,"owner":2,"shadow":3},{"x":65,"y":42,"w":15,"h":12,"owner":3,"shadow":3},{"x":98,"y":55,"w":15,"h":12,"owner":4,"shadow":3},{"x":138,"y":42,"w":15,"h":12,"owner":5,"shadow":3},{"x":171,"y":47,"w":15,"h":12,"owner":6,"shadow":3},{"x":197,"y":53,"w":15,"h":12,"owner":7,"shadow":3},{"x":221,"y":39,"w":15,"h":12,"owner":8,"shadow":3},{"x":250,"y":39,"w":15,"h":12,"owner":9,"shadow":3},{"x":288,"y":54,"w":15,"h":12,"owner":10,"shadow":3},{"x":328,"y":48,"w":15,"h":12,"owner":11,"shadow":3},{"x":363,"y":45,"w":15,"h":12,"owner":12,"shadow":3},{"x":398,"y":50,"w":15,"h":12,"owner":13,"shadow":3},{"x":427,"y":35,"w":15,"h":12,"owner":14,"shadow":3},{"x":456,"y":52,"w":15,"h":12,"owner":15,"shadow":3},{"x":494,"y":54,"w":15,"h":12,"owner":16,"shadow":3},{"x":522,"y":39,"w":15,"h":12,"owner":17,"shadow":3},{"x":549,"y":54,"w":15,"h":12,"owner":18,"shadow":3},{"x":577,"y":48,"w":15,"h":12,"owner":19,"shadow":3},{"x":617,"y":42,"w":15,"h":12,"owner":20,"shadow":3},{"x":648,"y":35,"w":15,"h":12,"owner":21,"shadow":3},{"x":690,"y":50,"w":15,"h":12,"owner":22,"shadow":3},{"x":728,"y":39,"w":15,"h":12,"owner":23,"shadow":3},{"x":765,"y":58,"w":15,"h":12,"owner":24,"shadow":3},{"x":791,"y":54,"w":15,"h":12,"owner":25,"shadow":3},{"x":821,"y":55,"w":15,"h":12,"owner":26,"shadow":3},{"x":952,"y":61,"w":15,"h":12,"owner":27,"shadow":3},{"x":980,"y":65,"w":15,"h":12,"owner":28,"shadow":3},{"x":1022,"y":68,"w":15,"h":12,"owner":29,"shadow":3},{"x":1058,"y":60,"w":15,"h":12,"owner":30,"shadow":3},{"x":1098,"y":68,"w":15,"h":12,"owner":31,"shadow":3},{"x":-8,"y":694,"w":15,"h":12,"owner":32,"shadow":3},{"x":19,"y":677,"w":15,"h":12,"owner":33,"shadow":3},{"x":57,"y":671,"w":15,"h":12,"owner":34,"shadow":3},{"x":84,"y":683,"w":15,"h":12,"owner":35,"shadow":3},{"x":118,"y":671,"w":15,"h":12,"owner":36,"shadow":3},{"x":156,"y":693,"w":15,"h":12,"owner":37,"shadow":3},{"x":187,"y":678,"w":15,"h":12,"owner":38,"shadow":3},{"x":230,"y":674,"w":15,"h":12,"owner":39,"shadow":3},{"x":272,"y":670,"w":15,"h":12,"owner":40,"shadow":3},{"x":307,"y":673,"w":15,"h":12,"owner":41,"shadow":3},{"x":332,"y":691,"w":15,"h":12,"owner":42,"shadow":3},{"x":368,"y":680,"w":15,"h":12,"owner":43,"shadow":3},{"x":406,"y":676,"w":15,"h":12,"owner":44,"shadow":3},{"x":24,"y":871,"w":15,"h":12,"owner":45,"shadow":3},{"x":65,"y":851,"w":15,"h":12,"owner":46,"shadow":3},{"x":96,"y":860,"w":15,"h":12,"owner":47,"shadow":3},{"x":134,"y":874,"w":15,"h":12,"owner":48,"shadow":3},{"x":161,"y":862,"w":15,"h":12,"owner":49,"shadow":3},{"x":193,"y":868,"w":15,"h":12,"owner":50,"shadow":3},{"x":228,"y":855,"w":15,"h":12,"owner":51,"shadow":3},{"x":255,"y":854,"w":15,"h":12,"owner":52,"shadow":3},{"x":293,"y":852,"w":15,"h":12,"owner":53,"shadow":3},{"x":336,"y":874,"w":15,"h":12,"owner":54,"shadow":3},{"x":363,"y":874,"w":15,"h":12,"owner":55,"shadow":3},{"x":392,"y":874,"w":15,"h":12,"owner":56,"shadow":3},{"x":426,"y":854,"w":15,"h":12,"owner":57,"shadow":3},{"x":458,"y":865,"w":15,"h":12,"owner":58,"shadow":3},{"x":487,"y":871,"w":15,"h":12,"owner":59,"shadow":3},{"x":518,"y":874,"w":15,"h":12,"owner":60,"shadow":3},{"x":559,"y":855,"w":15,"h":12,"owner":61,"shadow":3},{"x":585,"y":856,"w":15,"h":12,"owner":62,"shadow":3},{"x":614,"y":859,"w":15,"h":12,"owner":63,"shadow":3},{"x":648,"y":853,"w":15,"h":12,"owner":64,"shadow":3},{"x":679,"y":859,"w":15,"h":12,"owner":65,"shadow":3},{"x":722,"y":865,"w":15,"h":12,"owner":66,"shadow":3},{"x":763,"y":872,"w":15,"h":12,"owner":67,"shadow":3},{"x":805,"y":874,"w":15,"h":12,"owner":68,"shadow":3},{"x":841,"y":854,"w":15,"h":12,"owner":69,"shadow":3},{"x":878,"y":872,"w":15,"h":12,"owner":70,"shadow":3},{"x":916,"y":860,"w":15,"h":12,"owner":71,"shadow":3},{"x":948,"y":854,"w":15,"h":12,"owner":72,"shadow":3},{"x":990,"y":852,"w":15,"h":12,"owner":73,"shadow":3},{"x":1026,"y":875,"w":15,"h":12,"owner":74,"shadow":3},{"x":1065,"y":876,"w":15,"h":12,"owner":75,"shadow":3},{"x":1093,"y":850,"w":15,"h":12,"owner":76,"shadow":3},{"x":12,"y":119,"w":15,"h":12,"owner":77,"shadow":3},{"x":26,"y":73,"w":15,"h":12,"owner":78,"shadow":3},{"x":54,"y":131,"w":15,"h":12,"owner":79,"shadow":3},{"x":24,"y":87,"w":15,"h":12,"owner":80,"shadow":3},{"x":33,"y":202,"w":15,"h":12,"owner":81,"shadow":3},{"x":44,"y":264,"w":15,"h":12,"owner":82,"shadow":3},{"x":60,"y":120,"w":15,"h":12,"owner":83,"shadow":3},{"x":-7,"y":212,"w":15,"h":12,"owner":84,"shadow":3},{"x":10,"y":312,"w":15,"h":12,"owner":85,"shadow":3},{"x":4,"y":328,"w":15,"h":12,"owner":86,"shadow":3},{"x":23,"y":94,"w":15,"h":12,"owner":87,"shadow":3},{"x":27,"y":217,"w":15,"h":12,"owner":88,"shadow":3},{"x":565,"y":210,"w":15,"h":12,"owner":89,"shadow":3},{"x":578,"y":95,"w":15,"h":12,"owner":90,"shadow":3},{"x":618,"y":157,"w":15,"h":12,"owner":91,"shadow":3},{"x":484,"y":122,"w":15,"h":12,"owner":92,"shadow":3},{"x":540,"y":93,"w":15,"h":12,"owner":93,"shadow":3},{"x":537,"y":54,"w":15,"h":12,"owner":94,"shadow":3},{"x":540,"y":101,"w":15,"h":12,"owner":95,"shadow":3},{"x":622,"y":91,"w":15,"h":12,"owner":96,"shadow":3},{"x":602,"y":178,"w":15,"h":12,"owner":97,"shadow":3},{"x":579,"y":53,"w":15,"h":12,"owner":98,"shadow":3},{"x":960,"y":81,"w":15,"h":12,"owner":99,"shadow":3},{"x":986,"y":102,"w":15,"h":12,"owner":100,"shadow":3},{"x":1057,"y":134,"w":15,"h":12,"owner":101,"shadow":3},{"x":989,"y":97,"w":15,"h":12,"owner":102,"shadow":3},{"x":1067,"y":88,"w":15,"h":12,"owner":103,"shadow":3},{"x":1100,"y":206,"w":15,"h":12,"owner":104,"shadow":3},{"x":981,"y":70,"w":15,"h":12,"owner":105,"shadow":3},{"x":1019,"y":80,"w":15,"h":12,"owner":106,"shadow":3},{"x":1025,"y":201,"w":15,"h":12,"owner":107,"shadow":3},{"x":1104,"y":234,"w":15,"h":12,"owner":108,"shadow":3},{"x":981,"y":105,"w":15,"h":12,"owner":109,"shadow":3},{"x":1052,"y":84,"w":15,"h":12,"owner":110,"shadow":3},{"x":1000,"y":558,"w":15,"h":12,"owner":111,"shadow":3},{"x":1051,"y":624,"w":15,"h":12,"owner":112,"shadow":3},{"x":988,"y":555,"w":15,"h":12,"owner":113,"shadow":3},{"x":1080,"y":548,"w":15,"h":12,"owner":114,"shadow":3},{"x":1074,"y":633,"w":15,"h":12,"owner":115,"shadow":3},{"x":1064,"y":586,"w":15,"h":12,"owner":116,"shadow":3},{"x":1096,"y":608,"w":15,"h":12,"owner":117,"shadow":3},{"x":1072,"y":623,"w":15,"h":12,"owner":118,"shadow":3},{"x":1001,"y":617,"w":15,"h":12,"owner":119,"shadow":3},{"x":96,"y":773,"w":15,"h":12,"owner":120,"shadow":3},{"x":83,"y":776,"w":15,"h":12,"owner":121,"shadow":3},{"x":59,"y":821,"w":15,"h":12,"owner":122,"shadow":3},{"x":123,"y":812,"w":15,"h":12,"owner":123,"shadow":3},{"x":97,"y":795,"w":15,"h":12,"owner":124,"shadow":3},{"x":59,"y":815,"w":15,"h":12,"owner":125,"shadow":3},{"x":743,"y":606,"w":15,"h":12,"owner":126,"shadow":3},{"x":740,"y":621,"w":15,"h":12,"owner":127,"shadow":3},{"x":748,"y":630,"w":15,"h":12,"owner":128,"shadow":3},{"x":717,"y":615,"w":15,"h":12,"owner":129,"shadow":3},{"x":104,"y":353,"w":15,"h":12,"owner":130,"shadow":3},{"x":456,"y":356,"w":15,"h":12,"owner":131,"shadow":3},{"x":803,"y":367,"w":15,"h":12,"owner":132,"shadow":3},{"x":180,"y":259,"w":183,"h":103,"owner":133,"shadow":2},{"x":172,"y":360,"w":11,"h":7,"owner":134,"shadow":1},{"x":360,"y":360,"w":11,"h":7,"owner":135,"shadow":1},{"x":285,"y":357,"w":21,"h":11,"owner":136,"shadow":1},{"x":378,"y":318,"w":61,"h":5,"owner":137,"shadow":1},{"x":390,"y":279,"w":61,"h":5,"owner":138,"shadow":1},{"x":237,"y":358,"w":20,"h":10,"owner":139,"shadow":1},{"x":133,"y":368,"w":12,"h":7,"owner":140,"shadow":1},{"x":382,"y":378,"w":43,"h":12,"owner":141,"shadow":1},{"x":487,"y":272,"w":278,"h":124,"owner":142,"shadow":2},{"x":697,"y":394,"w":12,"h":7,"owner":143,"shadow":1},{"x":536,"y":393,"w":43,"h":12,"owner":144,"shadow":1},{"x":772,"y":377,"w":12,"h":7,"owner":145,"shadow":1},{"x":502,"y":397,"w":12,"h":7,"owner":146,"shadow":1},{"x":612,"y":397,"w":12,"h":7,"owner":147,"shadow":1},{"x":734,"y":397,"w":12,"h":7,"owner":148,"shadow":1},{"x":33,"y":400,"w":12,"h":7,"owner":149,"shadow":1},{"x":88,"y":404,"w":7,"h":6,"owner":150,"shadow":1},{"x":211,"y":404,"w":7,"h":6,"owner":151,"shadow":1},{"x":485,"y":404,"w":7,"h":6,"owner":152,"shadow":1},{"x":785,"y":404,"w":7,"h":6,"owner":153,"shadow":1},{"x":991,"y":404,"w":7,"h":6,"owner":154,"shadow":1},{"x":48,"y":550,"w":7,"h":6,"owner":155,"shadow":1},{"x":99,"y":550,"w":7,"h":6,"owner":156,"shadow":1},{"x":475,"y":550,"w":7,"h":6,"owner":157,"shadow":1},{"x":603,"y":550,"w":7,"h":6,"owner":158,"shadow":1},{"x":851,"y":550,"w":7,"h":6,"owner":159,"shadow":1},{"x":1036,"y":550,"w":7,"h":6,"owner":160,"shadow":1},{"x":243,"y":566,"w":62,"h":25,"owner":167,"shadow":1},{"x":159,"y":546,"w":43,"h":9,"owner":169,"shadow":1},{"x":206,"y":546,"w":43,"h":9,"owner":170,"shadow":1},{"x":369,"y":546,"w":43,"h":9,"owner":171,"shadow":1},{"x":416,"y":546,"w":43,"h":9,"owner":172,"shadow":1},{"x":203,"y":599,"w":43,"h":9,"owner":173,"shadow":1},{"x":250,"y":599,"w":43,"h":9,"owner":174,"shadow":1},{"x":297,"y":599,"w":43,"h":9,"owner":175,"shadow":1},{"x":344,"y":599,"w":43,"h":9,"owner":176,"shadow":1},{"x":391,"y":599,"w":43,"h":9,"owner":177,"shadow":1},{"x":202,"y":582,"w":12,"h":7,"owner":178,"shadow":1},{"x":310,"y":582,"w":12,"h":7,"owner":179,"shadow":1},{"x":390,"y":582,"w":12,"h":7,"owner":180,"shadow":1},{"x":118,"y":545,"w":43,"h":12,"owner":181,"shadow":1},{"x":684,"y":543,"w":43,"h":12,"owner":182,"shadow":1},{"x":741,"y":573,"w":54,"h":8,"owner":183,"shadow":1},{"x":490,"y":539,"w":44,"h":10,"owner":184,"shadow":1},{"x":906,"y":536,"w":44,"h":10,"owner":185,"shadow":1},{"x":944,"y":266,"w":168,"h":101,"owner":186,"shadow":2},{"x":951,"y":376,"w":11,"h":7,"owner":187,"shadow":1},{"x":1094,"y":376,"w":11,"h":7,"owner":188,"shadow":1},{"x":1002,"y":388,"w":43,"h":12,"owner":189,"shadow":1},{"x":845,"y":354,"w":11,"h":7,"owner":190,"shadow":1},{"x":936,"y":354,"w":11,"h":7,"owner":191,"shadow":1},{"x":926,"y":386,"w":12,"h":7,"owner":192,"shadow":1},{"x":824,"y":276,"w":15,"h":12,"owner":193,"shadow":3},{"x":948,"y":256,"w":15,"h":12,"owner":194,"shadow":3},{"x":824,"y":230,"w":15,"h":12,"owner":195,"shadow":3},{"x":948,"y":214,"w":15,"h":12,"owner":196,"shadow":3},{"x":824,"y":184,"w":15,"h":12,"owner":197,"shadow":3},{"x":948,"y":172,"w":15,"h":12,"owner":198,"shadow":3},{"x":824,"y":139,"w":15,"h":12,"owner":199,"shadow":3},{"x":948,"y":130,"w":15,"h":12,"owner":200,"shadow":3},{"x":824,"y":93,"w":15,"h":12,"owner":201,"shadow":3},{"x":948,"y":88,"w":15,"h":12,"owner":202,"shadow":3},{"x":824,"y":48,"w":15,"h":12,"owner":203,"shadow":3},{"x":948,"y":45,"w":15,"h":12,"owner":204,"shadow":3},{"x":800,"y":230,"w":160,"h":61,"owner":0,"shadow":0},{"x":856,"y":283,"w":17,"h":46,"owner":0,"shadow":0},{"x":919,"y":283,"w":17,"h":46,"owner":0,"shadow":0},{"x":578,"y":700,"w":123,"h":45,"owner":205,"shadow":1},{"x":778,"y":690,"w":59,"h":5,"owner":206,"shadow":1},{"x":560,"y":739,"w":12,"h":7,"owner":207,"shadow":1},{"x":711,"y":739,"w":12,"h":7,"owner":208,"shadow":1},{"x":870,"y":739,"w":12,"h":7,"owner":209,"shadow":1},{"x":922,"y":630,"w":30,"h":18,"owner":210,"shadow":1},{"x":893,"y":703,"w":40,"h":16,"owner":211,"shadow":1},{"x":240,"y":760,"w":43,"h":12,"owner":212,"shadow":1},{"x":240,"y":773,"w":43,"h":8,"owner":213,"shadow":1},{"x":364,"y":811,"w":15,"h":12,"owner":214,"shadow":3},{"x":468,"y":760,"w":43,"h":12,"owner":215,"shadow":1},{"x":468,"y":773,"w":43,"h":8,"owner":216,"shadow":1},{"x":594,"y":811,"w":15,"h":12,"owner":217,"shadow":3},{"x":696,"y":760,"w":43,"h":12,"owner":218,"shadow":1},{"x":696,"y":773,"w":43,"h":8,"owner":219,"shadow":1},{"x":823,"y":811,"w":15,"h":12,"owner":220,"shadow":3},{"x":64,"y":742,"w":7,"h":6,"owner":221,"shadow":1},{"x":417,"y":742,"w":7,"h":6,"owner":222,"shadow":1},{"x":780,"y":742,"w":7,"h":6,"owner":223,"shadow":1},{"x":1031,"y":742,"w":7,"h":6,"owner":224,"shadow":1}],"anchors":[{"name":"Marco","x":317,"y":373},{"name":"MeridianDoor","x":670,"y":389},{"name":"MeridianArrival","x":670,"y":417},{"name":"SunSign","x":647,"y":312},{"name":"Vera","x":635,"y":396},{"name":"OldRoadWest","x":20,"y":448},{"name":"FromCanal","x":55,"y":448},{"name":"Elia","x":316,"y":532},{"name":"Bloom","x":350,"y":595},{"name":"Gate","x":896,"y":328},{"name":"FromHill","x":896,"y":362}],"wood":[]}
+{
+"width": 64,
+"height": 58,
+"layers": [
+{
+"name": "Meridian House",
+"file": "Pieces/Town/MeridianHouse.png",
+"group": "Main street",
+"x": 308,
+"y": 253,
+"order": 0,
+"sortY": 509,
+"hidden": false
+},
+{
+"name": "Mailbox 1",
+"file": "Pieces/Town/Mailbox_1.png",
+"group": "Main street",
+"x": 546,
+"y": 490,
+"order": 0,
+"sortY": 521,
+"hidden": false
+},
+{
+"name": "Terraced House Potted Plant 3",
+"file": "Pieces/Town/Terraced_House_Potted_Plant_3.png",
+"group": "Main street",
+"x": 403,
+"y": 480,
+"order": 0,
+"sortY": 528,
+"hidden": false
+},
+{
+"name": "Terraced House Potted Plant 4",
+"file": "Pieces/Town/Terraced_House_Potted_Plant_4.png",
+"group": "Main street",
+"x": 525,
+"y": 491,
+"order": 0,
+"sortY": 523,
+"hidden": false
+},
+{
+"name": "Terraced House Potted Plant 1",
+"file": "Pieces/Town/Terraced_House_Potted_Plant_1.png",
+"group": "Main street",
+"x": 329,
+"y": 494,
+"order": 0,
+"sortY": 526,
+"hidden": false
+},
+{
+"name": "Marco's studio",
+"file": "Pieces/Town/Terraced_House_1.png",
+"group": "Main street",
+"x": 119,
+"y": 263,
+"order": 0,
+"sortY": 502,
+"hidden": false
+},
+{
+"name": "Weaver's row house",
+"file": "Pieces/Town/Terraced_House_5.png",
+"group": "Main street",
+"x": 672,
+"y": 271,
+"order": 0,
+"sortY": 503,
+"hidden": false
+},
+{
+"name": "Victorian House 7",
+"file": "Pieces/Town/Victorian_House_7.png",
+"group": "Main street",
+"x": 16,
+"y": 256,
+"order": 0,
+"sortY": 512,
+"hidden": false
+},
+{
+"name": "Victorian House 2",
+"file": "Pieces/Town/Victorian_House_2.png",
+"group": "Main street",
+"x": 888,
+"y": 112,
+"order": 0,
+"sortY": 510,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 5",
+"file": "Pieces/Town/Hanging_Clothes_5.png",
+"group": "Main street",
+"x": 215,
+"y": 442,
+"order": 0,
+"sortY": 488,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 7",
+"file": "Pieces/Town/Hanging_Clothes_7.png",
+"group": "Main street",
+"x": 708,
+"y": 408,
+"order": 0,
+"sortY": 454,
+"hidden": false
+},
+{
+"name": "Potted Flowers 5",
+"file": "Pieces/Town/Potted_Flowers_5.png",
+"group": "Main street",
+"x": 356,
+"y": 575,
+"order": 0,
+"sortY": 588,
+"hidden": false
+},
+{
+"name": "Potted Flowers 6",
+"file": "Pieces/Town/Potted_Flowers_6.png",
+"group": "Main street",
+"x": 592,
+"y": 575,
+"order": 0,
+"sortY": 588,
+"hidden": false
+},
+{
+"name": "Bush Potted 9",
+"file": "Pieces/Town/Bush_Potted_9.png",
+"group": "Main street",
+"x": 694,
+"y": 496,
+"order": 0,
+"sortY": 527,
+"hidden": false
+},
+{
+"name": "Red Mailbox 1 Side 1",
+"file": "Pieces/Town/Red_Mailbox_1_Side_1.png",
+"group": "Main street",
+"x": 226,
+"y": 481,
+"order": 0,
+"sortY": 513,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 820,
+"y": 748,
+"order": 0,
+"sortY": 828,
+"hidden": false
+},
+{
+"name": "Terraced House Potted Plant",
+"file": "Pieces/Town/Terraced_House_Potted_Plant.png",
+"group": "Main street",
+"x": 220,
+"y": 496,
+"order": 0,
+"sortY": 528,
+"hidden": false
+},
+{
+"name": "Street Lamp 1",
+"file": "Pieces/Town/Street_Lamp_1.png",
+"group": "Main street",
+"x": 264,
+"y": 464,
+"order": 0,
+"sortY": 528,
+"hidden": false
+},
+{
+"name": "Street Lamp 2",
+"file": "Pieces/Town/Street_Lamp_2.png",
+"group": "Main street",
+"x": 668,
+"y": 464,
+"order": 0,
+"sortY": 528,
+"hidden": false
+},
+{
+"name": "Terraced House Potted Plant 2",
+"file": "Pieces/Town/Terraced_House_Potted_Plant_2.png",
+"group": "Main street",
+"x": 747,
+"y": 498,
+"order": 0,
+"sortY": 530,
+"hidden": false
+},
+{
+"name": "Grass Arch 2",
+"file": "Pieces/Town/Grass_Arch_2.png",
+"group": "Courtyards",
+"x": 628,
+"y": 624,
+"order": 0,
+"sortY": 687,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Courtyards",
+"x": 529,
+"y": 608,
+"order": 0,
+"sortY": 672,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Courtyards",
+"x": 716,
+"y": 556,
+"order": 0,
+"sortY": 620,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 566,
+"y": 628,
+"order": 0,
+"sortY": 708,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 639,
+"y": 628,
+"order": 0,
+"sortY": 708,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 736,
+"y": 628,
+"order": 0,
+"sortY": 708,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 767,
+"y": 628,
+"order": 0,
+"sortY": 708,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 5",
+"file": "Pieces/Town/Hanging_Clothes_5.png",
+"group": "Courtyards",
+"x": 658,
+"y": 592,
+"order": 0,
+"sortY": 638,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 3",
+"file": "Pieces/Town/Hanging_Clothes_3.png",
+"group": "Courtyards",
+"x": 724,
+"y": 597,
+"order": 0,
+"sortY": 643,
+"hidden": false
+},
+{
+"name": "Tree 1",
+"file": "Pieces/Town/Tree_1.png",
+"group": "Courtyards",
+"x": 782,
+"y": 568,
+"order": 0,
+"sortY": 632,
+"hidden": false
+},
+{
+"name": "Pigeon",
+"file": "Pieces/Town/Pigeon_1.png",
+"group": "Main street",
+"x": 410,
+"y": 582,
+"order": 0,
+"sortY": 598,
+"hidden": false
+},
+{
+"name": "Pigeon",
+"file": "Pieces/Town/Pigeon_2.png",
+"group": "Main street",
+"x": 426,
+"y": 584,
+"order": 0,
+"sortY": 600,
+"hidden": false
+},
+{
+"name": "Sign 5",
+"file": "Pieces/Town/Sign_5.png",
+"group": "Main street",
+"x": 579,
+"y": 496,
+"order": 0,
+"sortY": 528,
+"hidden": false
+},
+{
+"name": "Red Flower Bench",
+"file": "Pieces/Town/Red_Flower_Bench.png",
+"group": "Elia's garden",
+"x": 393,
+"y": 592,
+"order": 0,
+"sortY": 640,
+"hidden": false
+},
+{
+"name": "Sunflower Bench",
+"file": "Pieces/Town/Sunflower_Bench.png",
+"group": "Courtyards",
+"x": 553,
+"y": 595,
+"order": 0,
+"sortY": 643,
+"hidden": false
+},
+{
+"name": "Tree 11",
+"file": "Pieces/Town/Tree_11.png",
+"group": "Main street",
+"x": 276,
+"y": 448,
+"order": 0,
+"sortY": 511,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Main street",
+"x": 820,
+"y": 384,
+"order": 0,
+"sortY": 464,
+"hidden": false
+},
+{
+"name": "Hanging Flowers 11",
+"file": "Pieces/Town/Hanging_Flowers_11.png",
+"group": "Main street",
+"x": 436,
+"y": 438,
+"order": 0,
+"sortY": 448,
+"hidden": false
+},
+{
+"name": "Hanging Flowers 11",
+"file": "Pieces/Town/Hanging_Flowers_11.png",
+"group": "Main street",
+"x": 490,
+"y": 438,
+"order": 0,
+"sortY": 448,
+"hidden": false
+},
+{
+"name": "Bush Potted 9",
+"file": "Pieces/Town/Bush_Potted_9.png",
+"group": "Main street",
+"x": 127,
+"y": 496,
+"order": 0,
+"sortY": 527,
+"hidden": false
+},
+{
+"name": "Bush Potted 9",
+"file": "Pieces/Town/Bush_Potted_9.png",
+"group": "Main street",
+"x": 742,
+"y": 496,
+"order": 0,
+"sortY": 527,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 544,
+"y": 657,
+"order": 0,
+"sortY": 737,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 611,
+"y": 657,
+"order": 0,
+"sortY": 737,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 678,
+"y": 657,
+"order": 0,
+"sortY": 737,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 764,
+"y": 657,
+"order": 0,
+"sortY": 737,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 560,
+"y": 368,
+"order": 0,
+"sortY": 432,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 688,
+"y": 368,
+"order": 0,
+"sortY": 432,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 560,
+"y": 336,
+"order": 0,
+"sortY": 400,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 688,
+"y": 336,
+"order": 0,
+"sortY": 400,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 560,
+"y": 304,
+"order": 0,
+"sortY": 368,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 688,
+"y": 304,
+"order": 0,
+"sortY": 368,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 560,
+"y": 272,
+"order": 0,
+"sortY": 336,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Main street",
+"x": 688,
+"y": 272,
+"order": 0,
+"sortY": 336,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 528,
+"y": 240,
+"order": 0,
+"sortY": 304,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 720,
+"y": 240,
+"order": 0,
+"sortY": 304,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 720,
+"y": 112,
+"order": 0,
+"sortY": 176,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 720,
+"y": 80,
+"order": 0,
+"sortY": 144,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 720,
+"y": 48,
+"order": 0,
+"sortY": 112,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 528,
+"y": 16,
+"order": 0,
+"sortY": 80,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 720,
+"y": 16,
+"order": 0,
+"sortY": 80,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 528,
+"y": -16,
+"order": 0,
+"sortY": 48,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 720,
+"y": -16,
+"order": 0,
+"sortY": 48,
+"hidden": false
+},
+{
+"name": "Tree 230",
+"file": "Pieces/Town/Tree_230.png",
+"group": "Main street",
+"x": -6,
+"y": 288,
+"order": 0,
+"sortY": 352,
+"hidden": false
+},
+{
+"name": "Tree 214",
+"file": "Pieces/Town/Tree_214.png",
+"group": "Upper lane",
+"x": -1,
+"y": 236,
+"order": 0,
+"sortY": 300,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 4,
+"y": 96,
+"order": 0,
+"sortY": 160,
+"hidden": false
+},
+{
+"name": "Tree 194",
+"file": "Pieces/Town/Tree_194.png",
+"group": "Upper lane",
+"x": -6,
+"y": 68,
+"order": 0,
+"sortY": 116,
+"hidden": false
+},
+{
+"name": "Tree 237",
+"file": "Pieces/Town/Tree_237.png",
+"group": "Upper lane",
+"x": -1,
+"y": 32,
+"order": 0,
+"sortY": 96,
+"hidden": false
+},
+{
+"name": "Tree 231",
+"file": "Pieces/Town/Tree_231.png",
+"group": "Upper lane",
+"x": 4,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Villa 4",
+"file": "Pieces/Town/Villa_4.png",
+"group": "Elia's garden",
+"x": 264,
+"y": 608,
+"order": 0,
+"sortY": 816,
+"hidden": false
+},
+{
+"name": "Large Greenhouse Example",
+"file": "Pieces/Town/Large_Greenhouse_Example.png",
+"group": "Elia's garden",
+"x": 48,
+"y": 608,
+"order": 0,
+"sortY": 720,
+"hidden": false
+},
+{
+"name": "Potted Flowers 1",
+"file": "Pieces/Town/Potted_Flowers_1.png",
+"group": "Elia's garden",
+"x": 304,
+"y": 844,
+"order": 0,
+"sortY": 857,
+"hidden": false
+},
+{
+"name": "Potted Flowers 3",
+"file": "Pieces/Town/Potted_Flowers_3.png",
+"group": "Elia's garden",
+"x": 352,
+"y": 844,
+"order": 0,
+"sortY": 857,
+"hidden": false
+},
+{
+"name": "Potted Flowers 2",
+"file": "Pieces/Town/Potted_Flowers_2.png",
+"group": "Elia's garden",
+"x": 400,
+"y": 844,
+"order": 0,
+"sortY": 857,
+"hidden": false
+},
+{
+"name": "Green Watering Can Left Full",
+"file": "Pieces/Town/Green_Watering_Can_Left_Full.png",
+"group": "Elia's garden",
+"x": 232,
+"y": 860,
+"order": 0,
+"sortY": 875,
+"hidden": false
+},
+{
+"name": "Ground Red Shovel Right",
+"file": "Pieces/Town/Ground_Red_Shovel_Right.png",
+"group": "Elia's garden",
+"x": 136,
+"y": 860,
+"order": 0,
+"sortY": 876,
+"hidden": false
+},
+{
+"name": "Sprout Tools Shelf",
+"file": "Pieces/Town/Sprout_Tools_Shelf.png",
+"group": "Elia's garden",
+"x": 256,
+"y": 848,
+"order": 0,
+"sortY": 880,
+"hidden": false
+},
+{
+"name": "Big Sunflower Vase",
+"file": "Pieces/Town/Big_Sunflower_Vase.png",
+"group": "Elia's garden",
+"x": 384,
+"y": 844,
+"order": 0,
+"sortY": 876,
+"hidden": false
+},
+{
+"name": "Big Pink Flower Vase",
+"file": "Pieces/Town/Big_Pink_Flower_Vase.png",
+"group": "Elia's garden",
+"x": 200,
+"y": 752,
+"order": 0,
+"sortY": 784,
+"hidden": false
+},
+{
+"name": "Wood Box Full 3",
+"file": "Pieces/Town/Wood_Box_Full_3.png",
+"group": "Elia's garden",
+"x": 116,
+"y": 720,
+"order": 0,
+"sortY": 767,
+"hidden": false
+},
+{
+"name": "Red Little Bird House",
+"file": "Pieces/Town/Red_Little_Bird_House.png",
+"group": "Elia's garden",
+"x": 16,
+"y": 748,
+"order": 0,
+"sortY": 779,
+"hidden": false
+},
+{
+"name": "Flowers Shelf 1",
+"file": "Pieces/Town/Flowers_Shelf_1.png",
+"group": "Elia's garden",
+"x": 48,
+"y": 848,
+"order": 0,
+"sortY": 880,
+"hidden": false
+},
+{
+"name": "Red White Wood Storage",
+"file": "Pieces/Town/Red_White_Wood_Storage.png",
+"group": "Courtyards",
+"x": 592,
+"y": 816,
+"order": 0,
+"sortY": 880,
+"hidden": false
+},
+{
+"name": "Table 3",
+"file": "Pieces/Town/Table_3.png",
+"group": "Courtyards",
+"x": 652,
+"y": 828,
+"order": 0,
+"sortY": 876,
+"hidden": false
+},
+{
+"name": "Box 9",
+"file": "Pieces/Town/Box_9.png",
+"group": "Courtyards",
+"x": 704,
+"y": 832,
+"order": 0,
+"sortY": 877,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 3",
+"file": "Pieces/Town/Hanging_Clothes_3.png",
+"group": "Courtyards",
+"x": 616,
+"y": 768,
+"order": 0,
+"sortY": 814,
+"hidden": false
+},
+{
+"name": "Blue White Wood Storage",
+"file": "Pieces/Town/Blue_White_Wood_Storage.png",
+"group": "Courtyards",
+"x": 768,
+"y": 812,
+"order": 0,
+"sortY": 876,
+"hidden": false
+},
+{
+"name": "Table 1",
+"file": "Pieces/Town/Table_1.png",
+"group": "Courtyards",
+"x": 828,
+"y": 840,
+"order": 0,
+"sortY": 872,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 7",
+"file": "Pieces/Town/Hanging_Clothes_7.png",
+"group": "Courtyards",
+"x": 728,
+"y": 752,
+"order": 0,
+"sortY": 798,
+"hidden": false
+},
+{
+"name": "Wood Box Full 1",
+"file": "Pieces/Town/Wood_Box_Full_1.png",
+"group": "Courtyards",
+"x": 884,
+"y": 848,
+"order": 0,
+"sortY": 879,
+"hidden": false
+},
+{
+"name": "Pergola Example",
+"file": "Pieces/Town/Pergola_Example.png",
+"group": "Courtyards",
+"x": 920,
+"y": 808,
+"order": 0,
+"sortY": 872,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 5",
+"file": "Pieces/Town/Hanging_Clothes_5.png",
+"group": "Courtyards",
+"x": 896,
+"y": 744,
+"order": 0,
+"sortY": 790,
+"hidden": false
+},
+{
+"name": "Bench 2",
+"file": "Pieces/Town/Bench_2.png",
+"group": "Courtyards",
+"x": 664,
+"y": 764,
+"order": 0,
+"sortY": 795,
+"hidden": false
+},
+{
+"name": "Tree 1",
+"file": "Pieces/Town/Tree_1.png",
+"group": "Elia's garden",
+"x": 180,
+"y": 648,
+"order": 0,
+"sortY": 712,
+"hidden": false
+},
+{
+"name": "Tree 3",
+"file": "Pieces/Town/Tree_3.png",
+"group": "Elia's garden",
+"x": 184,
+"y": 584,
+"order": 0,
+"sortY": 648,
+"hidden": false
+},
+{
+"name": "Tree 1",
+"file": "Pieces/Town/Tree_1.png",
+"group": "Elia's garden",
+"x": 4,
+"y": 560,
+"order": 0,
+"sortY": 624,
+"hidden": false
+},
+{
+"name": "Tree 11",
+"file": "Pieces/Town/Tree_11.png",
+"group": "Courtyards",
+"x": 856,
+"y": 652,
+"order": 0,
+"sortY": 715,
+"hidden": false
+},
+{
+"name": "Tree 1",
+"file": "Pieces/Town/Tree_1.png",
+"group": "Courtyards",
+"x": 936,
+"y": 600,
+"order": 0,
+"sortY": 664,
+"hidden": false
+},
+{
+"name": "Tree 3",
+"file": "Pieces/Town/Tree_3.png",
+"group": "Courtyards",
+"x": 896,
+"y": 672,
+"order": 0,
+"sortY": 736,
+"hidden": false
+},
+{
+"name": "Tree 4",
+"file": "Pieces/Town/Tree_4.png",
+"group": "Courtyards",
+"x": 944,
+"y": 748,
+"order": 0,
+"sortY": 828,
+"hidden": false
+},
+{
+"name": "Tree 11",
+"file": "Pieces/Town/Tree_11.png",
+"group": "Elia's garden",
+"x": 4,
+"y": 784,
+"order": 0,
+"sortY": 847,
+"hidden": false
+},
+{
+"name": "Street Lamp 1",
+"file": "Pieces/Town/Street_Lamp_1.png",
+"group": "Main street",
+"x": 100,
+"y": 448,
+"order": 0,
+"sortY": 512,
+"hidden": false
+},
+{
+"name": "Street Lamp 2",
+"file": "Pieces/Town/Street_Lamp_2.png",
+"group": "Main street",
+"x": 856,
+"y": 446,
+"order": 0,
+"sortY": 510,
+"hidden": false
+},
+{
+"name": "Bench 2",
+"file": "Pieces/Town/Bench_2.png",
+"group": "Main street",
+"x": 920,
+"y": 480,
+"order": 0,
+"sortY": 511,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Elia's garden",
+"x": 416,
+"y": 816,
+"order": 0,
+"sortY": 880,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Courtyards",
+"x": 528,
+"y": 816,
+"order": 0,
+"sortY": 880,
+"hidden": false
+},
+{
+"name": "Potted Flowers 5",
+"file": "Pieces/Town/Potted_Flowers_5.png",
+"group": "Main street",
+"x": 976,
+"y": 492,
+"order": 0,
+"sortY": 505,
+"hidden": false
+},
+{
+"name": "Villa Ladder 1",
+"file": "Pieces/Town/Villa_Ladder_1.png",
+"group": "Main street",
+"x": 288,
+"y": 472,
+"order": 0,
+"sortY": 494,
+"hidden": false
+},
+{
+"name": "Parcel ClockTools",
+"file": "Pieces/Town/Parcel_ClockTools.png",
+"group": "Main street",
+"x": 244,
+"y": 480,
+"order": 0,
+"sortY": 512,
+"hidden": false
+},
+{
+"name": "Parcel Seeds",
+"file": "Pieces/Town/Parcel_Seeds.png",
+"group": "Main street",
+"x": 534,
+"y": 504,
+"order": 0,
+"sortY": 520,
+"hidden": false
+},
+{
+"name": "Parcel Paint",
+"file": "Pieces/Town/Parcel_Paint.png",
+"group": "Elia's garden",
+"x": 272,
+"y": 816,
+"order": 0,
+"sortY": 848,
+"hidden": false
+},
+{
+"name": "Villa 1",
+"file": "Pieces/Town/Villa_1.png",
+"group": "Upper lane",
+"x": 24,
+"y": -16,
+"order": 0,
+"sortY": 192,
+"hidden": false
+},
+{
+"name": "Potted Flowers 2",
+"file": "Pieces/Town/Potted_Flowers_2.png",
+"group": "Upper lane",
+"x": 128,
+"y": 178,
+"order": 0,
+"sortY": 191,
+"hidden": false
+},
+{
+"name": "Mailbox 1",
+"file": "Pieces/Town/Mailbox_1.png",
+"group": "Upper lane",
+"x": 168,
+"y": 164,
+"order": 0,
+"sortY": 195,
+"hidden": false
+},
+{
+"name": "Blue White Wood Storage",
+"file": "Pieces/Town/Blue_White_Wood_Storage.png",
+"group": "Upper lane",
+"x": 200,
+"y": 72,
+"order": 0,
+"sortY": 136,
+"hidden": false
+},
+{
+"name": "Brown Wood Storage",
+"file": "Pieces/Town/Brown_Wood_Storage.png",
+"group": "Upper lane",
+"x": 328,
+"y": 72,
+"order": 0,
+"sortY": 136,
+"hidden": false
+},
+{
+"name": "Meridian Crates 1",
+"file": "Pieces/Town/Meridian_Crates_1.png",
+"group": "Upper lane",
+"x": 256,
+"y": 120,
+"order": 0,
+"sortY": 152,
+"hidden": false
+},
+{
+"name": "Meridian Crates 2",
+"file": "Pieces/Town/Meridian_Crates_2.png",
+"group": "Upper lane",
+"x": 288,
+"y": 112,
+"order": 0,
+"sortY": 143,
+"hidden": false
+},
+{
+"name": "Meridian Box 1",
+"file": "Pieces/Town/Meridian_Box_1.png",
+"group": "Upper lane",
+"x": 260,
+"y": 156,
+"order": 0,
+"sortY": 188,
+"hidden": false
+},
+{
+"name": "Meridian Cart",
+"file": "Pieces/Town/Meridian_Cart.png",
+"group": "Upper lane",
+"x": 312,
+"y": 156,
+"order": 0,
+"sortY": 187,
+"hidden": false
+},
+{
+"name": "Meridian Parcel",
+"file": "Pieces/Town/Meridian_Parcel.png",
+"group": "Upper lane",
+"x": 328,
+"y": 162,
+"order": 0,
+"sortY": 178,
+"hidden": false
+},
+{
+"name": "Red Brown Wood Storage",
+"file": "Pieces/Town/Red_Brown_Wood_Storage.png",
+"group": "Upper lane",
+"x": 416,
+"y": 128,
+"order": 0,
+"sortY": 192,
+"hidden": false
+},
+{
+"name": "Villa Ladder 2",
+"file": "Pieces/Town/Villa_Ladder_2.png",
+"group": "Upper lane",
+"x": 472,
+"y": 152,
+"order": 0,
+"sortY": 174,
+"hidden": false
+},
+{
+"name": "Villa Ladder 1",
+"file": "Pieces/Town/Villa_Ladder_1.png",
+"group": "Upper lane",
+"x": 488,
+"y": 152,
+"order": 0,
+"sortY": 174,
+"hidden": false
+},
+{
+"name": "Marco Paint 1",
+"file": "Pieces/Town/Marco_Paint_1.png",
+"group": "Upper lane",
+"x": 504,
+"y": 156,
+"order": 0,
+"sortY": 188,
+"hidden": false
+},
+{
+"name": "Marco Paint 2",
+"file": "Pieces/Town/Marco_Paint_2.png",
+"group": "Upper lane",
+"x": 528,
+"y": 152,
+"order": 0,
+"sortY": 184,
+"hidden": false
+},
+{
+"name": "Marco Paint 3",
+"file": "Pieces/Town/Marco_Paint_3.png",
+"group": "Upper lane",
+"x": 512,
+"y": 132,
+"order": 0,
+"sortY": 164,
+"hidden": false
+},
+{
+"name": "Small Greenhouse Example",
+"file": "Pieces/Town/Small_Greenhouse_Example.png",
+"group": "Upper lane",
+"x": 720,
+"y": 96,
+"order": 0,
+"sortY": 192,
+"hidden": false
+},
+{
+"name": "Small Sprout 2",
+"file": "Pieces/Town/Small_Sprout_2.png",
+"group": "Upper lane",
+"x": 804,
+"y": 168,
+"order": 0,
+"sortY": 183,
+"hidden": false
+},
+{
+"name": "Medium Sprout 3",
+"file": "Pieces/Town/Medium_Sprout_3.png",
+"group": "Upper lane",
+"x": 820,
+"y": 168,
+"order": 0,
+"sortY": 184,
+"hidden": false
+},
+{
+"name": "Small Sprout 4",
+"file": "Pieces/Town/Small_Sprout_4.png",
+"group": "Upper lane",
+"x": 836,
+"y": 168,
+"order": 0,
+"sortY": 183,
+"hidden": false
+},
+{
+"name": "Medium Sprout 5",
+"file": "Pieces/Town/Medium_Sprout_5.png",
+"group": "Upper lane",
+"x": 852,
+"y": 168,
+"order": 0,
+"sortY": 183,
+"hidden": false
+},
+{
+"name": "Small Sprout 6",
+"file": "Pieces/Town/Small_Sprout_6.png",
+"group": "Upper lane",
+"x": 868,
+"y": 168,
+"order": 0,
+"sortY": 183,
+"hidden": false
+},
+{
+"name": "Medium Sprout 3",
+"file": "Pieces/Town/Medium_Sprout_3.png",
+"group": "Upper lane",
+"x": 804,
+"y": 148,
+"order": 0,
+"sortY": 164,
+"hidden": false
+},
+{
+"name": "Small Sprout 4",
+"file": "Pieces/Town/Small_Sprout_4.png",
+"group": "Upper lane",
+"x": 820,
+"y": 148,
+"order": 0,
+"sortY": 163,
+"hidden": false
+},
+{
+"name": "Medium Sprout 5",
+"file": "Pieces/Town/Medium_Sprout_5.png",
+"group": "Upper lane",
+"x": 836,
+"y": 148,
+"order": 0,
+"sortY": 163,
+"hidden": false
+},
+{
+"name": "Small Sprout 6",
+"file": "Pieces/Town/Small_Sprout_6.png",
+"group": "Upper lane",
+"x": 852,
+"y": 148,
+"order": 0,
+"sortY": 163,
+"hidden": false
+},
+{
+"name": "Medium Sprout 7",
+"file": "Pieces/Town/Medium_Sprout_7.png",
+"group": "Upper lane",
+"x": 868,
+"y": 148,
+"order": 0,
+"sortY": 163,
+"hidden": false
+},
+{
+"name": "Small Sprout 4",
+"file": "Pieces/Town/Small_Sprout_4.png",
+"group": "Upper lane",
+"x": 804,
+"y": 128,
+"order": 0,
+"sortY": 143,
+"hidden": false
+},
+{
+"name": "Medium Sprout 5",
+"file": "Pieces/Town/Medium_Sprout_5.png",
+"group": "Upper lane",
+"x": 820,
+"y": 128,
+"order": 0,
+"sortY": 143,
+"hidden": false
+},
+{
+"name": "Small Sprout 6",
+"file": "Pieces/Town/Small_Sprout_6.png",
+"group": "Upper lane",
+"x": 836,
+"y": 128,
+"order": 0,
+"sortY": 143,
+"hidden": false
+},
+{
+"name": "Medium Sprout 7",
+"file": "Pieces/Town/Medium_Sprout_7.png",
+"group": "Upper lane",
+"x": 852,
+"y": 128,
+"order": 0,
+"sortY": 143,
+"hidden": false
+},
+{
+"name": "Small Sprout 1",
+"file": "Pieces/Town/Small_Sprout_1.png",
+"group": "Upper lane",
+"x": 868,
+"y": 128,
+"order": 0,
+"sortY": 142,
+"hidden": false
+},
+{
+"name": "Green Watering Can Right Full",
+"file": "Pieces/Town/Green_Watering_Can_Right_Full.png",
+"group": "Upper lane",
+"x": 788,
+"y": 172,
+"order": 0,
+"sortY": 187,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 112,
+"y": 176,
+"order": 0,
+"sortY": 240,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 304,
+"y": 176,
+"order": 0,
+"sortY": 240,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 496,
+"y": 176,
+"order": 0,
+"sortY": 240,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 776,
+"y": 176,
+"order": 0,
+"sortY": 240,
+"hidden": false
+},
+{
+"name": "Bench 2",
+"file": "Pieces/Town/Bench_2.png",
+"group": "Upper lane",
+"x": 508,
+"y": 212,
+"order": 0,
+"sortY": 243,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 576,
+"y": 124,
+"order": 0,
+"sortY": 188,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 688,
+"y": 124,
+"order": 0,
+"sortY": 188,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 576,
+"y": 24,
+"order": 0,
+"sortY": 88,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Town/Street_Lamp_5.png",
+"group": "Upper lane",
+"x": 688,
+"y": 24,
+"order": 0,
+"sortY": 88,
+"hidden": false
+},
+{
+"name": "Flower Bush 1",
+"file": "Pieces/Town/Flower_Bush_1.png",
+"group": "Upper lane",
+"x": 560,
+"y": 256,
+"order": 0,
+"sortY": 272,
+"hidden": false
+},
+{
+"name": "City Flower Bush 3",
+"file": "Pieces/Town/City_Flower_Bush_3.png",
+"group": "Upper lane",
+"x": 688,
+"y": 256,
+"order": 0,
+"sortY": 272,
+"hidden": false
+},
+{
+"name": "City Flower Bush 3",
+"file": "Pieces/Town/City_Flower_Bush_3.png",
+"group": "Upper lane",
+"x": 560,
+"y": 100,
+"order": 0,
+"sortY": 116,
+"hidden": false
+},
+{
+"name": "Flower Bush 1",
+"file": "Pieces/Town/Flower_Bush_1.png",
+"group": "Upper lane",
+"x": 688,
+"y": 100,
+"order": 0,
+"sortY": 116,
+"hidden": false
+},
+{
+"name": "Flower Bush 1",
+"file": "Pieces/Town/Flower_Bush_1.png",
+"group": "Upper lane",
+"x": 560,
+"y": 4,
+"order": 0,
+"sortY": 20,
+"hidden": false
+},
+{
+"name": "City Flower Bush 3",
+"file": "Pieces/Town/City_Flower_Bush_3.png",
+"group": "Upper lane",
+"x": 688,
+"y": 4,
+"order": 0,
+"sortY": 20,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 150,
+"y": 88,
+"order": 0,
+"sortY": 152,
+"hidden": false
+},
+{
+"name": "Tree 231",
+"file": "Pieces/Town/Tree_231.png",
+"group": "Upper lane",
+"x": 154,
+"y": 52,
+"order": 0,
+"sortY": 116,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 164,
+"y": 12,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Tree 214",
+"file": "Pieces/Town/Tree_214.png",
+"group": "Upper lane",
+"x": 192,
+"y": 4,
+"order": 0,
+"sortY": 68,
+"hidden": false
+},
+{
+"name": "Tree 230",
+"file": "Pieces/Town/Tree_230.png",
+"group": "Upper lane",
+"x": 220,
+"y": 12,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Tree 231",
+"file": "Pieces/Town/Tree_231.png",
+"group": "Upper lane",
+"x": 248,
+"y": 4,
+"order": 0,
+"sortY": 68,
+"hidden": false
+},
+{
+"name": "Tree 237",
+"file": "Pieces/Town/Tree_237.png",
+"group": "Upper lane",
+"x": 276,
+"y": 12,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Tree 194",
+"file": "Pieces/Town/Tree_194.png",
+"group": "Upper lane",
+"x": 304,
+"y": 20,
+"order": 0,
+"sortY": 68,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 332,
+"y": 12,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Tree 214",
+"file": "Pieces/Town/Tree_214.png",
+"group": "Upper lane",
+"x": 360,
+"y": 4,
+"order": 0,
+"sortY": 68,
+"hidden": false
+},
+{
+"name": "Tree 230",
+"file": "Pieces/Town/Tree_230.png",
+"group": "Upper lane",
+"x": 388,
+"y": 12,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Tree 231",
+"file": "Pieces/Town/Tree_231.png",
+"group": "Upper lane",
+"x": 416,
+"y": 4,
+"order": 0,
+"sortY": 68,
+"hidden": false
+},
+{
+"name": "Tree 237",
+"file": "Pieces/Town/Tree_237.png",
+"group": "Upper lane",
+"x": 444,
+"y": 12,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Tree 194",
+"file": "Pieces/Town/Tree_194.png",
+"group": "Upper lane",
+"x": 472,
+"y": 20,
+"order": 0,
+"sortY": 68,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 500,
+"y": 12,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Tree 231",
+"file": "Pieces/Town/Tree_231.png",
+"group": "Upper lane",
+"x": 178,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 237",
+"file": "Pieces/Town/Tree_237.png",
+"group": "Upper lane",
+"x": 206,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 194",
+"file": "Pieces/Town/Tree_194.png",
+"group": "Upper lane",
+"x": 234,
+"y": 4,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 262,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 214",
+"file": "Pieces/Town/Tree_214.png",
+"group": "Upper lane",
+"x": 290,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 230",
+"file": "Pieces/Town/Tree_230.png",
+"group": "Upper lane",
+"x": 318,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 231",
+"file": "Pieces/Town/Tree_231.png",
+"group": "Upper lane",
+"x": 346,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 237",
+"file": "Pieces/Town/Tree_237.png",
+"group": "Upper lane",
+"x": 374,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 194",
+"file": "Pieces/Town/Tree_194.png",
+"group": "Upper lane",
+"x": 402,
+"y": 4,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 206",
+"file": "Pieces/Town/Tree_206.png",
+"group": "Upper lane",
+"x": 430,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 214",
+"file": "Pieces/Town/Tree_214.png",
+"group": "Upper lane",
+"x": 458,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 230",
+"file": "Pieces/Town/Tree_230.png",
+"group": "Upper lane",
+"x": 486,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+},
+{
+"name": "Tree 231",
+"file": "Pieces/Town/Tree_231.png",
+"group": "Upper lane",
+"x": 514,
+"y": -12,
+"order": 0,
+"sortY": 52,
+"hidden": false
+}
+],
+"solids": [
+{
+"x": 0,
+"y": 0,
+"w": 1024,
+"h": 7,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 921,
+"w": 1024,
+"h": 7,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 0,
+"w": 7,
+"h": 928,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 1017,
+"y": 0,
+"w": 7,
+"h": 928,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 0,
+"w": 592,
+"h": 112,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 688,
+"y": 0,
+"w": 336,
+"h": 192,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 112,
+"w": 192,
+"h": 80,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 384,
+"y": 112,
+"w": 208,
+"h": 80,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 880,
+"y": 192,
+"w": 144,
+"h": 320,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 112,
+"y": 224,
+"w": 16,
+"h": 288,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 304,
+"y": 224,
+"w": 16,
+"h": 288,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 496,
+"y": 224,
+"w": 16,
+"h": 288,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 784,
+"y": 224,
+"w": 16,
+"h": 304,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 240,
+"w": 112,
+"h": 272,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 128,
+"y": 240,
+"w": 176,
+"h": 272,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 320,
+"y": 240,
+"w": 176,
+"h": 272,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 512,
+"y": 240,
+"w": 80,
+"h": 272,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 688,
+"y": 240,
+"w": 96,
+"h": 272,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 800,
+"y": 240,
+"w": 80,
+"h": 272,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 128,
+"y": 512,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 224,
+"y": 512,
+"w": 32,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 272,
+"y": 512,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 320,
+"y": 512,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 416,
+"y": 512,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 528,
+"y": 512,
+"w": 32,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 592,
+"y": 512,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 672,
+"y": 512,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 704,
+"y": 512,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 736,
+"y": 512,
+"w": 48,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 1008,
+"y": 512,
+"w": 16,
+"h": 416,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 16,
+"y": 608,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 384,
+"y": 608,
+"w": 32,
+"h": 32,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 544,
+"y": 608,
+"w": 32,
+"h": 32,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 720,
+"y": 608,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 800,
+"y": 624,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 48,
+"y": 640,
+"w": 128,
+"h": 80,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 224,
+"y": 640,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 528,
+"y": 656,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 960,
+"y": 656,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 256,
+"y": 672,
+"w": 160,
+"h": 144,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 624,
+"y": 672,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 656,
+"y": 672,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 608,
+"y": 688,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 672,
+"y": 688,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 784,
+"y": 688,
+"w": 32,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 192,
+"y": 704,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 880,
+"y": 704,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 592,
+"y": 720,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 656,
+"y": 720,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 720,
+"y": 720,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 800,
+"y": 720,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 928,
+"y": 720,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 112,
+"y": 752,
+"w": 48,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 16,
+"y": 768,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 208,
+"y": 768,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 656,
+"y": 784,
+"w": 64,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 864,
+"y": 816,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 992,
+"y": 816,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 16,
+"y": 832,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 272,
+"y": 832,
+"w": 32,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 592,
+"y": 848,
+"w": 48,
+"h": 32,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 768,
+"y": 848,
+"w": 48,
+"h": 32,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 48,
+"y": 864,
+"w": 32,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 256,
+"y": 864,
+"w": 48,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 384,
+"y": 864,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 416,
+"y": 864,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 528,
+"y": 864,
+"w": 16,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 640,
+"y": 864,
+"w": 96,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 816,
+"y": 864,
+"w": 176,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 912,
+"w": 1008,
+"h": 16,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 584,
+"y": 86,
+"w": 112,
+"h": 61,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 600,
+"y": 139,
+"w": 17,
+"h": 46,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 663,
+"y": 139,
+"w": 17,
+"h": 46,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 312,
+"y": 449,
+"w": 275,
+"h": 54,
+"owner": 1,
+"shadow": 2
+},
+{
+"x": 547,
+"y": 511,
+"w": 13,
+"h": 8,
+"owner": 2,
+"shadow": 1
+},
+{
+"x": 134,
+"y": 442,
+"w": 157,
+"h": 54,
+"owner": 6,
+"shadow": 2
+},
+{
+"x": 686,
+"y": 443,
+"w": 157,
+"h": 54,
+"owner": 7,
+"shadow": 2
+},
+{
+"x": 20,
+"y": 452,
+"w": 81,
+"h": 54,
+"owner": 8,
+"shadow": 2
+},
+{
+"x": 893,
+"y": 450,
+"w": 86,
+"h": 54,
+"owner": 9,
+"shadow": 2
+},
+{
+"x": 228,
+"y": 505,
+"w": 13,
+"h": 6,
+"owner": 15,
+"shadow": 1
+},
+{
+"x": 857,
+"y": 814,
+"w": 15,
+"h": 12,
+"owner": 16,
+"shadow": 3
+},
+{
+"x": 271,
+"y": 521,
+"w": 10,
+"h": 6,
+"owner": 18,
+"shadow": 1
+},
+{
+"x": 678,
+"y": 521,
+"w": 10,
+"h": 6,
+"owner": 19,
+"shadow": 1
+},
+{
+"x": 532,
+"y": 665,
+"w": 10,
+"h": 6,
+"owner": 22,
+"shadow": 1
+},
+{
+"x": 719,
+"y": 613,
+"w": 10,
+"h": 6,
+"owner": 23,
+"shadow": 1
+},
+{
+"x": 603,
+"y": 694,
+"w": 15,
+"h": 12,
+"owner": 24,
+"shadow": 3
+},
+{
+"x": 676,
+"y": 694,
+"w": 15,
+"h": 12,
+"owner": 25,
+"shadow": 3
+},
+{
+"x": 773,
+"y": 694,
+"w": 15,
+"h": 12,
+"owner": 26,
+"shadow": 3
+},
+{
+"x": 804,
+"y": 694,
+"w": 15,
+"h": 12,
+"owner": 27,
+"shadow": 3
+},
+{
+"x": 798,
+"y": 618,
+"w": 15,
+"h": 12,
+"owner": 30,
+"shadow": 3
+},
+{
+"x": 394,
+"y": 626,
+"w": 13,
+"h": 12,
+"owner": 34,
+"shadow": 1
+},
+{
+"x": 554,
+"y": 629,
+"w": 13,
+"h": 12,
+"owner": 35,
+"shadow": 1
+},
+{
+"x": 293,
+"y": 497,
+"w": 15,
+"h": 12,
+"owner": 36,
+"shadow": 3
+},
+{
+"x": 857,
+"y": 450,
+"w": 15,
+"h": 12,
+"owner": 37,
+"shadow": 3
+},
+{
+"x": 581,
+"y": 723,
+"w": 15,
+"h": 12,
+"owner": 42,
+"shadow": 3
+},
+{
+"x": 648,
+"y": 723,
+"w": 15,
+"h": 12,
+"owner": 43,
+"shadow": 3
+},
+{
+"x": 715,
+"y": 723,
+"w": 15,
+"h": 12,
+"owner": 44,
+"shadow": 3
+},
+{
+"x": 801,
+"y": 723,
+"w": 15,
+"h": 12,
+"owner": 45,
+"shadow": 3
+},
+{
+"x": 569,
+"y": 418,
+"w": 15,
+"h": 12,
+"owner": 46,
+"shadow": 3
+},
+{
+"x": 697,
+"y": 418,
+"w": 15,
+"h": 12,
+"owner": 47,
+"shadow": 3
+},
+{
+"x": 569,
+"y": 386,
+"w": 15,
+"h": 12,
+"owner": 48,
+"shadow": 3
+},
+{
+"x": 697,
+"y": 386,
+"w": 15,
+"h": 12,
+"owner": 49,
+"shadow": 3
+},
+{
+"x": 569,
+"y": 354,
+"w": 15,
+"h": 12,
+"owner": 50,
+"shadow": 3
+},
+{
+"x": 697,
+"y": 354,
+"w": 15,
+"h": 12,
+"owner": 51,
+"shadow": 3
+},
+{
+"x": 569,
+"y": 322,
+"w": 15,
+"h": 12,
+"owner": 52,
+"shadow": 3
+},
+{
+"x": 697,
+"y": 322,
+"w": 15,
+"h": 12,
+"owner": 53,
+"shadow": 3
+},
+{
+"x": 537,
+"y": 290,
+"w": 15,
+"h": 12,
+"owner": 54,
+"shadow": 3
+},
+{
+"x": 729,
+"y": 290,
+"w": 15,
+"h": 12,
+"owner": 55,
+"shadow": 3
+},
+{
+"x": 729,
+"y": 162,
+"w": 15,
+"h": 12,
+"owner": 56,
+"shadow": 3
+},
+{
+"x": 729,
+"y": 130,
+"w": 15,
+"h": 12,
+"owner": 57,
+"shadow": 3
+},
+{
+"x": 729,
+"y": 98,
+"w": 15,
+"h": 12,
+"owner": 58,
+"shadow": 3
+},
+{
+"x": 537,
+"y": 66,
+"w": 15,
+"h": 12,
+"owner": 59,
+"shadow": 3
+},
+{
+"x": 729,
+"y": 66,
+"w": 15,
+"h": 12,
+"owner": 60,
+"shadow": 3
+},
+{
+"x": 537,
+"y": 34,
+"w": 15,
+"h": 12,
+"owner": 61,
+"shadow": 3
+},
+{
+"x": 729,
+"y": 34,
+"w": 15,
+"h": 12,
+"owner": 62,
+"shadow": 3
+},
+{
+"x": 3,
+"y": 338,
+"w": 15,
+"h": 12,
+"owner": 63,
+"shadow": 3
+},
+{
+"x": 8,
+"y": 286,
+"w": 15,
+"h": 12,
+"owner": 64,
+"shadow": 3
+},
+{
+"x": 13,
+"y": 146,
+"w": 15,
+"h": 12,
+"owner": 65,
+"shadow": 3
+},
+{
+"x": 3,
+"y": 102,
+"w": 15,
+"h": 12,
+"owner": 66,
+"shadow": 3
+},
+{
+"x": 8,
+"y": 82,
+"w": 15,
+"h": 12,
+"owner": 67,
+"shadow": 3
+},
+{
+"x": 13,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 68,
+"shadow": 3
+},
+{
+"x": 268,
+"y": 756,
+"w": 120,
+"h": 54,
+"owner": 69,
+"shadow": 2
+},
+{
+"x": 56,
+"y": 660,
+"w": 112,
+"h": 54,
+"owner": 70,
+"shadow": 2
+},
+{
+"x": 385,
+"y": 863,
+"w": 13,
+"h": 11,
+"owner": 77,
+"shadow": 1
+},
+{
+"x": 201,
+"y": 772,
+"w": 13,
+"h": 10,
+"owner": 78,
+"shadow": 1
+},
+{
+"x": 593,
+"y": 864,
+"w": 46,
+"h": 15,
+"owner": 82,
+"shadow": 1
+},
+{
+"x": 656,
+"y": 862,
+"w": 40,
+"h": 12,
+"owner": 83,
+"shadow": 1
+},
+{
+"x": 769,
+"y": 860,
+"w": 46,
+"h": 15,
+"owner": 86,
+"shadow": 1
+},
+{
+"x": 832,
+"y": 862,
+"w": 40,
+"h": 8,
+"owner": 87,
+"shadow": 1
+},
+{
+"x": 921,
+"y": 856,
+"w": 62,
+"h": 15,
+"owner": 90,
+"shadow": 1
+},
+{
+"x": 668,
+"y": 786,
+"w": 40,
+"h": 7,
+"owner": 92,
+"shadow": 1
+},
+{
+"x": 196,
+"y": 698,
+"w": 15,
+"h": 12,
+"owner": 93,
+"shadow": 3
+},
+{
+"x": 219,
+"y": 634,
+"w": 15,
+"h": 12,
+"owner": 94,
+"shadow": 3
+},
+{
+"x": 20,
+"y": 610,
+"w": 15,
+"h": 12,
+"owner": 95,
+"shadow": 3
+},
+{
+"x": 873,
+"y": 701,
+"w": 15,
+"h": 12,
+"owner": 96,
+"shadow": 3
+},
+{
+"x": 952,
+"y": 650,
+"w": 15,
+"h": 12,
+"owner": 97,
+"shadow": 3
+},
+{
+"x": 931,
+"y": 722,
+"w": 15,
+"h": 12,
+"owner": 98,
+"shadow": 3
+},
+{
+"x": 981,
+"y": 814,
+"w": 15,
+"h": 12,
+"owner": 99,
+"shadow": 3
+},
+{
+"x": 21,
+"y": 833,
+"w": 15,
+"h": 12,
+"owner": 100,
+"shadow": 3
+},
+{
+"x": 107,
+"y": 505,
+"w": 10,
+"h": 6,
+"owner": 101,
+"shadow": 1
+},
+{
+"x": 866,
+"y": 503,
+"w": 10,
+"h": 6,
+"owner": 102,
+"shadow": 1
+},
+{
+"x": 924,
+"y": 502,
+"w": 40,
+"h": 7,
+"owner": 103,
+"shadow": 1
+},
+{
+"x": 419,
+"y": 873,
+"w": 10,
+"h": 6,
+"owner": 104,
+"shadow": 1
+},
+{
+"x": 531,
+"y": 873,
+"w": 10,
+"h": 6,
+"owner": 105,
+"shadow": 1
+},
+{
+"x": 28,
+"y": 132,
+"w": 120,
+"h": 54,
+"owner": 111,
+"shadow": 2
+},
+{
+"x": 169,
+"y": 185,
+"w": 13,
+"h": 8,
+"owner": 113,
+"shadow": 1
+},
+{
+"x": 201,
+"y": 114,
+"w": 46,
+"h": 21,
+"owner": 114,
+"shadow": 1
+},
+{
+"x": 329,
+"y": 114,
+"w": 46,
+"h": 21,
+"owner": 115,
+"shadow": 1
+},
+{
+"x": 259,
+"y": 136,
+"w": 27,
+"h": 15,
+"owner": 116,
+"shadow": 1
+},
+{
+"x": 292,
+"y": 128,
+"w": 23,
+"h": 13,
+"owner": 117,
+"shadow": 1
+},
+{
+"x": 265,
+"y": 177,
+"w": 23,
+"h": 10,
+"owner": 118,
+"shadow": 1
+},
+{
+"x": 313,
+"y": 177,
+"w": 33,
+"h": 8,
+"owner": 119,
+"shadow": 1
+},
+{
+"x": 332,
+"y": 171,
+"w": 8,
+"h": 6,
+"owner": 120,
+"shadow": 1
+},
+{
+"x": 417,
+"y": 176,
+"w": 46,
+"h": 15,
+"owner": 121,
+"shadow": 1
+},
+{
+"x": 115,
+"y": 233,
+"w": 10,
+"h": 6,
+"owner": 144,
+"shadow": 1
+},
+{
+"x": 307,
+"y": 233,
+"w": 10,
+"h": 6,
+"owner": 145,
+"shadow": 1
+},
+{
+"x": 499,
+"y": 233,
+"w": 10,
+"h": 6,
+"owner": 146,
+"shadow": 1
+},
+{
+"x": 779,
+"y": 233,
+"w": 10,
+"h": 6,
+"owner": 147,
+"shadow": 1
+},
+{
+"x": 512,
+"y": 234,
+"w": 40,
+"h": 7,
+"owner": 148,
+"shadow": 1
+},
+{
+"x": 579,
+"y": 181,
+"w": 10,
+"h": 6,
+"owner": 149,
+"shadow": 1
+},
+{
+"x": 691,
+"y": 181,
+"w": 10,
+"h": 6,
+"owner": 150,
+"shadow": 1
+},
+{
+"x": 579,
+"y": 81,
+"w": 10,
+"h": 6,
+"owner": 151,
+"shadow": 1
+},
+{
+"x": 691,
+"y": 81,
+"w": 10,
+"h": 6,
+"owner": 152,
+"shadow": 1
+},
+{
+"x": 159,
+"y": 138,
+"w": 15,
+"h": 12,
+"owner": 159,
+"shadow": 3
+},
+{
+"x": 163,
+"y": 102,
+"w": 15,
+"h": 12,
+"owner": 160,
+"shadow": 3
+},
+{
+"x": 173,
+"y": 62,
+"w": 15,
+"h": 12,
+"owner": 161,
+"shadow": 3
+},
+{
+"x": 201,
+"y": 54,
+"w": 15,
+"h": 12,
+"owner": 162,
+"shadow": 3
+},
+{
+"x": 229,
+"y": 62,
+"w": 15,
+"h": 12,
+"owner": 163,
+"shadow": 3
+},
+{
+"x": 257,
+"y": 54,
+"w": 15,
+"h": 12,
+"owner": 164,
+"shadow": 3
+},
+{
+"x": 285,
+"y": 62,
+"w": 15,
+"h": 12,
+"owner": 165,
+"shadow": 3
+},
+{
+"x": 313,
+"y": 54,
+"w": 15,
+"h": 12,
+"owner": 166,
+"shadow": 3
+},
+{
+"x": 341,
+"y": 62,
+"w": 15,
+"h": 12,
+"owner": 167,
+"shadow": 3
+},
+{
+"x": 369,
+"y": 54,
+"w": 15,
+"h": 12,
+"owner": 168,
+"shadow": 3
+},
+{
+"x": 397,
+"y": 62,
+"w": 15,
+"h": 12,
+"owner": 169,
+"shadow": 3
+},
+{
+"x": 425,
+"y": 54,
+"w": 15,
+"h": 12,
+"owner": 170,
+"shadow": 3
+},
+{
+"x": 453,
+"y": 62,
+"w": 15,
+"h": 12,
+"owner": 171,
+"shadow": 3
+},
+{
+"x": 481,
+"y": 54,
+"w": 15,
+"h": 12,
+"owner": 172,
+"shadow": 3
+},
+{
+"x": 509,
+"y": 62,
+"w": 15,
+"h": 12,
+"owner": 173,
+"shadow": 3
+},
+{
+"x": 187,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 174,
+"shadow": 3
+},
+{
+"x": 215,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 175,
+"shadow": 3
+},
+{
+"x": 243,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 176,
+"shadow": 3
+},
+{
+"x": 271,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 177,
+"shadow": 3
+},
+{
+"x": 299,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 178,
+"shadow": 3
+},
+{
+"x": 327,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 179,
+"shadow": 3
+},
+{
+"x": 355,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 180,
+"shadow": 3
+},
+{
+"x": 383,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 181,
+"shadow": 3
+},
+{
+"x": 411,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 182,
+"shadow": 3
+},
+{
+"x": 439,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 183,
+"shadow": 3
+},
+{
+"x": 467,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 184,
+"shadow": 3
+},
+{
+"x": 495,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 185,
+"shadow": 3
+},
+{
+"x": 523,
+"y": 38,
+"w": 15,
+"h": 12,
+"owner": 186,
+"shadow": 3
+}
+],
+"wood": [],
+"anchors": [
+{
+"name": "Marco",
+"x": 202,
+"y": 526
+},
+{
+"name": "MeridianDoor",
+"x": 497,
+"y": 516
+},
+{
+"name": "MeridianArrival",
+"x": 497,
+"y": 536
+},
+{
+"name": "SunSign",
+"x": 479,
+"y": 439
+},
+{
+"name": "Vera",
+"x": 462,
+"y": 526
+},
+{
+"name": "OldRoadWest",
+"x": 19,
+"y": 552
+},
+{
+"name": "FromCanal",
+"x": 54,
+"y": 552
+},
+{
+"name": "Elia",
+"x": 346,
+"y": 840
+},
+{
+"name": "Bloom",
+"x": 136,
+"y": 816
+},
+{
+"name": "Gate",
+"x": 640,
+"y": 184
+},
+{
+"name": "FromHill",
+"x": 640,
+"y": 218
+}
+]
+}

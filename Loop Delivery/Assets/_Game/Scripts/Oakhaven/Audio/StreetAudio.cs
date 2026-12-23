@@ -25,7 +25,8 @@ namespace Oakhaven
         bool cut, predicting, tick, cycling, skating;
         double nextTick, quietUntil;
         Vector2 previous;
-        float stride, lastMotion, roomLevel;
+        const float ReferenceWalkingSpeed = 3.5f;
+        float stepElapsed, lastMotion, roomLevel;
         int stoneIndex, woodIndex;
         string pinned;
 
@@ -98,7 +99,7 @@ namespace Oakhaven
             cycling = town.player.Cycling;
             skating = town.player.Skating;
             lastMotion = -1;
-            stride = 0;
+            stepElapsed = 0;
             nextTick = AudioSettings.dspTime + .45;
             music.PlayOrKeep(District.music, District.musicGain, mix.crossfade);
             if (!cut && story.Run.Part != DayPart.Closing && zone.interior) Play(Sound.Chime,.48f);
@@ -162,7 +163,7 @@ namespace Oakhaven
             {
                 Play(bike ? Sound.BicycleBell : board ? Sound.BoardDrop : Sound.StepOff,mix.movement);
                 lastMotion = -1;
-                stride = 0;
+                stepElapsed = 0;
             }
             cycling = bike;
             skating = board;
@@ -172,9 +173,11 @@ namespace Oakhaven
             bool rolling = free && (board || bike) && Time.unscaledTime - lastMotion < .075f;
             Loop(wheels, bike ? Sound.Bicycle : Sound.Wheels, rolling ? mix.movement : 0);
             if (!free || board || bike || !moved) return;
-            stride += distance;
-            if (stride < mix.tilesPerStep) return;
-            stride %= mix.tilesPerStep;
+            // Preserve the soundtrack's cadence at the reference walking speed.
+            float stepInterval = mix.tilesPerStep / ReferenceWalkingSpeed;
+            stepElapsed += Time.deltaTime;
+            if (stepElapsed < stepInterval) return;
+            stepElapsed %= stepInterval;
             bool wood = town.Zone.IsWood(here);
             int i = wood ? woodIndex++ : stoneIndex++;
             Play(wood ? Sound.Wood : Sound.Stone, mix.movement, (i & 1) == 0 ? -.07f : .07f, i);

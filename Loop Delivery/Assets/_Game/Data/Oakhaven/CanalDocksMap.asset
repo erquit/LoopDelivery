@@ -14,48 +14,48 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
   worldBounds:
     serializedVersion: 2
-    x: -35
-    y: -28
-    width: 70
-    height: 56
+    x: -32
+    y: -30.5
+    width: 64
+    height: 61
   paths: []
   art: {fileID: 21300000, guid: a359c6fc6606f8c4babf1d731bf92771, type: 3}
   stops:
   - id: GinoDoor
     label: Gino's Canal House
     leadsTo: GinoHouseInterior
-    position: {x: -24.75, y: 10.1875}
+    position: {x: -26.5, y: 2}
     hidden: 0
   - id: Fisherman
     label: Fisherman
     leadsTo: 
-    position: {x: -4.9375, y: -17.5625}
+    position: {x: -15.875, y: -23.125}
     hidden: 0
   - id: Simo
     label: "Simo \xB7 Freight yard"
     leadsTo: 
-    position: {x: 16.3125, y: 5.0625}
+    position: {x: 6.6875, y: -0.3125}
     hidden: 0
   - id: Clipboard
     label: Dispatch records
     leadsTo: 
-    position: {x: 13.8125, y: 5.5625}
+    position: {x: 4.625, y: -0.5}
     hidden: 0
   - id: Bridge
     label: Drawbridge
     leadsTo: 
-    position: {x: 0, y: 0}
+    position: {x: -9, y: -5.5}
     hidden: 0
   - id: SquareRoad
     label: Fountain Square
     leadsTo: Main
-    position: {x: -27, y: -26.875}
+    position: {x: -25.5, y: -29.375}
     hidden: 0
   - id: OldRoad
     label: Old Town
     leadsTo: OldTown
-    position: {x: 33.8125, y: 0}
+    position: {x: 30.8125, y: -5.5}
     hidden: 0
   hasBridge: 1
-  bridgeWest: {x: -8.6875, y: 0}
-  bridgeEast: {x: 8.6875, y: 0}
+  bridgeWest: {x: -17.6875, y: -5.5}
+  bridgeEast: {x: -0.3125, y: -5.5}

@@ -14,27 +14,27 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
   worldBounds:
     serializedVersion: 2
-    x: -34
-    y: -28
-    width: 68
-    height: 56
+    x: -26
+    y: -17.5
+    width: 52
+    height: 35
   paths: []
   art: {fileID: 21300000, guid: fa13bc2d0ea98244388cebd712a2cd92, type: 3}
   stops:
   - id: TowerDoor
     label: Clock workshop
     leadsTo: ClockTowerWorkshop
-    position: {x: 0, y: 7}
+    position: {x: 2, y: -8.875}
     hidden: 0
   - id: Arthur
     label: "Arthur \xB7 Clockmaker"
     leadsTo: 
-    position: {x: 1.25, y: 6.125}
+    position: {x: 4, y: -9.1875}
     hidden: 0
   - id: HillRoad
     label: Old Town
     leadsTo: OldTown
-    position: {x: 0, y: -26.875}
+    position: {x: 2, y: -16.625}
     hidden: 0
   hasBridge: 0
   bridgeWest: {x: 0, y: 0}

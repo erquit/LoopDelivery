@@ -9,9 +9,18 @@ namespace Oakhaven
         readonly SpriteRenderer[] glints = new SpriteRenderer[58];
         bool closed, receivedTime;
         float lift, targetY, boatY;
+        // River position and length, taken from the bridge and the district bounds.
+        readonly float centre, south, north, entry, exit;
 
         public CanalLift(Transform root, SpriteRenderer deck, Sprite barge, Sprite pixel)
         {
+            Vector3 bridge = root.InverseTransformPoint(deck.bounds.center);
+            Rect area = root.GetComponent<TownZone>().bounds;
+            centre = Mathf.Round(bridge.x);
+            south = area.yMin;
+            north = area.yMax;
+            entry = south - bridge.y - 5;
+            exit = north - bridge.y + 5;
             west = Leaf(deck, false);
             east = Leaf(deck, true);
             deck.enabled = false;
@@ -48,7 +57,7 @@ namespace Oakhaven
         {
             closed = bridgeClosed;
             // Keep the passage in sync even after an indoor visit or time skip.
-            targetY = Mathf.Lerp(-33, 33, Mathf.InverseLerp(up, down, gameMinutes));
+            targetY = Mathf.Lerp(entry, exit, Mathf.InverseLerp(up, down, gameMinutes));
             if (!receivedTime || Mathf.Abs(targetY - boatY) > 5) boatY = targetY;
             if (!receivedTime) lift = closed ? 1 : 0;
             receivedTime = true;
@@ -75,10 +84,9 @@ namespace Oakhaven
             {
                 float phase = Mathf.Repeat(time * .35f + .618f * i, 1);
                 float light = Mathf.Sin(phase * Mathf.PI);
-                float x = Mathf.Repeat(i * 5.79f, 12) - 6 + phase * .51f;
-                float y = Mathf.Repeat(i * 13.23f, 56) - 28;
+                float x = centre + Mathf.Repeat(i * 5.79f, 11) - 5.5f + phase * .51f;
+                float y = south + Mathf.Repeat(i * 13.23f, north - south);
                 var line = glints[i];
-                line.enabled = !(y < -15 && y > -20 && x < -4);
                 line.transform.localPosition = StreetLife.Grid(x, y);
                 line.transform.localScale = new Vector3(1 + Mathf.Round(light * (4 + i % 8)), 1, 1);
                 line.color = new Color(.8f, .98f, 1, .52f * light);
@@ -88,7 +96,7 @@ namespace Oakhaven
         public float BuoyDrift(Vector3 home)
         {
             if (!boat || !closed) return 0;
-            Vector3 offset = home - boat.transform.localPosition;
+            Vector3 offset = home - boat.transform.position;
             float wake = Mathf.InverseLerp(6, 2, Mathf.Abs(offset.y));
             return Mathf.Sign(offset.x) * wake * Mathf.Max(0, 2 - Mathf.Abs(offset.x));
         }

@@ -14,42 +14,42 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MinimapDataSO
   worldBounds:
     serializedVersion: 2
-    x: -35
-    y: -28
-    width: 70
-    height: 56
+    x: -32
+    y: -29
+    width: 64
+    height: 58
   paths: []
   art: {fileID: 21300000, guid: 643e8333eac54314aa8b6c691eb7e1d9, type: 3}
   stops:
   - id: MeridianDoor
     label: Meridian House
     leadsTo: MeridianAtelierInterior
-    position: {x: 6.875, y: 3.6875}
+    position: {x: -0.9375, y: -3.25}
     hidden: 0
   - id: Vera
     label: "Vera \xB7 Atelier"
     leadsTo: 
-    position: {x: 4.6875, y: 3.25}
+    position: {x: -3.125, y: -3.875}
     hidden: 0
   - id: Marco
     label: "Marco \xB7 Studio"
     leadsTo: 
-    position: {x: -15.1875, y: 4.6875}
+    position: {x: -19.375, y: -3.875}
     hidden: 0
   - id: Elia
     label: "Elia \xB7 Garden"
     leadsTo: 
-    position: {x: -15.25, y: -5.25}
+    position: {x: -10.375, y: -23.5}
     hidden: 0
   - id: Gate
     label: Hill gate
     leadsTo: ClockTowerHill
-    position: {x: 21, y: 7.5}
+    position: {x: 8, y: 17.5}
     hidden: 0
   - id: OldRoadWest
     label: Canal Docks
     leadsTo: CanalDocks
-    position: {x: -33.75, y: 0}
+    position: {x: -30.8125, y: -5.5}
     hidden: 0
   hasBridge: 0
   bridgeWest: {x: 0, y: 0}

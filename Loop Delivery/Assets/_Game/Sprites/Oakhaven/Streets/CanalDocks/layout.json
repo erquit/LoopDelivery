@@ -1,1 +1,3336 @@
-{"width":70,"height":56,"layers":[{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":0,"order":0,"sortY":32,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":0,"order":0,"sortY":32,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":48,"order":0,"sortY":80,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":48,"order":0,"sortY":80,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":96,"order":0,"sortY":128,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":96,"order":0,"sortY":128,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":144,"order":0,"sortY":176,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":144,"order":0,"sortY":176,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":192,"order":0,"sortY":224,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":192,"order":0,"sortY":224,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":240,"order":0,"sortY":272,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":240,"order":0,"sortY":272,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":288,"order":0,"sortY":320,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":288,"order":0,"sortY":320,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":336,"order":0,"sortY":368,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":336,"order":0,"sortY":368,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":528,"order":0,"sortY":560,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":528,"order":0,"sortY":560,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":576,"order":0,"sortY":608,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":576,"order":0,"sortY":608,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":624,"order":0,"sortY":656,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":624,"order":0,"sortY":656,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":768,"order":0,"sortY":800,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":768,"order":0,"sortY":800,"hidden":false},{"name":"Pier Pole 1","file":"Pieces/11-Pier_Pole_1.png","group":"Canal","x":436,"y":816,"order":0,"sortY":848,"hidden":false},{"name":"Pier Pole 2","file":"Pieces/11-Pier_Pole_2.png","group":"Canal","x":668,"y":844,"order":0,"sortY":876,"hidden":false},{"name":"Moored tender","file":"Pieces/10-Boat_2_Left_2.png","group":"Canal","x":462,"y":88,"order":-2,"sortY":136,"hidden":false},{"name":"Freighter tender","file":"Pieces/10-Boat_1_Right_2.png","group":"Canal","x":458,"y":312,"order":-2,"sortY":344,"hidden":false},{"name":"Fishing boat","file":"Pieces/10-Boat_3_Left_1.png","group":"Canal","x":550,"y":570,"order":-2,"sortY":634,"hidden":false},{"name":"Skiff","file":"Pieces/10-Boat_1_Right_1.png","group":"Canal","x":509,"y":816,"order":-2,"sortY":848,"hidden":false},{"name":"Red buoy","file":"Pieces/11-Buoy_3.png","group":"Canal","x":504,"y":22,"order":-1,"sortY":38,"hidden":false},{"name":"Red buoy","file":"Pieces/11-Buoy_3.png","group":"Canal","x":600,"y":179,"order":-1,"sortY":195,"hidden":false},{"name":"Red buoy","file":"Pieces/11-Buoy_3.png","group":"Canal","x":504,"y":336,"order":-1,"sortY":352,"hidden":false},{"name":"Red buoy","file":"Pieces/11-Buoy_3.png","group":"Canal","x":600,"y":493,"order":-1,"sortY":509,"hidden":false},{"name":"Red buoy","file":"Pieces/11-Buoy_3.png","group":"Canal","x":504,"y":650,"order":-1,"sortY":666,"hidden":false},{"name":"Red buoy","file":"Pieces/11-Buoy_3.png","group":"Canal","x":600,"y":806,"order":-1,"sortY":822,"hidden":false},{"name":"Deck","file":"Pieces/Deck.png","group":"Canal","x":432,"y":398,"order":-1,"sortY":497,"hidden":false},{"name":"Stop Barrier Up Front","file":"Pieces/3-Stop_Barrier_Up_Front.png","group":"Canal","x":409,"y":342,"order":0,"sortY":422,"hidden":false},{"name":"Stop Barrier Up Front","file":"Pieces/3-Stop_Barrier_Up_Front.png","group":"Canal","x":679,"y":342,"order":0,"sortY":422,"hidden":false},{"name":"Stop Barrier Up Back","file":"Pieces/3-Stop_Barrier_Up_Back.png","group":"Canal","x":409,"y":420,"order":0,"sortY":500,"hidden":false},{"name":"Stop Barrier Up Back","file":"Pieces/3-Stop_Barrier_Up_Back.png","group":"Canal","x":679,"y":420,"order":0,"sortY":500,"hidden":false},{"name":"Life Buoy 1","file":"Pieces/11-Life_Buoy_1.png","group":"Canal","x":396,"y":482,"order":0,"sortY":508,"hidden":false},{"name":"Life Buoy 1","file":"Pieces/11-Life_Buoy_1.png","group":"Canal","x":708,"y":482,"order":0,"sortY":508,"hidden":false},{"name":"Traffic Barrier 1","file":"Pieces/3-Traffic_Barrier_1.png","group":"Canal","x":383,"y":373,"order":0,"sortY":389,"hidden":false},{"name":"Traffic Barrier 1","file":"Pieces/3-Traffic_Barrier_1.png","group":"Canal","x":705,"y":373,"order":0,"sortY":389,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Canal","x":365,"y":445,"order":0,"sortY":509,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Canal","x":739,"y":445,"order":0,"sortY":509,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":-16,"y":-11,"order":0,"sortY":49,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":0,"y":-5,"order":0,"sortY":55,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":60,"y":7,"order":0,"sortY":67,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":61,"y":-14,"order":0,"sortY":46,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Retired postman\u0027s quay","x":114,"y":-13,"order":0,"sortY":47,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":116,"y":-31,"order":0,"sortY":45,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":153,"y":-16,"order":0,"sortY":44,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":218,"y":-7,"order":0,"sortY":53,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":224,"y":-11,"order":0,"sortY":49,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Retired postman\u0027s quay","x":282,"y":-13,"order":0,"sortY":47,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":325,"y":-7,"order":0,"sortY":53,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":362,"y":-15,"order":0,"sortY":45,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":84,"y":33,"order":0,"sortY":93,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":46,"y":83,"order":0,"sortY":159,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":69,"y":83,"order":0,"sortY":143,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":18,"y":97,"order":0,"sortY":157,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Retired postman\u0027s quay","x":33,"y":200,"order":0,"sortY":260,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":44,"y":109,"order":0,"sortY":185,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":4,"y":195,"order":0,"sortY":255,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Retired postman\u0027s quay","x":33,"y":82,"order":0,"sortY":142,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":60,"y":181,"order":0,"sortY":241,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":4,"y":158,"order":0,"sortY":234,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":57,"y":35,"order":0,"sortY":111,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":-2,"y":32,"order":0,"sortY":108,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Retired postman\u0027s quay","x":310,"y":49,"order":0,"sortY":109,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":326,"y":104,"order":0,"sortY":164,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Retired postman\u0027s quay","x":302,"y":151,"order":0,"sortY":211,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Retired postman\u0027s quay","x":302,"y":111,"order":0,"sortY":171,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":300,"y":95,"order":0,"sortY":155,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":304,"y":150,"order":0,"sortY":210,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":365,"y":79,"order":0,"sortY":139,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":30,"y":544,"order":0,"sortY":604,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":35,"y":600,"order":0,"sortY":660,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":-11,"y":572,"order":0,"sortY":632,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":-1,"y":520,"order":0,"sortY":580,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":-5,"y":585,"order":0,"sortY":661,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":-8,"y":689,"order":0,"sortY":749,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":-17,"y":528,"order":0,"sortY":588,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Retired postman\u0027s quay","x":-10,"y":598,"order":0,"sortY":658,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":-7,"y":816,"order":0,"sortY":876,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":-20,"y":723,"order":0,"sortY":783,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Retired postman\u0027s quay","x":280,"y":533,"order":0,"sortY":593,"hidden":false},{"name":"Tree 6","file":"Pieces/3-Tree_6.png","group":"Retired postman\u0027s quay","x":286,"y":554,"order":0,"sortY":614,"hidden":false},{"name":"Tree 11","file":"Pieces/3-Tree_11.png","group":"Retired postman\u0027s quay","x":247,"y":547,"order":0,"sortY":607,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Retired postman\u0027s quay","x":309,"y":502,"order":0,"sortY":562,"hidden":false},{"name":"Tree 12","file":"Pieces/3-Tree_12.png","group":"Retired postman\u0027s quay","x":280,"y":516,"order":0,"sortY":576,"hidden":false},{"name":"Tree 11","file":"Pieces/3-Tree_11.png","group":"Retired postman\u0027s quay","x":244,"y":556,"order":0,"sortY":616,"hidden":false},{"name":"Tree 12","file":"Pieces/3-Tree_12.png","group":"Retired postman\u0027s quay","x":303,"y":561,"order":0,"sortY":621,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Retired postman\u0027s quay","x":192,"y":796,"order":0,"sortY":856,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Retired postman\u0027s quay","x":221,"y":795,"order":0,"sortY":855,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":229,"y":779,"order":0,"sortY":855,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Retired postman\u0027s quay","x":269,"y":791,"order":0,"sortY":851,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Retired postman\u0027s quay","x":296,"y":770,"order":0,"sortY":846,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Retired postman\u0027s quay","x":348,"y":786,"order":0,"sortY":846,"hidden":false},{"name":"Canal house","file":"Pieces/7-Villa_1.png","group":"Retired postman\u0027s quay","x":128,"y":74,"order":0,"sortY":282,"hidden":false},{"name":"Red Flower Bench","file":"Pieces/17-Red_Flower_Bench.png","group":"Retired postman\u0027s quay","x":112,"y":239,"order":0,"sortY":287,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Retired postman\u0027s quay","x":260,"y":255,"order":0,"sortY":287,"hidden":false},{"name":"Bush Potted 3","file":"Pieces/17-Bush_Potted_3.png","group":"Retired postman\u0027s quay","x":299,"y":255,"order":0,"sortY":287,"hidden":false},{"name":"Red Mailbox 1 Front","file":"Pieces/22-Red_Mailbox_1_Front.png","group":"Retired postman\u0027s quay","x":246,"y":262,"order":0,"sortY":294,"hidden":false},{"name":"Hanging Clothes 7","file":"Pieces/3-Hanging_Clothes_7.png","group":"Retired postman\u0027s quay","x":293,"y":203,"order":0,"sortY":251,"hidden":false},{"name":"Hanging Clothes 3","file":"Pieces/3-Hanging_Clothes_3.png","group":"Retired postman\u0027s quay","x":348,"y":220,"order":0,"sortY":268,"hidden":false},{"name":"Benched Table 2","file":"Pieces/11-Benched_Table_2.png","group":"Retired postman\u0027s quay","x":88,"y":297,"order":0,"sortY":329,"hidden":false},{"name":"Public Phone 1","file":"Pieces/10-Public_Phone_1.png","group":"Retired postman\u0027s quay","x":46,"y":319,"order":0,"sortY":367,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Retired postman\u0027s quay","x":174,"y":336,"order":0,"sortY":368,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Retired postman\u0027s quay","x":174,"y":361,"order":0,"sortY":377,"hidden":false},{"name":"Bench 2","file":"Pieces/3-Bench_2.png","group":"Retired postman\u0027s quay","x":337,"y":598,"order":0,"sortY":630,"hidden":false},{"name":"Flower Bush 5","file":"Pieces/3-Flower_Bush_5.png","group":"Retired postman\u0027s quay","x":337,"y":623,"order":0,"sortY":639,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_1.png","group":"Retired postman\u0027s quay","x":246,"y":335,"order":0,"sortY":351,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_2.png","group":"Retired postman\u0027s quay","x":266,"y":342,"order":0,"sortY":358,"hidden":false},{"name":"Potted Plant 1","file":"Pieces/7-Potted_Plant_1.png","group":"Retired postman\u0027s quay","x":130,"y":334,"order":0,"sortY":366,"hidden":false},{"name":"Red Flower Bench","file":"Pieces/17-Red_Flower_Bench.png","group":"Retired postman\u0027s quay","x":225,"y":318,"order":0,"sortY":366,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":78,"y":320,"order":0,"sortY":384,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":256,"y":320,"order":0,"sortY":384,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":354,"y":320,"order":0,"sortY":384,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":68,"y":464,"order":0,"sortY":528,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":198,"y":464,"order":0,"sortY":528,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":280,"y":464,"order":0,"sortY":528,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":70,"y":704,"order":0,"sortY":768,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":188,"y":704,"order":0,"sortY":768,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Retired postman\u0027s quay","x":396,"y":704,"order":0,"sortY":768,"hidden":false},{"name":"Sign 5","file":"Pieces/11-Sign_5.png","group":"Retired postman\u0027s quay","x":158,"y":823,"order":0,"sortY":855,"hidden":false},{"name":"Info Sign 3","file":"Pieces/3-Info_Sign_3.png","group":"Retired postman\u0027s quay","x":379,"y":390,"order":0,"sortY":422,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":224,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":256,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":288,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":320,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":352,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":384,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":416,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":448,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"South pier","x":480,"y":740,"order":0,"sortY":767,"hidden":false},{"name":"Pier Crates 4","file":"Pieces/11-Pier_Crates_4.png","group":"South pier","x":231,"y":711,"order":0,"sortY":743,"hidden":false},{"name":"Pier Crates 2","file":"Pieces/11-Pier_Crates_2.png","group":"South pier","x":261,"y":730,"order":0,"sortY":746,"hidden":false},{"name":"Pier Crates 5","file":"Pieces/11-Pier_Crates_5.png","group":"South pier","x":291,"y":691,"order":0,"sortY":723,"hidden":false},{"name":"Pier Crates 1","file":"Pieces/11-Pier_Crates_1.png","group":"South pier","x":321,"y":710,"order":0,"sortY":726,"hidden":false},{"name":"Fish Crate 4","file":"Pieces/11-Fish_Crate_4.png","group":"South pier","x":372,"y":725,"order":0,"sortY":757,"hidden":false},{"name":"Life Buoy 1","file":"Pieces/11-Life_Buoy_1.png","group":"South pier","x":432,"y":735,"order":0,"sortY":761,"hidden":false},{"name":"Rope 1","file":"Pieces/11-Rope_1.png","group":"South pier","x":400,"y":690,"order":0,"sortY":706,"hidden":false},{"name":"Fishing Spot 1","file":"Pieces/11-Fishing_Spot_1.png","group":"South pier","x":335,"y":656,"order":0,"sortY":720,"hidden":false},{"name":"Sign 5","file":"Pieces/11-Sign_5.png","group":"South pier","x":207,"y":661,"order":0,"sortY":693,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_1.png","group":"South pier","x":200,"y":773,"order":0,"sortY":789,"hidden":false},{"name":"Pigeon","file":"Pieces/3-Pigeon_2.png","group":"South pier","x":220,"y":781,"order":0,"sortY":797,"hidden":false},{"name":"Tree 1","file":"Pieces/7-Tree_1.png","group":"Simo\u0027s freight yard","x":648,"y":1,"order":0,"sortY":61,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Simo\u0027s freight yard","x":659,"y":-13,"order":0,"sortY":47,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Simo\u0027s freight yard","x":699,"y":6,"order":0,"sortY":66,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Simo\u0027s freight yard","x":740,"y":-4,"order":0,"sortY":56,"hidden":false},{"name":"Tree 52","file":"Pieces/11-Tree_52.png","group":"Simo\u0027s freight yard","x":775,"y":-13,"order":0,"sortY":47,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Simo\u0027s freight yard","x":821,"y":5,"order":0,"sortY":65,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Simo\u0027s freight yard","x":863,"y":-14,"order":0,"sortY":46,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Simo\u0027s freight yard","x":880,"y":7,"order":0,"sortY":67,"hidden":false},{"name":"Tree 5","file":"Pieces/3-Tree_5.png","group":"Simo\u0027s freight yard","x":944,"y":-1,"order":0,"sortY":59,"hidden":false},{"name":"Tree 4","file":"Pieces/7-Tree_4.png","group":"Simo\u0027s freight yard","x":952,"y":-21,"order":0,"sortY":55,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Simo\u0027s freight yard","x":1015,"y":-11,"order":0,"sortY":49,"hidden":false},{"name":"Tree 7","file":"Pieces/3-Tree_7.png","group":"Simo\u0027s freight yard","x":1045,"y":4,"order":0,"sortY":64,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Simo\u0027s freight yard","x":1051,"y":-10,"order":0,"sortY":50,"hidden":false},{"name":"Tree 3","file":"Pieces/7-Tree_3.png","group":"Simo\u0027s freight yard","x":1093,"y":3,"order":0,"sortY":63,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Simo\u0027s freight yard","x":1067,"y":787,"order":0,"sortY":847,"hidden":false},{"name":"Tree 11","file":"Pieces/3-Tree_11.png","group":"Simo\u0027s freight yard","x":1032,"y":753,"order":0,"sortY":813,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Simo\u0027s freight yard","x":1050,"y":746,"order":0,"sortY":806,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Simo\u0027s freight yard","x":1001,"y":783,"order":0,"sortY":843,"hidden":false},{"name":"Tree 6","file":"Pieces/3-Tree_6.png","group":"Simo\u0027s freight yard","x":1009,"y":807,"order":0,"sortY":867,"hidden":false},{"name":"Tree 14","file":"Pieces/3-Tree_14.png","group":"Simo\u0027s freight yard","x":1019,"y":776,"order":0,"sortY":836,"hidden":false},{"name":"Freight crane","file":"Pieces/Crane.png","group":"Simo\u0027s freight yard","x":593,"y":129,"order":0,"sortY":280,"hidden":false},{"name":"Hoist","file":"Pieces/Hoist.png","group":"Simo\u0027s freight yard","x":611,"y":173,"order":0,"sortY":283,"hidden":false},{"name":"Danger Sign 15","file":"Pieces/3-Danger_Sign_15.png","group":"Simo\u0027s freight yard","x":693,"y":286,"order":0,"sortY":312,"hidden":false},{"name":"Cargo office","file":"Pieces/8-Building_Skeleton_2.png","group":"Simo\u0027s freight yard","x":771,"y":64,"order":0,"sortY":224,"hidden":false},{"name":"Shipping depot","file":"Pieces/3-Junk_Shack_1.png","group":"Simo\u0027s freight yard","x":935,"y":99,"order":0,"sortY":195,"hidden":false},{"name":"Shutter Dish Roof Prop","file":"Pieces/16-Shutter_Dish_Roof_Prop.png","group":"Simo\u0027s freight yard","x":978,"y":64,"order":0,"sortY":196,"hidden":false},{"name":"Fish Crate 3","file":"Pieces/11-Fish_Crate_3.png","group":"Simo\u0027s freight yard","x":720,"y":333,"order":0,"sortY":365,"hidden":false},{"name":"Pier Crates 2","file":"Pieces/11-Pier_Crates_2.png","group":"Simo\u0027s freight yard","x":750,"y":352,"order":0,"sortY":368,"hidden":false},{"name":"Fish Crate 3","file":"Pieces/11-Fish_Crate_3.png","group":"Simo\u0027s freight yard","x":882,"y":208,"order":0,"sortY":240,"hidden":false},{"name":"Pier Crates 2","file":"Pieces/11-Pier_Crates_2.png","group":"Simo\u0027s freight yard","x":912,"y":227,"order":0,"sortY":243,"hidden":false},{"name":"Pier Crates 5","file":"Pieces/11-Pier_Crates_5.png","group":"Simo\u0027s freight yard","x":1016,"y":331,"order":0,"sortY":363,"hidden":false},{"name":"Pier Crates 2","file":"Pieces/11-Pier_Crates_2.png","group":"Simo\u0027s freight yard","x":1046,"y":350,"order":0,"sortY":366,"hidden":false},{"name":"Container 2","file":"Pieces/3-Container_2.png","group":"Simo\u0027s freight yard","x":716,"y":542,"order":0,"sortY":590,"hidden":false},{"name":"Container 3","file":"Pieces/3-Container_3.png","group":"Simo\u0027s freight yard","x":716,"y":621,"order":0,"sortY":669,"hidden":false},{"name":"Fish Crate 3","file":"Pieces/11-Fish_Crate_3.png","group":"Simo\u0027s freight yard","x":732,"y":677,"order":0,"sortY":709,"hidden":false},{"name":"Pier Crates 1","file":"Pieces/11-Pier_Crates_1.png","group":"Simo\u0027s freight yard","x":762,"y":696,"order":0,"sortY":712,"hidden":false},{"name":"Container 3","file":"Pieces/3-Container_3.png","group":"Simo\u0027s freight yard","x":791,"y":558,"order":0,"sortY":606,"hidden":false},{"name":"Container 4","file":"Pieces/3-Container_4.png","group":"Simo\u0027s freight yard","x":791,"y":621,"order":0,"sortY":669,"hidden":false},{"name":"Container 4","file":"Pieces/3-Container_4.png","group":"Simo\u0027s freight yard","x":866,"y":542,"order":0,"sortY":590,"hidden":false},{"name":"Container 2","file":"Pieces/3-Container_2.png","group":"Simo\u0027s freight yard","x":866,"y":621,"order":0,"sortY":669,"hidden":false},{"name":"Pier Crates 4","file":"Pieces/11-Pier_Crates_4.png","group":"Simo\u0027s freight yard","x":882,"y":677,"order":0,"sortY":709,"hidden":false},{"name":"Pier Crates 1","file":"Pieces/11-Pier_Crates_1.png","group":"Simo\u0027s freight yard","x":912,"y":696,"order":0,"sortY":712,"hidden":false},{"name":"Container 2","file":"Pieces/3-Container_2.png","group":"Simo\u0027s freight yard","x":941,"y":558,"order":0,"sortY":606,"hidden":false},{"name":"Container 3","file":"Pieces/3-Container_3.png","group":"Simo\u0027s freight yard","x":941,"y":621,"order":0,"sortY":669,"hidden":false},{"name":"Container 3","file":"Pieces/3-Container_3.png","group":"Simo\u0027s freight yard","x":1016,"y":542,"order":0,"sortY":590,"hidden":false},{"name":"Container 4","file":"Pieces/3-Container_4.png","group":"Simo\u0027s freight yard","x":1016,"y":621,"order":0,"sortY":669,"hidden":false},{"name":"Pier Barrel 3","file":"Pieces/11-Pier_Barrel_3.png","group":"Simo\u0027s freight yard","x":1032,"y":685,"order":0,"sortY":709,"hidden":false},{"name":"Pier Crates 2","file":"Pieces/11-Pier_Crates_2.png","group":"Simo\u0027s freight yard","x":1061,"y":696,"order":0,"sortY":712,"hidden":false},{"name":"Container 4","file":"Pieces/3-Container_4.png","group":"Simo\u0027s freight yard","x":1031,"y":215,"order":0,"sortY":263,"hidden":false},{"name":"Scissor Lifter 1","file":"Pieces/8-Scissor_Lifter_1.png","group":"Simo\u0027s freight yard","x":936,"y":671,"order":0,"sortY":735,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":672,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":704,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":736,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":768,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":800,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":832,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":864,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":896,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Bollard","file":"Pieces/11-Pier_Pole_2.png","group":"Simo\u0027s freight yard","x":928,"y":820,"order":0,"sortY":847,"hidden":false},{"name":"Fish Crate 3","file":"Pieces/11-Fish_Crate_3.png","group":"Simo\u0027s freight yard","x":693,"y":768,"order":0,"sortY":800,"hidden":false},{"name":"Pier Crates 2","file":"Pieces/11-Pier_Crates_2.png","group":"Simo\u0027s freight yard","x":723,"y":787,"order":0,"sortY":803,"hidden":false},{"name":"Pier Crates 5","file":"Pieces/11-Pier_Crates_5.png","group":"Simo\u0027s freight yard","x":823,"y":807,"order":0,"sortY":839,"hidden":false},{"name":"Rope 1","file":"Pieces/11-Rope_1.png","group":"Simo\u0027s freight yard","x":853,"y":825,"order":0,"sortY":841,"hidden":false},{"name":"Pier Crates 4","file":"Pieces/11-Pier_Crates_4.png","group":"Simo\u0027s freight yard","x":892,"y":760,"order":0,"sortY":792,"hidden":false},{"name":"Rope 1","file":"Pieces/11-Rope_1.png","group":"Simo\u0027s freight yard","x":922,"y":778,"order":0,"sortY":794,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Simo\u0027s freight yard","x":794,"y":332,"order":0,"sortY":396,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Simo\u0027s freight yard","x":994,"y":332,"order":0,"sortY":396,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Simo\u0027s freight yard","x":820,"y":448,"order":0,"sortY":512,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Simo\u0027s freight yard","x":956,"y":448,"order":0,"sortY":512,"hidden":false},{"name":"Street Lamp 5","file":"Pieces/3-Street_Lamp_5.png","group":"Simo\u0027s freight yard","x":1038,"y":448,"order":0,"sortY":512,"hidden":false},{"name":"Sign 5","file":"Pieces/11-Sign_5.png","group":"Simo\u0027s freight yard","x":1078,"y":359,"order":0,"sortY":391,"hidden":false}],"solids":[{"x":0,"y":0,"w":1120,"h":7,"owner":0,"shadow":0},{"x":0,"y":889,"w":1120,"h":7,"owner":0,"shadow":0},{"x":0,"y":0,"w":7,"h":896,"owner":0,"shadow":0},{"x":1113,"y":0,"w":7,"h":896,"owner":0,"shadow":0},{"x":448,"y":0,"w":224,"h":414,"owner":0,"shadow":0},{"x":448,"y":482,"w":224,"h":206,"owner":0,"shadow":0},{"x":496,"y":688,"w":176,"h":80,"owner":0,"shadow":0},{"x":448,"y":768,"w":224,"h":128,"owner":0,"shadow":0},{"x":419,"y":414,"w":11,"h":7,"owner":38,"shadow":1},{"x":690,"y":414,"w":11,"h":7,"owner":39,"shadow":1},{"x":419,"y":492,"w":11,"h":7,"owner":40,"shadow":1},{"x":690,"y":492,"w":11,"h":7,"owner":41,"shadow":1},{"x":398,"y":500,"w":11,"h":7,"owner":42,"shadow":1},{"x":711,"y":500,"w":11,"h":7,"owner":43,"shadow":1},{"x":386,"y":384,"w":26,"h":5,"owner":44,"shadow":1},{"x":708,"y":384,"w":26,"h":5,"owner":45,"shadow":1},{"x":369,"y":503,"w":8,"h":6,"owner":46,"shadow":1},{"x":743,"y":503,"w":8,"h":6,"owner":47,"shadow":1},{"x":-8,"y":39,"w":15,"h":12,"owner":48,"shadow":3},{"x":33,"y":46,"w":15,"h":12,"owner":49,"shadow":3},{"x":68,"y":57,"w":15,"h":12,"owner":50,"shadow":3},{"x":94,"y":36,"w":15,"h":12,"owner":51,"shadow":3},{"x":131,"y":37,"w":15,"h":12,"owner":52,"shadow":3},{"x":156,"y":35,"w":15,"h":12,"owner":53,"shadow":3},{"x":185,"y":34,"w":15,"h":12,"owner":54,"shadow":3},{"x":227,"y":43,"w":15,"h":12,"owner":55,"shadow":3},{"x":257,"y":39,"w":15,"h":12,"owner":56,"shadow":3},{"x":298,"y":37,"w":15,"h":12,"owner":57,"shadow":3},{"x":334,"y":43,"w":15,"h":12,"owner":58,"shadow":3},{"x":371,"y":35,"w":15,"h":12,"owner":59,"shadow":3},{"x":93,"y":83,"w":15,"h":12,"owner":60,"shadow":3},{"x":86,"y":150,"w":15,"h":12,"owner":61,"shadow":3},{"x":77,"y":133,"w":15,"h":12,"owner":62,"shadow":3},{"x":26,"y":147,"w":15,"h":12,"owner":63,"shadow":3},{"x":50,"y":250,"w":15,"h":12,"owner":64,"shadow":3},{"x":85,"y":176,"w":15,"h":12,"owner":65,"shadow":3},{"x":12,"y":245,"w":15,"h":12,"owner":66,"shadow":3},{"x":57,"y":132,"w":15,"h":12,"owner":67,"shadow":3},{"x":69,"y":231,"w":15,"h":12,"owner":68,"shadow":3},{"x":44,"y":224,"w":15,"h":12,"owner":69,"shadow":3},{"x":97,"y":101,"w":15,"h":12,"owner":70,"shadow":3},{"x":39,"y":98,"w":15,"h":12,"owner":71,"shadow":3},{"x":335,"y":99,"w":15,"h":12,"owner":72,"shadow":3},{"x":334,"y":154,"w":15,"h":12,"owner":73,"shadow":3},{"x":327,"y":201,"w":15,"h":12,"owner":74,"shadow":3},{"x":318,"y":161,"w":15,"h":12,"owner":75,"shadow":3},{"x":332,"y":145,"w":15,"h":12,"owner":76,"shadow":3},{"x":312,"y":200,"w":15,"h":12,"owner":77,"shadow":3},{"x":374,"y":130,"w":15,"h":12,"owner":78,"shadow":3},{"x":38,"y":594,"w":15,"h":12,"owner":79,"shadow":3},{"x":43,"y":650,"w":15,"h":12,"owner":80,"shadow":3},{"x":21,"y":622,"w":15,"h":12,"owner":81,"shadow":3},{"x":8,"y":570,"w":15,"h":12,"owner":82,"shadow":3},{"x":36,"y":651,"w":15,"h":12,"owner":83,"shadow":3},{"x":24,"y":739,"w":15,"h":12,"owner":84,"shadow":3},{"x":16,"y":578,"w":15,"h":12,"owner":85,"shadow":3},{"x":6,"y":648,"w":15,"h":12,"owner":86,"shadow":3},{"x":25,"y":866,"w":15,"h":12,"owner":87,"shadow":3},{"x":13,"y":773,"w":15,"h":12,"owner":88,"shadow":3},{"x":297,"y":583,"w":15,"h":12,"owner":89,"shadow":3},{"x":294,"y":604,"w":15,"h":12,"owner":90,"shadow":3},{"x":263,"y":597,"w":15,"h":12,"owner":91,"shadow":3},{"x":325,"y":552,"w":15,"h":12,"owner":92,"shadow":3},{"x":296,"y":566,"w":15,"h":12,"owner":93,"shadow":3},{"x":261,"y":606,"w":15,"h":12,"owner":94,"shadow":3},{"x":320,"y":611,"w":15,"h":12,"owner":95,"shadow":3},{"x":200,"y":846,"w":15,"h":12,"owner":96,"shadow":3},{"x":230,"y":845,"w":15,"h":12,"owner":97,"shadow":3},{"x":270,"y":845,"w":15,"h":12,"owner":98,"shadow":3},{"x":302,"y":841,"w":15,"h":12,"owner":99,"shadow":3},{"x":337,"y":836,"w":15,"h":12,"owner":100,"shadow":3},{"x":373,"y":836,"w":15,"h":12,"owner":101,"shadow":3},{"x":136,"y":195,"w":128,"h":86,"owner":102,"shadow":2},{"x":114,"y":279,"w":12,"h":7,"owner":103,"shadow":1},{"x":262,"y":279,"w":12,"h":7,"owner":104,"shadow":1},{"x":301,"y":279,"w":12,"h":7,"owner":105,"shadow":1},{"x":248,"y":286,"w":12,"h":7,"owner":106,"shadow":1},{"x":295,"y":245,"w":61,"h":6,"owner":107,"shadow":1},{"x":358,"y":261,"w":43,"h":7,"owner":108,"shadow":1},{"x":89,"y":313,"w":28,"h":16,"owner":109,"shadow":1},{"x":50,"y":354,"w":25,"h":13,"owner":110,"shadow":1},{"x":176,"y":356,"w":43,"h":12,"owner":111,"shadow":1},{"x":176,"y":369,"w":43,"h":8,"owner":112,"shadow":1},{"x":339,"y":619,"w":43,"h":12,"owner":113,"shadow":1},{"x":339,"y":631,"w":43,"h":8,"owner":114,"shadow":1},{"x":133,"y":359,"w":12,"h":7,"owner":117,"shadow":1},{"x":228,"y":359,"w":12,"h":7,"owner":118,"shadow":1},{"x":83,"y":378,"w":7,"h":6,"owner":119,"shadow":1},{"x":260,"y":378,"w":7,"h":6,"owner":120,"shadow":1},{"x":359,"y":378,"w":7,"h":6,"owner":121,"shadow":1},{"x":72,"y":522,"w":7,"h":6,"owner":122,"shadow":1},{"x":202,"y":522,"w":7,"h":6,"owner":123,"shadow":1},{"x":284,"y":522,"w":7,"h":6,"owner":124,"shadow":1},{"x":75,"y":762,"w":7,"h":6,"owner":125,"shadow":1},{"x":192,"y":762,"w":7,"h":6,"owner":126,"shadow":1},{"x":400,"y":762,"w":7,"h":6,"owner":127,"shadow":1},{"x":160,"y":847,"w":12,"h":7,"owner":128,"shadow":1},{"x":381,"y":414,"w":12,"h":7,"owner":129,"shadow":1},{"x":235,"y":726,"w":25,"h":18,"owner":139,"shadow":1},{"x":262,"y":738,"w":13,"h":8,"owner":140,"shadow":1},{"x":295,"y":706,"w":25,"h":18,"owner":141,"shadow":1},{"x":322,"y":718,"w":13,"h":8,"owner":142,"shadow":1},{"x":374,"y":744,"w":29,"h":13,"owner":143,"shadow":1},{"x":434,"y":754,"w":12,"h":7,"owner":144,"shadow":1},{"x":402,"y":698,"w":12,"h":7,"owner":145,"shadow":1},{"x":338,"y":706,"w":27,"h":14,"owner":146,"shadow":1},{"x":210,"y":685,"w":12,"h":7,"owner":147,"shadow":1},{"x":664,"y":51,"w":15,"h":12,"owner":150,"shadow":3},{"x":692,"y":37,"w":15,"h":12,"owner":151,"shadow":3},{"x":731,"y":56,"w":15,"h":12,"owner":152,"shadow":3},{"x":772,"y":46,"w":15,"h":12,"owner":153,"shadow":3},{"x":799,"y":37,"w":15,"h":12,"owner":154,"shadow":3},{"x":830,"y":55,"w":15,"h":12,"owner":155,"shadow":3},{"x":871,"y":37,"w":15,"h":12,"owner":156,"shadow":3},{"x":912,"y":57,"w":15,"h":12,"owner":157,"shadow":3},{"x":952,"y":49,"w":15,"h":12,"owner":158,"shadow":3},{"x":992,"y":45,"w":15,"h":12,"owner":159,"shadow":3},{"x":1023,"y":39,"w":15,"h":12,"owner":160,"shadow":3},{"x":1054,"y":54,"w":15,"h":12,"owner":161,"shadow":3},{"x":1084,"y":41,"w":15,"h":12,"owner":162,"shadow":3},{"x":1125,"y":54,"w":15,"h":12,"owner":163,"shadow":3},{"x":1083,"y":837,"w":15,"h":12,"owner":164,"shadow":3},{"x":1048,"y":803,"w":15,"h":12,"owner":165,"shadow":3},{"x":1066,"y":796,"w":15,"h":12,"owner":166,"shadow":3},{"x":1017,"y":833,"w":15,"h":12,"owner":167,"shadow":3},{"x":1018,"y":857,"w":15,"h":12,"owner":168,"shadow":3},{"x":1035,"y":826,"w":15,"h":12,"owner":169,"shadow":3},{"x":695,"y":234,"w":48,"h":45,"owner":170,"shadow":1},{"x":695,"y":305,"w":12,"h":7,"owner":172,"shadow":1},{"x":773,"y":148,"w":109,"h":76,"owner":173,"shadow":2},{"x":937,"y":132,"w":93,"h":63,"owner":174,"shadow":2},{"x":853,"y":330,"w":118,"h":29,"owner":0,"shadow":0},{"x":724,"y":348,"w":25,"h":18,"owner":176,"shadow":1},{"x":751,"y":360,"w":13,"h":8,"owner":177,"shadow":1},{"x":886,"y":222,"w":25,"h":18,"owner":178,"shadow":1},{"x":913,"y":234,"w":13,"h":8,"owner":179,"shadow":1},{"x":1020,"y":346,"w":25,"h":18,"owner":180,"shadow":1},{"x":1048,"y":358,"w":13,"h":8,"owner":181,"shadow":1},{"x":719,"y":561,"w":59,"h":29,"owner":182,"shadow":1},{"x":719,"y":639,"w":59,"h":30,"owner":183,"shadow":1},{"x":736,"y":692,"w":25,"h":18,"owner":184,"shadow":1},{"x":763,"y":704,"w":13,"h":8,"owner":185,"shadow":1},{"x":793,"y":577,"w":59,"h":29,"owner":186,"shadow":1},{"x":793,"y":639,"w":59,"h":30,"owner":187,"shadow":1},{"x":868,"y":561,"w":59,"h":29,"owner":188,"shadow":1},{"x":868,"y":639,"w":59,"h":30,"owner":189,"shadow":1},{"x":885,"y":692,"w":25,"h":18,"owner":190,"shadow":1},{"x":913,"y":704,"w":13,"h":8,"owner":191,"shadow":1},{"x":943,"y":577,"w":59,"h":29,"owner":192,"shadow":1},{"x":943,"y":639,"w":59,"h":30,"owner":193,"shadow":1},{"x":1018,"y":561,"w":59,"h":29,"owner":194,"shadow":1},{"x":1018,"y":639,"w":59,"h":30,"owner":195,"shadow":1},{"x":1035,"y":692,"w":25,"h":18,"owner":196,"shadow":1},{"x":1063,"y":704,"w":13,"h":8,"owner":197,"shadow":1},{"x":1033,"y":233,"w":59,"h":30,"owner":198,"shadow":1},{"x":939,"y":708,"w":42,"h":28,"owner":199,"shadow":1},{"x":697,"y":782,"w":25,"h":18,"owner":209,"shadow":1},{"x":725,"y":794,"w":13,"h":8,"owner":210,"shadow":1},{"x":827,"y":821,"w":25,"h":18,"owner":211,"shadow":1},{"x":855,"y":833,"w":13,"h":8,"owner":212,"shadow":1},{"x":896,"y":774,"w":25,"h":18,"owner":213,"shadow":1},{"x":923,"y":786,"w":13,"h":8,"owner":214,"shadow":1},{"x":798,"y":390,"w":7,"h":6,"owner":215,"shadow":1},{"x":998,"y":390,"w":7,"h":6,"owner":216,"shadow":1},{"x":824,"y":506,"w":7,"h":6,"owner":217,"shadow":1},{"x":960,"y":506,"w":7,"h":6,"owner":218,"shadow":1},{"x":1042,"y":506,"w":7,"h":6,"owner":219,"shadow":1},{"x":1080,"y":384,"w":12,"h":7,"owner":220,"shadow":1}],"anchors":[{"name":"Bridge","x":560,"y":448},{"name":"BridgeWest","x":421,"y":448},{"name":"BridgeEast","x":699,"y":448},{"name":"Barge","x":560,"y":448},{"name":"GinoDoor","x":164,"y":285},{"name":"GinoArrival","x":164,"y":314},{"name":"Thermos","x":216,"y":291},{"name":"SquareRoad","x":128,"y":878},{"name":"FromSquare","x":128,"y":843},{"name":"Fisherman","x":481,"y":729},{"name":"PierSign","x":215,"y":693},{"name":"Truck","x":912,"y":360},{"name":"Simo","x":821,"y":367},{"name":"Clipboard","x":781,"y":359},{"name":"OldRoad","x":1101,"y":448},{"name":"FromOld","x":1065,"y":448}],"wood":[{"x":416,"y":0,"w":32,"h":896},{"x":672,"y":0,"w":32,"h":896},{"x":432,"y":400,"w":256,"h":96},{"x":224,"y":688,"w":272,"h":80},{"x":672,"y":768,"w":272,"h":80}]}
+{
+"width": 64,
+"height": 61,
+"layers": [
+{
+"name": "Canal house",
+"file": "Pieces/Docks/GinoHouse.png",
+"group": "Retired postman's quay",
+"x": 50,
+"y": 241,
+"order": 0,
+"sortY": 449,
+"hidden": false
+},
+{
+"name": "Tree 50",
+"file": "Pieces/Docks/Tree_50.png",
+"group": "Retired postman's quay",
+"x": 35,
+"y": 326,
+"order": 0,
+"sortY": 390,
+"hidden": false
+},
+{
+"name": "Tree 50",
+"file": "Pieces/Docks/Tree_50.png",
+"group": "Retired postman's quay",
+"x": 166,
+"y": 326,
+"order": 0,
+"sortY": 390,
+"hidden": false
+},
+{
+"name": "Tree 50",
+"file": "Pieces/Docks/Tree_50.png",
+"group": "Retired postman's quay",
+"x": 206,
+"y": 326,
+"order": 0,
+"sortY": 390,
+"hidden": false
+},
+{
+"name": "Hanging Clothes 7",
+"file": "Pieces/Docks/Hanging_Clothes_7.png",
+"group": "Retired postman's quay",
+"x": 174,
+"y": 384,
+"order": 0,
+"sortY": 430,
+"hidden": false
+},
+{
+"name": "Bush Potted 3",
+"file": "Pieces/Docks/Bush_Potted_3.png",
+"group": "Retired postman's quay",
+"x": 38,
+"y": 426,
+"order": 0,
+"sortY": 458,
+"hidden": false
+},
+{
+"name": "Flowers Bench Horizontal",
+"file": "Pieces/Docks/Flowers_Bench_Horizontal.png",
+"group": "Retired postman's quay",
+"x": 173,
+"y": 418,
+"order": 0,
+"sortY": 466,
+"hidden": false
+},
+{
+"name": "Rope 1",
+"file": "Pieces/Docks/Rope_1.png",
+"group": "Retired postman's quay",
+"x": 198,
+"y": 470,
+"order": -1,
+"sortY": 484,
+"hidden": false
+},
+{
+"name": "Red Mailbox 1 Front",
+"file": "Pieces/Docks/Red_Mailbox_1_Front.png",
+"group": "Retired postman's quay",
+"x": 146,
+"y": 418,
+"order": 0,
+"sortY": 450,
+"hidden": false
+},
+{
+"name": "Bench 2",
+"file": "Pieces/Docks/Bench_2.png",
+"group": "Retired postman's quay",
+"x": 131,
+"y": 457,
+"order": 0,
+"sortY": 488,
+"hidden": false
+},
+{
+"name": "Tree 52",
+"file": "Pieces/Docks/Tree_52.png",
+"group": "Retired postman's quay",
+"x": 0,
+"y": 438,
+"order": 0,
+"sortY": 502,
+"hidden": false
+},
+{
+"name": "Tree 51",
+"file": "Pieces/Docks/Tree_51.png",
+"group": "Retired postman's quay",
+"x": -16,
+"y": 350,
+"order": 0,
+"sortY": 414,
+"hidden": false
+},
+{
+"name": "Pier Barrel 4",
+"file": "Pieces/Docks/Pier_Barrel_4.png",
+"group": "Retired postman's quay",
+"x": 243,
+"y": 439,
+"order": 0,
+"sortY": 466,
+"hidden": false
+},
+{
+"name": "Life Buoy 1",
+"file": "Pieces/Docks/Life_Buoy_1.png",
+"group": "Retired postman's quay",
+"x": 264,
+"y": 470,
+"order": 0,
+"sortY": 496,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 325,
+"order": 0,
+"sortY": 347,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 141,
+"order": 0,
+"sortY": 163,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 328,
+"order": 0,
+"sortY": 350,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 144,
+"order": 0,
+"sortY": 166,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 371,
+"order": 0,
+"sortY": 393,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 187,
+"order": 0,
+"sortY": 209,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 374,
+"order": 0,
+"sortY": 396,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 190,
+"order": 0,
+"sortY": 212,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 417,
+"order": 0,
+"sortY": 439,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 233,
+"order": 0,
+"sortY": 255,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 49,
+"order": 0,
+"sortY": 71,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 420,
+"order": 0,
+"sortY": 442,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 236,
+"order": 0,
+"sortY": 258,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 52,
+"order": 0,
+"sortY": 74,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 463,
+"order": 0,
+"sortY": 485,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 279,
+"order": 0,
+"sortY": 301,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 95,
+"order": 0,
+"sortY": 117,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 466,
+"order": 0,
+"sortY": 488,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 282,
+"order": 0,
+"sortY": 304,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 98,
+"order": 0,
+"sortY": 120,
+"hidden": false
+},
+{
+"name": "Moored tender",
+"file": "Pieces/Docks/Boat_2_Left_2.png",
+"group": "Canal",
+"x": 277,
+"y": 352,
+"order": -2,
+"sortY": 399,
+"hidden": false
+},
+{
+"name": "Freighter tender",
+"file": "Pieces/Docks/Boat_1_Right_2.png",
+"group": "Canal",
+"x": 274,
+"y": 422,
+"order": -2,
+"sortY": 450,
+"hidden": false
+},
+{
+"name": "floatingbranch 32",
+"file": "Pieces/Docks/floatingbranch_32.png",
+"group": "Canal",
+"x": 392,
+"y": 176,
+"order": -2,
+"sortY": 206,
+"hidden": false
+},
+{
+"name": "tireidle 32",
+"file": "Pieces/Docks/tireidle_32.png",
+"group": "Canal",
+"x": 413,
+"y": 280,
+"order": -2,
+"sortY": 303,
+"hidden": false
+},
+{
+"name": "Warehouse 1",
+"file": "Pieces/Docks/Warehouse_1.png",
+"group": "Simo's freight yard",
+"x": 462,
+"y": 229,
+"order": 0,
+"sortY": 444,
+"hidden": false
+},
+{
+"name": "Warehouse 2",
+"file": "Pieces/Docks/Warehouse_2.png",
+"group": "Simo's freight yard",
+"x": 647,
+"y": 261,
+"order": 0,
+"sortY": 444,
+"hidden": false
+},
+{
+"name": "Warehouse 3",
+"file": "Pieces/Docks/Warehouse_3.png",
+"group": "Simo's freight yard",
+"x": 820,
+"y": 350,
+"order": 0,
+"sortY": 444,
+"hidden": false
+},
+{
+"name": "Container 4",
+"file": "Pieces/Docks/Container_4.png",
+"group": "Simo's freight yard",
+"x": 824,
+"y": 252,
+"order": 0,
+"sortY": 297,
+"hidden": false
+},
+{
+"name": "Container 2",
+"file": "Pieces/Docks/Container_2.png",
+"group": "Simo's freight yard",
+"x": 884,
+"y": 248,
+"order": 0,
+"sortY": 293,
+"hidden": false
+},
+{
+"name": "Container 3",
+"file": "Pieces/Docks/Container_3.png",
+"group": "Simo's freight yard",
+"x": 848,
+"y": 296,
+"order": 0,
+"sortY": 341,
+"hidden": false
+},
+{
+"name": "Container 3",
+"file": "Pieces/Docks/Container_3.png",
+"group": "Simo's freight yard",
+"x": 818,
+"y": 418,
+"order": 0,
+"sortY": 463,
+"hidden": false
+},
+{
+"name": "Stacked Material 3",
+"file": "Pieces/Docks/Stacked_Material_3.png",
+"group": "Simo's freight yard",
+"x": 614,
+"y": 264,
+"order": 0,
+"sortY": 312,
+"hidden": false
+},
+{
+"name": "Barrel 3",
+"file": "Pieces/Docks/Barrel_3.png",
+"group": "Simo's freight yard",
+"x": 853,
+"y": 456,
+"order": 0,
+"sortY": 488,
+"hidden": false
+},
+{
+"name": "Pier Crates 1",
+"file": "Pieces/Docks/Pier_Crates_1.png",
+"group": "Simo's freight yard",
+"x": 539,
+"y": 442,
+"order": 0,
+"sortY": 458,
+"hidden": false
+},
+{
+"name": "Pier Barrel 4",
+"file": "Pieces/Docks/Pier_Barrel_4.png",
+"group": "Simo's freight yard",
+"x": 467,
+"y": 465,
+"order": 0,
+"sortY": 492,
+"hidden": false
+},
+{
+"name": "Danger Sign 15",
+"file": "Pieces/Docks/Danger_Sign_15.png",
+"group": "Simo's freight yard",
+"x": 536,
+"y": 465,
+"order": 0,
+"sortY": 491,
+"hidden": false
+},
+{
+"name": "Freight crane",
+"file": "Pieces/Docks/Crane.png",
+"group": "Simo's freight yard",
+"x": 386,
+"y": 324,
+"order": 0,
+"sortY": 472,
+"hidden": false
+},
+{
+"name": "Stop Barrier Up Front",
+"file": "Pieces/Docks/Stop_Barrier_Up_Front.png",
+"group": "Canal",
+"x": 215,
+"y": 448,
+"order": 0,
+"sortY": 528,
+"hidden": false
+},
+{
+"name": "Stop Barrier Up Back",
+"file": "Pieces/Docks/Stop_Barrier_Up_Back.png",
+"group": "Canal",
+"x": 496,
+"y": 560,
+"order": 0,
+"sortY": 640,
+"hidden": false
+},
+{
+"name": "Traffic Barrier 1",
+"file": "Pieces/Docks/Traffic_Barrier_1.png",
+"group": "Retired postman's quay",
+"x": 240,
+"y": 624,
+"order": 0,
+"sortY": 639,
+"hidden": false
+},
+{
+"name": "Traffic Barrier 1",
+"file": "Pieces/Docks/Traffic_Barrier_1.png",
+"group": "Simo's freight yard",
+"x": 464,
+"y": 512,
+"order": 0,
+"sortY": 527,
+"hidden": false
+},
+{
+"name": "Pier Crates 2",
+"file": "Pieces/Docks/Pier_Crates_2.png",
+"group": "Retired postman's quay",
+"x": 203,
+"y": 651,
+"order": 0,
+"sortY": 667,
+"hidden": false
+},
+{
+"name": "Pier Barrel 4",
+"file": "Pieces/Docks/Pier_Barrel_4.png",
+"group": "Retired postman's quay",
+"x": 224,
+"y": 637,
+"order": 0,
+"sortY": 664,
+"hidden": false
+},
+{
+"name": "Life Buoy 1",
+"file": "Pieces/Docks/Life_Buoy_1.png",
+"group": "Retired postman's quay",
+"x": 255,
+"y": 641,
+"order": 0,
+"sortY": 667,
+"hidden": false
+},
+{
+"name": "Street Lamp 5",
+"file": "Pieces/Docks/Street_Lamp_5.png",
+"group": "Retired postman's quay",
+"x": 116,
+"y": 587,
+"order": 0,
+"sortY": 651,
+"hidden": false
+},
+{
+"name": "Traffic Barrier 1",
+"file": "Pieces/Docks/Traffic_Barrier_1.png",
+"group": "Retired postman's quay",
+"x": 148,
+"y": 644,
+"order": 0,
+"sortY": 659,
+"hidden": false
+},
+{
+"name": "Stacked Material 4",
+"file": "Pieces/Docks/Stacked_Material_4.png",
+"group": "Simo's freight yard",
+"x": 638,
+"y": 635,
+"order": 0,
+"sortY": 683,
+"hidden": false
+},
+{
+"name": "Scissor Lifter 1",
+"file": "Pieces/Docks/Scissor_Lifter_1.png",
+"group": "Simo's freight yard",
+"x": 552,
+"y": 628,
+"order": 0,
+"sortY": 692,
+"hidden": false
+},
+{
+"name": "Container 3",
+"file": "Pieces/Docks/Container_3.png",
+"group": "Simo's freight yard",
+"x": 669,
+"y": 636,
+"order": 0,
+"sortY": 681,
+"hidden": false
+},
+{
+"name": "Pier Crates 4",
+"file": "Pieces/Docks/Pier_Crates_4.png",
+"group": "Simo's freight yard",
+"x": 593,
+"y": 659,
+"order": 0,
+"sortY": 690,
+"hidden": false
+},
+{
+"name": "Fish Crate 3",
+"file": "Pieces/Docks/Fish_Crate_3.png",
+"group": "Retired postman's quay",
+"x": 173,
+"y": 647,
+"order": 0,
+"sortY": 678,
+"hidden": false
+},
+{
+"name": "Fish Crate 4",
+"file": "Pieces/Docks/Fish_Crate_4.png",
+"group": "Retired postman's quay",
+"x": 129,
+"y": 672,
+"order": 0,
+"sortY": 703,
+"hidden": false
+},
+{
+"name": "Pier Crates 2",
+"file": "Pieces/Docks/Pier_Crates_2.png",
+"group": "Retired postman's quay",
+"x": 219,
+"y": 664,
+"order": 0,
+"sortY": 680,
+"hidden": false
+},
+{
+"name": "Pier Crates 5",
+"file": "Pieces/Docks/Pier_Crates_5.png",
+"group": "Retired postman's quay",
+"x": 128,
+"y": 687,
+"order": 0,
+"sortY": 718,
+"hidden": false
+},
+{
+"name": "Dock buoy",
+"file": "Pieces/Docks/Buoy_3.png",
+"group": "Canal",
+"x": 128,
+"y": 658,
+"order": -2,
+"sortY": 670,
+"hidden": false
+},
+{
+"name": "Fishing Spot 1",
+"file": "Pieces/Docks/Fishing_Spot_1.png",
+"group": "Retired postman's quay",
+"x": 155,
+"y": 673,
+"order": 0,
+"sortY": 726,
+"hidden": false
+},
+{
+"name": "Rope 1",
+"file": "Pieces/Docks/Rope_1.png",
+"group": "Retired postman's quay",
+"x": 146,
+"y": 701,
+"order": -1,
+"sortY": 715,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 122,
+"y": 711,
+"order": 0,
+"sortY": 733,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 140,
+"y": 711,
+"order": 0,
+"sortY": 733,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 156,
+"y": 711,
+"order": 0,
+"sortY": 733,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 468,
+"y": 716,
+"order": 0,
+"sortY": 738,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 530,
+"y": 716,
+"order": 0,
+"sortY": 738,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 620,
+"y": 716,
+"order": 0,
+"sortY": 738,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 709,
+"y": 716,
+"order": 0,
+"sortY": 738,
+"hidden": false
+},
+{
+"name": "Fishing boat",
+"file": "Pieces/Docks/Boat_3_Left_1.png",
+"group": "Canal",
+"x": 182,
+"y": 707,
+"order": -2,
+"sortY": 766,
+"hidden": false
+},
+{
+"name": "Skiff",
+"file": "Pieces/Docks/Boat_1_Right_1.png",
+"group": "Canal",
+"x": 539,
+"y": 748,
+"order": -2,
+"sortY": 776,
+"hidden": false
+},
+{
+"name": "tireidle 64",
+"file": "Pieces/Docks/tireidle_64.png",
+"group": "Canal",
+"x": 499,
+"y": 742,
+"order": -2,
+"sortY": 766,
+"hidden": false
+},
+{
+"name": "tireidle 0",
+"file": "Pieces/Docks/tireidle_0.png",
+"group": "Canal",
+"x": 598,
+"y": 742,
+"order": -2,
+"sortY": 766,
+"hidden": false
+},
+{
+"name": "tireidle 96",
+"file": "Pieces/Docks/tireidle_96.png",
+"group": "Canal",
+"x": 150,
+"y": 735,
+"order": -2,
+"sortY": 758,
+"hidden": false
+},
+{
+"name": "Life Buoy 2",
+"file": "Pieces/Docks/Life_Buoy_2.png",
+"group": "Retired postman's quay",
+"x": 7,
+"y": 696,
+"order": 0,
+"sortY": 722,
+"hidden": false
+},
+{
+"name": "Life Buoy 1",
+"file": "Pieces/Docks/Life_Buoy_1.png",
+"group": "Simo's freight yard",
+"x": 624,
+"y": 710,
+"order": 0,
+"sortY": 736,
+"hidden": false
+},
+{
+"name": "Container 2",
+"file": "Pieces/Docks/Container_2.png",
+"group": "Simo's freight yard",
+"x": 467,
+"y": 685,
+"order": 0,
+"sortY": 730,
+"hidden": false
+},
+{
+"name": "Pier Crates 4",
+"file": "Pieces/Docks/Pier_Crates_4.png",
+"group": "Simo's freight yard",
+"x": 533,
+"y": 705,
+"order": 0,
+"sortY": 736,
+"hidden": false
+},
+{
+"name": "Barrel 3",
+"file": "Pieces/Docks/Barrel_3.png",
+"group": "Simo's freight yard",
+"x": 663,
+"y": 676,
+"order": 0,
+"sortY": 708,
+"hidden": false
+},
+{
+"name": "Rope 1",
+"file": "Pieces/Docks/Rope_1.png",
+"group": "Simo's freight yard",
+"x": 636,
+"y": 714,
+"order": -1,
+"sortY": 728,
+"hidden": false
+},
+{
+"name": "Pier Barrel 3",
+"file": "Pieces/Docks/Pier_Barrel_3.png",
+"group": "Simo's freight yard",
+"x": 680,
+"y": 694,
+"order": 0,
+"sortY": 718,
+"hidden": false
+},
+{
+"name": "Pigeon",
+"file": "Pieces/Docks/Pigeon_1.png",
+"group": "Retired postman's quay",
+"x": 62,
+"y": 493,
+"order": 0,
+"sortY": 509,
+"hidden": false
+},
+{
+"name": "Street Lamp 2",
+"file": "Pieces/Docks/Street_Lamp_2.png",
+"group": "Simo's freight yard",
+"x": 610,
+"y": 598,
+"order": 0,
+"sortY": 662,
+"hidden": false
+},
+{
+"name": "Info Sign 3",
+"file": "Pieces/Docks/Info_Sign_3.png",
+"group": "Retired postman's quay",
+"x": 197,
+"y": 477,
+"order": 0,
+"sortY": 508,
+"hidden": false
+},
+{
+"name": "Market Sign",
+"file": "Pieces/Docks/Market_Sign.png",
+"group": "Simo's freight yard",
+"x": 912,
+"y": 616,
+"order": 0,
+"sortY": 648,
+"hidden": false
+},
+{
+"name": "Info Sign 3",
+"file": "Pieces/Docks/Info_Sign_3.png",
+"group": "Retired postman's quay",
+"x": 80,
+"y": 625,
+"order": 0,
+"sortY": 656,
+"hidden": false
+},
+{
+"name": "Tree 50",
+"file": "Pieces/Docks/Tree_50.png",
+"group": "Retired postman's quay",
+"x": 8,
+"y": 152,
+"order": 0,
+"sortY": 216,
+"hidden": false
+},
+{
+"name": "Tree 51",
+"file": "Pieces/Docks/Tree_51.png",
+"group": "Retired postman's quay",
+"x": 68,
+"y": 96,
+"order": 0,
+"sortY": 160,
+"hidden": false
+},
+{
+"name": "Tree 50",
+"file": "Pieces/Docks/Tree_50.png",
+"group": "Retired postman's quay",
+"x": 176,
+"y": 72,
+"order": 0,
+"sortY": 136,
+"hidden": false
+},
+{
+"name": "Tree 50",
+"file": "Pieces/Docks/Tree_50.png",
+"group": "Retired postman's quay",
+"x": 16,
+"y": 40,
+"order": 0,
+"sortY": 104,
+"hidden": false
+},
+{
+"name": "Tree 51",
+"file": "Pieces/Docks/Tree_51.png",
+"group": "Retired postman's quay",
+"x": 96,
+"y": 16,
+"order": 0,
+"sortY": 80,
+"hidden": false
+},
+{
+"name": "Brown Wood Storage",
+"file": "Pieces/Docks/Brown_Wood_Storage.png",
+"group": "Retired postman's quay",
+"x": 152,
+"y": 208,
+"order": 0,
+"sortY": 272,
+"hidden": false
+},
+{
+"name": "Small Wood Cart Full 1",
+"file": "Pieces/Docks/Small_Wood_Cart_Full_1.png",
+"group": "Retired postman's quay",
+"x": 144,
+"y": 144,
+"order": 0,
+"sortY": 175,
+"hidden": false
+},
+{
+"name": "Fish Bucket 3",
+"file": "Pieces/Docks/Fish_Bucket_3.png",
+"group": "Retired postman's quay",
+"x": 140,
+"y": 236,
+"order": 0,
+"sortY": 268,
+"hidden": false
+},
+{
+"name": "Flowers Bench Horizontal",
+"file": "Pieces/Docks/Flowers_Bench_Horizontal.png",
+"group": "Retired postman's quay",
+"x": 16,
+"y": 224,
+"order": 0,
+"sortY": 272,
+"hidden": false
+},
+{
+"name": "Brown Big Bird House",
+"file": "Pieces/Docks/Brown_Big_Bird_House.png",
+"group": "Retired postman's quay",
+"x": 128,
+"y": 48,
+"order": 0,
+"sortY": 95,
+"hidden": false
+},
+{
+"name": "Big Wood Cart Full 2",
+"file": "Pieces/Docks/Big_Wood_Cart_Full_2.png",
+"group": "Retired postman's quay",
+"x": 40,
+"y": 144,
+"order": 0,
+"sortY": 176,
+"hidden": false
+},
+{
+"name": "Big Pink Flower Vase",
+"file": "Pieces/Docks/Big_Pink_Flower_Vase.png",
+"group": "Retired postman's quay",
+"x": 204,
+"y": 160,
+"order": 0,
+"sortY": 192,
+"hidden": false
+},
+{
+"name": "Big Sunflower Vase",
+"file": "Pieces/Docks/Big_Sunflower_Vase.png",
+"group": "Retired postman's quay",
+"x": 204,
+"y": 192,
+"order": 0,
+"sortY": 224,
+"hidden": false
+},
+{
+"name": "Car Down 1",
+"file": "Pieces/Docks/Car_Down_1.png",
+"group": "Simo's freight yard",
+"x": 968,
+"y": 320,
+"order": 0,
+"sortY": 383,
+"hidden": false
+},
+{
+"name": "Car Up 3",
+"file": "Pieces/Docks/Car_Up_3.png",
+"group": "Simo's freight yard",
+"x": 968,
+"y": 248,
+"order": 0,
+"sortY": 311,
+"hidden": false
+},
+{
+"name": "Bus Stop 1",
+"file": "Pieces/Docks/Bus_Stop_1.png",
+"group": "Simo's freight yard",
+"x": 888,
+"y": 464,
+"order": 0,
+"sortY": 511,
+"hidden": false
+},
+{
+"name": "Bus Stop Sign 1",
+"file": "Pieces/Docks/Bus_Stop_Sign_1.png",
+"group": "Simo's freight yard",
+"x": 976,
+"y": 464,
+"order": 0,
+"sortY": 511,
+"hidden": false
+},
+{
+"name": "Cone 1",
+"file": "Pieces/Docks/Cone_1.png",
+"group": "Simo's freight yard",
+"x": 772,
+"y": 464,
+"order": 0,
+"sortY": 479,
+"hidden": false
+},
+{
+"name": "Cone 1",
+"file": "Pieces/Docks/Cone_1.png",
+"group": "Simo's freight yard",
+"x": 792,
+"y": 464,
+"order": 0,
+"sortY": 479,
+"hidden": false
+},
+{
+"name": "Container 3",
+"file": "Pieces/Docks/Container_3.png",
+"group": "Simo's freight yard",
+"x": 472,
+"y": 80,
+"order": 0,
+"sortY": 125,
+"hidden": false
+},
+{
+"name": "Container 2",
+"file": "Pieces/Docks/Container_2.png",
+"group": "Simo's freight yard",
+"x": 480,
+"y": 36,
+"order": 0,
+"sortY": 81,
+"hidden": false
+},
+{
+"name": "Barrel 3",
+"file": "Pieces/Docks/Barrel_3.png",
+"group": "Simo's freight yard",
+"x": 540,
+"y": 92,
+"order": 0,
+"sortY": 124,
+"hidden": false
+},
+{
+"name": "Container 4",
+"file": "Pieces/Docks/Container_4.png",
+"group": "Simo's freight yard",
+"x": 520,
+"y": 0,
+"order": 0,
+"sortY": 45,
+"hidden": false
+},
+{
+"name": "Barrel 3",
+"file": "Pieces/Docks/Barrel_3.png",
+"group": "Simo's freight yard",
+"x": 664,
+"y": 44,
+"order": 0,
+"sortY": 76,
+"hidden": false
+},
+{
+"name": "Container House 1",
+"file": "Pieces/Docks/Container_House_1.png",
+"group": "Simo's freight yard",
+"x": 592,
+"y": 56,
+"order": 0,
+"sortY": 136,
+"hidden": false
+},
+{
+"name": "Flower Bush 1",
+"file": "Pieces/Docks/Flower_Bush_1.png",
+"group": "Simo's freight yard",
+"x": 600,
+"y": 132,
+"order": 0,
+"sortY": 148,
+"hidden": false
+},
+{
+"name": "Scrap Metal Pile 1",
+"file": "Pieces/Docks/Scrap_Metal_Pile_1.png",
+"group": "Simo's freight yard",
+"x": 704,
+"y": 20,
+"order": 0,
+"sortY": 67,
+"hidden": false
+},
+{
+"name": "Stacked Material 1",
+"file": "Pieces/Docks/Stacked_Material_1.png",
+"group": "Simo's freight yard",
+"x": 728,
+"y": 132,
+"order": 0,
+"sortY": 180,
+"hidden": false
+},
+{
+"name": "Stacked Material 5",
+"file": "Pieces/Docks/Stacked_Material_5.png",
+"group": "Simo's freight yard",
+"x": 764,
+"y": 124,
+"order": 0,
+"sortY": 172,
+"hidden": false
+},
+{
+"name": "Tool Box 1",
+"file": "Pieces/Docks/Tool_Box_1.png",
+"group": "Simo's freight yard",
+"x": 800,
+"y": 152,
+"order": 0,
+"sortY": 184,
+"hidden": false
+},
+{
+"name": "Light Tower 1",
+"file": "Pieces/Docks/Light_Tower_1.png",
+"group": "Simo's freight yard",
+"x": 840,
+"y": 56,
+"order": 0,
+"sortY": 119,
+"hidden": false
+},
+{
+"name": "Container 4",
+"file": "Pieces/Docks/Container_4.png",
+"group": "Simo's freight yard",
+"x": 896,
+"y": 20,
+"order": 0,
+"sortY": 65,
+"hidden": false
+},
+{
+"name": "Container 3",
+"file": "Pieces/Docks/Container_3.png",
+"group": "Simo's freight yard",
+"x": 936,
+"y": 92,
+"order": 0,
+"sortY": 137,
+"hidden": false
+},
+{
+"name": "Barrel 3",
+"file": "Pieces/Docks/Barrel_3.png",
+"group": "Simo's freight yard",
+"x": 976,
+"y": 152,
+"order": 0,
+"sortY": 184,
+"hidden": false
+},
+{
+"name": "Portable Toilet 1",
+"file": "Pieces/Docks/Portable_Toilet_1.png",
+"group": "Simo's freight yard",
+"x": 984,
+"y": 8,
+"order": 0,
+"sortY": 72,
+"hidden": false
+},
+{
+"name": "Dumpster 1",
+"file": "Pieces/Docks/Dumpster_1.png",
+"group": "Simo's freight yard",
+"x": 900,
+"y": 156,
+"order": 0,
+"sortY": 188,
+"hidden": false
+},
+{
+"name": "Cone 1",
+"file": "Pieces/Docks/Cone_1.png",
+"group": "Simo's freight yard",
+"x": 680,
+"y": 172,
+"order": 0,
+"sortY": 187,
+"hidden": false
+},
+{
+"name": "Cone 1",
+"file": "Pieces/Docks/Cone_1.png",
+"group": "Simo's freight yard",
+"x": 692,
+"y": 192,
+"order": 0,
+"sortY": 207,
+"hidden": false
+},
+{
+"name": "Props 7",
+"file": "Pieces/Docks/Props_7.png",
+"group": "Simo's freight yard",
+"x": 864,
+"y": 196,
+"order": 0,
+"sortY": 211,
+"hidden": false
+},
+{
+"name": "Red White Wood Storage",
+"file": "Pieces/Docks/Red_White_Wood_Storage.png",
+"group": "Market",
+"x": 16,
+"y": 832,
+"order": 0,
+"sortY": 896,
+"hidden": false
+},
+{
+"name": "Cut Wood 1",
+"file": "Pieces/Docks/Cut_Wood_1.png",
+"group": "Market",
+"x": 2,
+"y": 864,
+"order": 0,
+"sortY": 891,
+"hidden": false
+},
+{
+"name": "Tire 1",
+"file": "Pieces/Docks/Tire_1.png",
+"group": "Market",
+"x": 3,
+"y": 829,
+"order": 0,
+"sortY": 844,
+"hidden": false
+},
+{
+"name": "Rope 1",
+"file": "Pieces/Docks/Rope_1.png",
+"group": "Market",
+"x": 116,
+"y": 840,
+"order": -1,
+"sortY": 854,
+"hidden": false
+},
+{
+"name": "Blue Brown Wood Storage",
+"file": "Pieces/Docks/Blue_Brown_Wood_Storage.png",
+"group": "Market",
+"x": 152,
+"y": 812,
+"order": 0,
+"sortY": 876,
+"hidden": false
+},
+{
+"name": "Pier Crates 2",
+"file": "Pieces/Docks/Pier_Crates_2.png",
+"group": "Market",
+"x": 147,
+"y": 883,
+"order": 0,
+"sortY": 899,
+"hidden": false
+},
+{
+"name": "Street Food Cart 1",
+"file": "Pieces/Docks/Street_Food_Cart_1.png",
+"group": "Market",
+"x": 200,
+"y": 826,
+"order": 0,
+"sortY": 874,
+"hidden": false
+},
+{
+"name": "Fish Crate 1",
+"file": "Pieces/Docks/Fish_Crate_1.png",
+"group": "Market",
+"x": 202,
+"y": 866,
+"order": 0,
+"sortY": 897,
+"hidden": false
+},
+{
+"name": "Fish Crate 2",
+"file": "Pieces/Docks/Fish_Crate_2.png",
+"group": "Market",
+"x": 179,
+"y": 869,
+"order": 0,
+"sortY": 900,
+"hidden": false
+},
+{
+"name": "Street Food Cart 3",
+"file": "Pieces/Docks/Street_Food_Cart_3.png",
+"group": "Market",
+"x": 846,
+"y": 838,
+"order": 0,
+"sortY": 886,
+"hidden": false
+},
+{
+"name": "Fish Crate 3",
+"file": "Pieces/Docks/Fish_Crate_3.png",
+"group": "Market",
+"x": 848,
+"y": 875,
+"order": 0,
+"sortY": 906,
+"hidden": false
+},
+{
+"name": "Fish Bucket 1",
+"file": "Pieces/Docks/Fish_Bucket_1.png",
+"group": "Market",
+"x": 803,
+"y": 818,
+"order": 0,
+"sortY": 846,
+"hidden": false
+},
+{
+"name": "Fruit Flowers Cart 2",
+"file": "Pieces/Docks/Fruit_Flowers_Cart_2.png",
+"group": "Market",
+"x": 912,
+"y": 840,
+"order": 0,
+"sortY": 904,
+"hidden": false
+},
+{
+"name": "Benched Table 2",
+"file": "Pieces/Docks/Benched_Table_2.png",
+"group": "Market",
+"x": 698,
+"y": 811,
+"order": 0,
+"sortY": 842,
+"hidden": false
+},
+{
+"name": "Drinking Fountain 1",
+"file": "Pieces/Docks/Drinking_Fountain_1.png",
+"group": "Market",
+"x": 502,
+"y": 797,
+"order": 0,
+"sortY": 843,
+"hidden": false
+},
+{
+"name": "Hot Dog Cart 1",
+"file": "Pieces/Docks/Hot_Dog_Cart_1.png",
+"group": "Market",
+"x": 515,
+"y": 812,
+"order": 0,
+"sortY": 908,
+"hidden": false
+},
+{
+"name": "Umbrella 1",
+"file": "Pieces/Docks/Umbrella_1.png",
+"group": "Market",
+"x": 628,
+"y": 828,
+"order": 0,
+"sortY": 892,
+"hidden": false
+},
+{
+"name": "Street Food Chair 1",
+"file": "Pieces/Docks/Street_Food_Chair_1.png",
+"group": "Market",
+"x": 628,
+"y": 876,
+"order": 0,
+"sortY": 891,
+"hidden": false
+},
+{
+"name": "Street Food Chair 1",
+"file": "Pieces/Docks/Street_Food_Chair_1.png",
+"group": "Market",
+"x": 660,
+"y": 876,
+"order": 0,
+"sortY": 891,
+"hidden": false
+},
+{
+"name": "Umbrella 3",
+"file": "Pieces/Docks/Umbrella_3.png",
+"group": "Market",
+"x": 684,
+"y": 848,
+"order": 0,
+"sortY": 912,
+"hidden": false
+},
+{
+"name": "Street Food Chair 1",
+"file": "Pieces/Docks/Street_Food_Chair_1.png",
+"group": "Market",
+"x": 684,
+"y": 896,
+"order": 0,
+"sortY": 911,
+"hidden": false
+},
+{
+"name": "Street Food Chair 1",
+"file": "Pieces/Docks/Street_Food_Chair_1.png",
+"group": "Market",
+"x": 716,
+"y": 896,
+"order": 0,
+"sortY": 911,
+"hidden": false
+},
+{
+"name": "Shrub 11",
+"file": "Pieces/Docks/Shrub_11.png",
+"group": "Market",
+"x": 632,
+"y": 804,
+"order": 0,
+"sortY": 848,
+"hidden": false
+},
+{
+"name": "Street Food Cart 5",
+"file": "Pieces/Docks/Street_Food_Cart_5.png",
+"group": "Market",
+"x": 752,
+"y": 832,
+"order": 0,
+"sortY": 880,
+"hidden": false
+},
+{
+"name": "Fish Crate 5",
+"file": "Pieces/Docks/Fish_Crate_5.png",
+"group": "Market",
+"x": 748,
+"y": 868,
+"order": 0,
+"sortY": 899,
+"hidden": false
+},
+{
+"name": "Fish Crate 8",
+"file": "Pieces/Docks/Fish_Crate_8.png",
+"group": "Market",
+"x": 776,
+"y": 868,
+"order": 0,
+"sortY": 899,
+"hidden": false
+},
+{
+"name": "Bench 3",
+"file": "Pieces/Docks/Bench_3.png",
+"group": "Market",
+"x": 824,
+"y": 856,
+"order": 0,
+"sortY": 904,
+"hidden": false
+},
+{
+"name": "Bench 5",
+"file": "Pieces/Docks/Bench_5.png",
+"group": "Market",
+"x": 896,
+"y": 856,
+"order": 0,
+"sortY": 904,
+"hidden": false
+},
+{
+"name": "Street Lamp 2",
+"file": "Pieces/Docks/Street_Lamp_2.png",
+"group": "Market",
+"x": 928,
+"y": 808,
+"order": 0,
+"sortY": 872,
+"hidden": false
+},
+{
+"name": "Dumpster 4",
+"file": "Pieces/Docks/Dumpster_4.png",
+"group": "Market",
+"x": 976,
+"y": 848,
+"order": 0,
+"sortY": 896,
+"hidden": false
+},
+{
+"name": "Tree 52",
+"file": "Pieces/Docks/Tree_52.png",
+"group": "Market",
+"x": 152,
+"y": 892,
+"order": 0,
+"sortY": 956,
+"hidden": false
+},
+{
+"name": "Tree 52",
+"file": "Pieces/Docks/Tree_52.png",
+"group": "Market",
+"x": 512,
+"y": 896,
+"order": 0,
+"sortY": 960,
+"hidden": false
+},
+{
+"name": "Tree 51",
+"file": "Pieces/Docks/Tree_51.png",
+"group": "Market",
+"x": 600,
+"y": 888,
+"order": 0,
+"sortY": 952,
+"hidden": false
+},
+{
+"name": "Tree 50",
+"file": "Pieces/Docks/Tree_50.png",
+"group": "Market",
+"x": 736,
+"y": 896,
+"order": 0,
+"sortY": 960,
+"hidden": false
+},
+{
+"name": "Tree 52",
+"file": "Pieces/Docks/Tree_52.png",
+"group": "Market",
+"x": 832,
+"y": 892,
+"order": 0,
+"sortY": 956,
+"hidden": false
+},
+{
+"name": "Tree 51",
+"file": "Pieces/Docks/Tree_51.png",
+"group": "Market",
+"x": 952,
+"y": 900,
+"order": 0,
+"sortY": 964,
+"hidden": false
+},
+{
+"name": "Shrub 10",
+"file": "Pieces/Docks/Shrub_10.png",
+"group": "Market",
+"x": 192,
+"y": 924,
+"order": 0,
+"sortY": 955,
+"hidden": false
+},
+{
+"name": "Shrub 10",
+"file": "Pieces/Docks/Shrub_10.png",
+"group": "Market",
+"x": 204,
+"y": 920,
+"order": 0,
+"sortY": 951,
+"hidden": false
+},
+{
+"name": "Shrub 10",
+"file": "Pieces/Docks/Shrub_10.png",
+"group": "Market",
+"x": 688,
+"y": 920,
+"order": 0,
+"sortY": 951,
+"hidden": false
+},
+{
+"name": "Shrub 11",
+"file": "Pieces/Docks/Shrub_11.png",
+"group": "Market",
+"x": 896,
+"y": 908,
+"order": 0,
+"sortY": 952,
+"hidden": false
+},
+{
+"name": "Flower Bush 6",
+"file": "Pieces/Docks/Flower_Bush_6.png",
+"group": "Market",
+"x": 552,
+"y": 916,
+"order": 0,
+"sortY": 932,
+"hidden": false
+},
+{
+"name": "Flower Bush 1",
+"file": "Pieces/Docks/Flower_Bush_1.png",
+"group": "Market",
+"x": 792,
+"y": 920,
+"order": 0,
+"sortY": 936,
+"hidden": false
+},
+{
+"name": "Container 2",
+"file": "Pieces/Docks/Container_2.png",
+"group": "Simo's freight yard",
+"x": 728,
+"y": 632,
+"order": 0,
+"sortY": 677,
+"hidden": false
+},
+{
+"name": "Barrel 3",
+"file": "Pieces/Docks/Barrel_3.png",
+"group": "Simo's freight yard",
+"x": 792,
+"y": 644,
+"order": 0,
+"sortY": 676,
+"hidden": false
+},
+{
+"name": "Stacked Material 2",
+"file": "Pieces/Docks/Stacked_Material_2.png",
+"group": "Simo's freight yard",
+"x": 824,
+"y": 644,
+"order": 0,
+"sortY": 692,
+"hidden": false
+},
+{
+"name": "Container 4",
+"file": "Pieces/Docks/Container_4.png",
+"group": "Simo's freight yard",
+"x": 888,
+"y": 646,
+"order": 0,
+"sortY": 691,
+"hidden": false
+},
+{
+"name": "Stacked Material 3",
+"file": "Pieces/Docks/Stacked_Material_3.png",
+"group": "Simo's freight yard",
+"x": 736,
+"y": 192,
+"order": 0,
+"sortY": 240,
+"hidden": false
+},
+{
+"name": "Scissor Lifter 2",
+"file": "Pieces/Docks/Scissor_Lifter_2.png",
+"group": "Simo's freight yard",
+"x": 851,
+"y": 652,
+"order": 0,
+"sortY": 732,
+"hidden": false
+},
+{
+"name": "Pier Crates 1",
+"file": "Pieces/Docks/Pier_Crates_1.png",
+"group": "Simo's freight yard",
+"x": 776,
+"y": 711,
+"order": 0,
+"sortY": 727,
+"hidden": false
+},
+{
+"name": "Pier Crates 2",
+"file": "Pieces/Docks/Pier_Crates_2.png",
+"group": "Simo's freight yard",
+"x": 792,
+"y": 716,
+"order": 0,
+"sortY": 732,
+"hidden": false
+},
+{
+"name": "Tool Box 1",
+"file": "Pieces/Docks/Tool_Box_1.png",
+"group": "Simo's freight yard",
+"x": 916,
+"y": 697,
+"order": 0,
+"sortY": 729,
+"hidden": false
+},
+{
+"name": "Pier Barrel 1",
+"file": "Pieces/Docks/Pier_Barrel_1.png",
+"group": "Simo's freight yard",
+"x": 904,
+"y": 715,
+"order": 0,
+"sortY": 731,
+"hidden": false
+},
+{
+"name": "Deck",
+"file": "Pieces/Deck.png",
+"group": "Canal",
+"x": 240,
+"y": 526,
+"order": -1,
+"sortY": 625,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 920,
+"order": 0,
+"sortY": 942,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 920,
+"order": 0,
+"sortY": 942,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 864,
+"order": 0,
+"sortY": 886,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 864,
+"order": 0,
+"sortY": 886,
+"hidden": false
+},
+{
+"name": "Pier Pole 1",
+"file": "Pieces/Docks/Pier_Pole_1.png",
+"group": "Canal",
+"x": 260,
+"y": 808,
+"order": 0,
+"sortY": 830,
+"hidden": false
+},
+{
+"name": "Pier Pole 2",
+"file": "Pieces/Docks/Pier_Pole_2.png",
+"group": "Canal",
+"x": 462,
+"y": 808,
+"order": 0,
+"sortY": 830,
+"hidden": false
+},
+{
+"name": "Bench 2",
+"file": "Pieces/Docks/Bench_2.png",
+"group": "Road end",
+"x": 6,
+"y": 502,
+"order": 0,
+"sortY": 533,
+"hidden": false
+}
+],
+"solids": [
+{
+"x": 0,
+"y": 0,
+"w": 1024,
+"h": 7,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 969,
+"w": 1024,
+"h": 7,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 0,
+"y": 0,
+"w": 7,
+"h": 976,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 1017,
+"y": 0,
+"w": 7,
+"h": 976,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 272,
+"y": 0,
+"w": 192,
+"h": 542,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 272,
+"y": 610,
+"w": 192,
+"h": 366,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 128,
+"y": 726,
+"w": 48,
+"h": 74,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 176,
+"y": 680,
+"w": 96,
+"h": 120,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 464,
+"y": 734,
+"w": 496,
+"h": 66,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 58,
+"y": 359,
+"w": 128,
+"h": 84,
+"owner": 1,
+"shadow": 2
+},
+{
+"x": 60,
+"y": 376,
+"w": 15,
+"h": 12,
+"owner": 2,
+"shadow": 3
+},
+{
+"x": 191,
+"y": 376,
+"w": 15,
+"h": 12,
+"owner": 3,
+"shadow": 3
+},
+{
+"x": 231,
+"y": 376,
+"w": 15,
+"h": 12,
+"owner": 4,
+"shadow": 3
+},
+{
+"x": 39,
+"y": 442,
+"w": 14,
+"h": 14,
+"owner": 6,
+"shadow": 1
+},
+{
+"x": 174,
+"y": 446,
+"w": 46,
+"h": 18,
+"owner": 7,
+"shadow": 1
+},
+{
+"x": 151,
+"y": 437,
+"w": 6,
+"h": 11,
+"owner": 9,
+"shadow": 1
+},
+{
+"x": 135,
+"y": 475,
+"w": 40,
+"h": 11,
+"owner": 10,
+"shadow": 1
+},
+{
+"x": 25,
+"y": 488,
+"w": 15,
+"h": 12,
+"owner": 11,
+"shadow": 3
+},
+{
+"x": 9,
+"y": 400,
+"w": 15,
+"h": 12,
+"owner": 12,
+"shadow": 3
+},
+{
+"x": 245,
+"y": 455,
+"w": 28,
+"h": 9,
+"owner": 13,
+"shadow": 1
+},
+{
+"x": 265,
+"y": 487,
+"w": 13,
+"h": 7,
+"owner": 14,
+"shadow": 1
+},
+{
+"x": 518,
+"y": 363,
+"w": 57,
+"h": 81,
+"owner": 39,
+"shadow": 0
+},
+{
+"x": 662,
+"y": 363,
+"w": 80,
+"h": 81,
+"owner": 40,
+"shadow": 0
+},
+{
+"x": 825,
+"y": 363,
+"w": 81,
+"h": 81,
+"owner": 41,
+"shadow": 0
+},
+{
+"x": 831,
+"y": 267,
+"w": 48,
+"h": 28,
+"owner": 42,
+"shadow": 1
+},
+{
+"x": 891,
+"y": 263,
+"w": 48,
+"h": 28,
+"owner": 43,
+"shadow": 1
+},
+{
+"x": 855,
+"y": 311,
+"w": 48,
+"h": 28,
+"owner": 44,
+"shadow": 1
+},
+{
+"x": 825,
+"y": 433,
+"w": 48,
+"h": 28,
+"owner": 45,
+"shadow": 1
+},
+{
+"x": 619,
+"y": 292,
+"w": 22,
+"h": 19,
+"owner": 46,
+"shadow": 1
+},
+{
+"x": 855,
+"y": 470,
+"w": 28,
+"h": 16,
+"owner": 47,
+"shadow": 1
+},
+{
+"x": 540,
+"y": 450,
+"w": 13,
+"h": 6,
+"owner": 48,
+"shadow": 1
+},
+{
+"x": 469,
+"y": 481,
+"w": 28,
+"h": 9,
+"owner": 49,
+"shadow": 1
+},
+{
+"x": 539,
+"y": 483,
+"w": 10,
+"h": 7,
+"owner": 50,
+"shadow": 1
+},
+{
+"x": 473,
+"y": 433,
+"w": 43,
+"h": 38,
+"owner": 51,
+"shadow": 0
+},
+{
+"x": 223,
+"y": 520,
+"w": 10,
+"h": 7,
+"owner": 52,
+"shadow": 1
+},
+{
+"x": 510,
+"y": 632,
+"w": 10,
+"h": 7,
+"owner": 53,
+"shadow": 1
+},
+{
+"x": 243,
+"y": 630,
+"w": 26,
+"h": 7,
+"owner": 54,
+"shadow": 1
+},
+{
+"x": 467,
+"y": 518,
+"w": 26,
+"h": 7,
+"owner": 55,
+"shadow": 1
+},
+{
+"x": 204,
+"y": 659,
+"w": 13,
+"h": 6,
+"owner": 56,
+"shadow": 1
+},
+{
+"x": 226,
+"y": 653,
+"w": 28,
+"h": 9,
+"owner": 57,
+"shadow": 1
+},
+{
+"x": 256,
+"y": 658,
+"w": 13,
+"h": 7,
+"owner": 58,
+"shadow": 1
+},
+{
+"x": 119,
+"y": 643,
+"w": 10,
+"h": 7,
+"owner": 59,
+"shadow": 1
+},
+{
+"x": 151,
+"y": 650,
+"w": 26,
+"h": 7,
+"owner": 60,
+"shadow": 1
+},
+{
+"x": 643,
+"y": 663,
+"w": 22,
+"h": 19,
+"owner": 61,
+"shadow": 1
+},
+{
+"x": 554,
+"y": 672,
+"w": 44,
+"h": 19,
+"owner": 62,
+"shadow": 1
+},
+{
+"x": 676,
+"y": 651,
+"w": 48,
+"h": 28,
+"owner": 63,
+"shadow": 1
+},
+{
+"x": 596,
+"y": 675,
+"w": 25,
+"h": 13,
+"owner": 64,
+"shadow": 1
+},
+{
+"x": 176,
+"y": 662,
+"w": 25,
+"h": 14,
+"owner": 65,
+"shadow": 1
+},
+{
+"x": 132,
+"y": 686,
+"w": 25,
+"h": 15,
+"owner": 66,
+"shadow": 1
+},
+{
+"x": 220,
+"y": 672,
+"w": 13,
+"h": 6,
+"owner": 67,
+"shadow": 1
+},
+{
+"x": 130,
+"y": 705,
+"w": 27,
+"h": 11,
+"owner": 68,
+"shadow": 1
+},
+{
+"x": 158,
+"y": 706,
+"w": 28,
+"h": 19,
+"owner": 70,
+"shadow": 1
+},
+{
+"x": 8,
+"y": 713,
+"w": 13,
+"h": 7,
+"owner": 84,
+"shadow": 1
+},
+{
+"x": 625,
+"y": 727,
+"w": 13,
+"h": 7,
+"owner": 85,
+"shadow": 1
+},
+{
+"x": 474,
+"y": 700,
+"w": 48,
+"h": 28,
+"owner": 86,
+"shadow": 1
+},
+{
+"x": 536,
+"y": 721,
+"w": 25,
+"h": 13,
+"owner": 87,
+"shadow": 1
+},
+{
+"x": 665,
+"y": 690,
+"w": 28,
+"h": 16,
+"owner": 88,
+"shadow": 1
+},
+{
+"x": 684,
+"y": 705,
+"w": 23,
+"h": 11,
+"owner": 90,
+"shadow": 1
+},
+{
+"x": 620,
+"y": 654,
+"w": 10,
+"h": 7,
+"owner": 92,
+"shadow": 1
+},
+{
+"x": 200,
+"y": 500,
+"w": 10,
+"h": 7,
+"owner": 93,
+"shadow": 1
+},
+{
+"x": 931,
+"y": 640,
+"w": 10,
+"h": 7,
+"owner": 94,
+"shadow": 1
+},
+{
+"x": 83,
+"y": 648,
+"w": 10,
+"h": 7,
+"owner": 95,
+"shadow": 1
+},
+{
+"x": 33,
+"y": 202,
+"w": 15,
+"h": 12,
+"owner": 96,
+"shadow": 3
+},
+{
+"x": 93,
+"y": 146,
+"w": 15,
+"h": 12,
+"owner": 97,
+"shadow": 3
+},
+{
+"x": 201,
+"y": 122,
+"w": 15,
+"h": 12,
+"owner": 98,
+"shadow": 3
+},
+{
+"x": 41,
+"y": 90,
+"w": 15,
+"h": 12,
+"owner": 99,
+"shadow": 3
+},
+{
+"x": 121,
+"y": 66,
+"w": 15,
+"h": 12,
+"owner": 100,
+"shadow": 3
+},
+{
+"x": 154,
+"y": 246,
+"w": 44,
+"h": 24,
+"owner": 101,
+"shadow": 1
+},
+{
+"x": 145,
+"y": 161,
+"w": 33,
+"h": 12,
+"owner": 102,
+"shadow": 1
+},
+{
+"x": 143,
+"y": 256,
+"w": 12,
+"h": 10,
+"owner": 103,
+"shadow": 1
+},
+{
+"x": 17,
+"y": 252,
+"w": 46,
+"h": 18,
+"owner": 104,
+"shadow": 1
+},
+{
+"x": 130,
+"y": 87,
+"w": 10,
+"h": 7,
+"owner": 105,
+"shadow": 1
+},
+{
+"x": 41,
+"y": 158,
+"w": 30,
+"h": 16,
+"owner": 106,
+"shadow": 1
+},
+{
+"x": 205,
+"y": 176,
+"w": 13,
+"h": 14,
+"owner": 107,
+"shadow": 1
+},
+{
+"x": 205,
+"y": 206,
+"w": 13,
+"h": 16,
+"owner": 108,
+"shadow": 1
+},
+{
+"x": 970,
+"y": 336,
+"w": 28,
+"h": 45,
+"owner": 109,
+"shadow": 1
+},
+{
+"x": 970,
+"y": 264,
+"w": 28,
+"h": 45,
+"owner": 110,
+"shadow": 1
+},
+{
+"x": 892,
+"y": 495,
+"w": 66,
+"h": 14,
+"owner": 111,
+"shadow": 1
+},
+{
+"x": 978,
+"y": 503,
+"w": 10,
+"h": 7,
+"owner": 112,
+"shadow": 1
+},
+{
+"x": 776,
+"y": 471,
+"w": 8,
+"h": 6,
+"owner": 113,
+"shadow": 1
+},
+{
+"x": 796,
+"y": 471,
+"w": 8,
+"h": 6,
+"owner": 114,
+"shadow": 1
+},
+{
+"x": 479,
+"y": 95,
+"w": 48,
+"h": 28,
+"owner": 115,
+"shadow": 1
+},
+{
+"x": 487,
+"y": 51,
+"w": 48,
+"h": 28,
+"owner": 116,
+"shadow": 1
+},
+{
+"x": 542,
+"y": 106,
+"w": 28,
+"h": 16,
+"owner": 117,
+"shadow": 1
+},
+{
+"x": 527,
+"y": 15,
+"w": 48,
+"h": 28,
+"owner": 118,
+"shadow": 1
+},
+{
+"x": 666,
+"y": 58,
+"w": 28,
+"h": 16,
+"owner": 119,
+"shadow": 1
+},
+{
+"x": 594,
+"y": 92,
+"w": 76,
+"h": 42,
+"owner": 120,
+"shadow": 2
+},
+{
+"x": 601,
+"y": 139,
+"w": 30,
+"h": 7,
+"owner": 121,
+"shadow": 1
+},
+{
+"x": 708,
+"y": 47,
+"w": 71,
+"h": 18,
+"owner": 122,
+"shadow": 1
+},
+{
+"x": 730,
+"y": 160,
+"w": 27,
+"h": 19,
+"owner": 123,
+"shadow": 1
+},
+{
+"x": 766,
+"y": 152,
+"w": 27,
+"h": 19,
+"owner": 124,
+"shadow": 1
+},
+{
+"x": 805,
+"y": 171,
+"w": 23,
+"h": 11,
+"owner": 125,
+"shadow": 1
+},
+{
+"x": 865,
+"y": 111,
+"w": 10,
+"h": 7,
+"owner": 126,
+"shadow": 1
+},
+{
+"x": 903,
+"y": 35,
+"w": 48,
+"h": 28,
+"owner": 127,
+"shadow": 1
+},
+{
+"x": 943,
+"y": 107,
+"w": 48,
+"h": 28,
+"owner": 128,
+"shadow": 1
+},
+{
+"x": 978,
+"y": 166,
+"w": 28,
+"h": 16,
+"owner": 129,
+"shadow": 1
+},
+{
+"x": 987,
+"y": 52,
+"w": 26,
+"h": 19,
+"owner": 130,
+"shadow": 1
+},
+{
+"x": 902,
+"y": 173,
+"w": 27,
+"h": 13,
+"owner": 131,
+"shadow": 1
+},
+{
+"x": 684,
+"y": 179,
+"w": 8,
+"h": 6,
+"owner": 132,
+"shadow": 1
+},
+{
+"x": 696,
+"y": 199,
+"w": 8,
+"h": 6,
+"owner": 133,
+"shadow": 1
+},
+{
+"x": 867,
+"y": 203,
+"w": 41,
+"h": 6,
+"owner": 134,
+"shadow": 1
+},
+{
+"x": 18,
+"y": 870,
+"w": 44,
+"h": 24,
+"owner": 135,
+"shadow": 1
+},
+{
+"x": 7,
+"y": 880,
+"w": 7,
+"h": 10,
+"owner": 136,
+"shadow": 1
+},
+{
+"x": 4,
+"y": 836,
+"w": 14,
+"h": 6,
+"owner": 137,
+"shadow": 1
+},
+{
+"x": 154,
+"y": 850,
+"w": 44,
+"h": 24,
+"owner": 139,
+"shadow": 1
+},
+{
+"x": 148,
+"y": 891,
+"w": 13,
+"h": 6,
+"owner": 140,
+"shadow": 1
+},
+{
+"x": 204,
+"y": 852,
+"w": 40,
+"h": 20,
+"owner": 141,
+"shadow": 1
+},
+{
+"x": 205,
+"y": 879,
+"w": 25,
+"h": 16,
+"owner": 142,
+"shadow": 1
+},
+{
+"x": 182,
+"y": 883,
+"w": 25,
+"h": 15,
+"owner": 143,
+"shadow": 1
+},
+{
+"x": 850,
+"y": 864,
+"w": 40,
+"h": 20,
+"owner": 144,
+"shadow": 1
+},
+{
+"x": 851,
+"y": 890,
+"w": 25,
+"h": 14,
+"owner": 145,
+"shadow": 1
+},
+{
+"x": 806,
+"y": 836,
+"w": 10,
+"h": 8,
+"owner": 146,
+"shadow": 1
+},
+{
+"x": 914,
+"y": 882,
+"w": 44,
+"h": 20,
+"owner": 147,
+"shadow": 1
+},
+{
+"x": 699,
+"y": 824,
+"w": 30,
+"h": 16,
+"owner": 148,
+"shadow": 1
+},
+{
+"x": 509,
+"y": 823,
+"w": 19,
+"h": 19,
+"owner": 149,
+"shadow": 1
+},
+{
+"x": 517,
+"y": 886,
+"w": 98,
+"h": 20,
+"owner": 150,
+"shadow": 1
+},
+{
+"x": 646,
+"y": 884,
+"w": 10,
+"h": 7,
+"owner": 151,
+"shadow": 1
+},
+{
+"x": 631,
+"y": 884,
+"w": 10,
+"h": 5,
+"owner": 152,
+"shadow": 1
+},
+{
+"x": 663,
+"y": 884,
+"w": 10,
+"h": 5,
+"owner": 153,
+"shadow": 1
+},
+{
+"x": 702,
+"y": 904,
+"w": 10,
+"h": 7,
+"owner": 154,
+"shadow": 1
+},
+{
+"x": 687,
+"y": 904,
+"w": 10,
+"h": 5,
+"owner": 155,
+"shadow": 1
+},
+{
+"x": 719,
+"y": 904,
+"w": 10,
+"h": 5,
+"owner": 156,
+"shadow": 1
+},
+{
+"x": 633,
+"y": 830,
+"w": 45,
+"h": 16,
+"owner": 157,
+"shadow": 1
+},
+{
+"x": 756,
+"y": 858,
+"w": 40,
+"h": 20,
+"owner": 158,
+"shadow": 1
+},
+{
+"x": 750,
+"y": 885,
+"w": 27,
+"h": 12,
+"owner": 159,
+"shadow": 1
+},
+{
+"x": 778,
+"y": 885,
+"w": 29,
+"h": 12,
+"owner": 160,
+"shadow": 1
+},
+{
+"x": 825,
+"y": 884,
+"w": 13,
+"h": 19,
+"owner": 161,
+"shadow": 1
+},
+{
+"x": 897,
+"y": 884,
+"w": 13,
+"h": 19,
+"owner": 162,
+"shadow": 1
+},
+{
+"x": 938,
+"y": 864,
+"w": 10,
+"h": 7,
+"owner": 163,
+"shadow": 1
+},
+{
+"x": 978,
+"y": 876,
+"w": 27,
+"h": 19,
+"owner": 164,
+"shadow": 1
+},
+{
+"x": 177,
+"y": 942,
+"w": 15,
+"h": 12,
+"owner": 165,
+"shadow": 3
+},
+{
+"x": 537,
+"y": 946,
+"w": 15,
+"h": 12,
+"owner": 166,
+"shadow": 3
+},
+{
+"x": 625,
+"y": 938,
+"w": 15,
+"h": 12,
+"owner": 167,
+"shadow": 3
+},
+{
+"x": 761,
+"y": 946,
+"w": 15,
+"h": 12,
+"owner": 168,
+"shadow": 3
+},
+{
+"x": 857,
+"y": 942,
+"w": 15,
+"h": 12,
+"owner": 169,
+"shadow": 3
+},
+{
+"x": 977,
+"y": 950,
+"w": 15,
+"h": 12,
+"owner": 170,
+"shadow": 3
+},
+{
+"x": 196,
+"y": 941,
+"w": 7,
+"h": 12,
+"owner": 171,
+"shadow": 1
+},
+{
+"x": 208,
+"y": 937,
+"w": 7,
+"h": 12,
+"owner": 172,
+"shadow": 1
+},
+{
+"x": 692,
+"y": 937,
+"w": 7,
+"h": 12,
+"owner": 173,
+"shadow": 1
+},
+{
+"x": 897,
+"y": 934,
+"w": 45,
+"h": 16,
+"owner": 174,
+"shadow": 1
+},
+{
+"x": 555,
+"y": 923,
+"w": 42,
+"h": 7,
+"owner": 175,
+"shadow": 1
+},
+{
+"x": 793,
+"y": 927,
+"w": 30,
+"h": 7,
+"owner": 176,
+"shadow": 1
+},
+{
+"x": 735,
+"y": 647,
+"w": 48,
+"h": 28,
+"owner": 177,
+"shadow": 1
+},
+{
+"x": 794,
+"y": 658,
+"w": 28,
+"h": 16,
+"owner": 178,
+"shadow": 1
+},
+{
+"x": 829,
+"y": 672,
+"w": 24,
+"h": 19,
+"owner": 179,
+"shadow": 1
+},
+{
+"x": 895,
+"y": 661,
+"w": 48,
+"h": 28,
+"owner": 180,
+"shadow": 1
+},
+{
+"x": 741,
+"y": 220,
+"w": 22,
+"h": 19,
+"owner": 181,
+"shadow": 1
+},
+{
+"x": 853,
+"y": 712,
+"w": 44,
+"h": 19,
+"owner": 182,
+"shadow": 1
+},
+{
+"x": 777,
+"y": 719,
+"w": 13,
+"h": 6,
+"owner": 183,
+"shadow": 1
+},
+{
+"x": 793,
+"y": 724,
+"w": 13,
+"h": 6,
+"owner": 184,
+"shadow": 1
+},
+{
+"x": 921,
+"y": 716,
+"w": 23,
+"h": 11,
+"owner": 185,
+"shadow": 1
+},
+{
+"x": 906,
+"y": 722,
+"w": 11,
+"h": 7,
+"owner": 186,
+"shadow": 1
+},
+{
+"x": 649,
+"y": 467,
+"w": 118,
+"h": 29,
+"owner": 0,
+"shadow": 0
+},
+{
+"x": 10,
+"y": 521,
+"w": 40,
+"h": 11,
+"owner": 194,
+"shadow": 1
+}
+],
+"wood": [
+{
+"x": 240,
+"y": 0,
+"w": 32,
+"h": 528
+},
+{
+"x": 464,
+"y": 0,
+"w": 32,
+"h": 528
+},
+{
+"x": 0,
+"y": 624,
+"w": 64,
+"h": 192
+},
+{
+"x": 960,
+"y": 624,
+"w": 64,
+"h": 192
+},
+{
+"x": 64,
+"y": 800,
+"w": 176,
+"h": 16
+},
+{
+"x": 496,
+"y": 800,
+"w": 464,
+"h": 16
+},
+{
+"x": 240,
+"y": 800,
+"w": 32,
+"h": 176
+},
+{
+"x": 464,
+"y": 800,
+"w": 32,
+"h": 176
+},
+{
+"x": 240,
+"y": 624,
+"w": 32,
+"h": 56
+},
+{
+"x": 464,
+"y": 688,
+"w": 496,
+"h": 48
+},
+{
+"x": 64,
+"y": 664,
+"w": 112,
+"h": 64
+},
+{
+"x": 240,
+"y": 528,
+"w": 256,
+"h": 96
+}
+],
+"anchors": [
+{
+"name": "Bridge",
+"x": 368,
+"y": 576
+},
+{
+"name": "BridgeWest",
+"x": 229,
+"y": 576
+},
+{
+"name": "BridgeEast",
+"x": 507,
+"y": 576
+},
+{
+"name": "Barge",
+"x": 368,
+"y": 576
+},
+{
+"name": "GinoDoor",
+"x": 88,
+"y": 456
+},
+{
+"name": "GinoArrival",
+"x": 88,
+"y": 488
+},
+{
+"name": "Thermos",
+"x": 165,
+"y": 459
+},
+{
+"name": "SquareRoad",
+"x": 104,
+"y": 958
+},
+{
+"name": "FromSquare",
+"x": 104,
+"y": 923
+},
+{
+"name": "Fisherman",
+"x": 258,
+"y": 858
+},
+{
+"name": "PierSign",
+"x": 86,
+"y": 659
+},
+{
+"name": "Truck",
+"x": 709,
+"y": 498
+},
+{
+"name": "Simo",
+"x": 619,
+"y": 493
+},
+{
+"name": "Clipboard",
+"x": 586,
+"y": 496
+},
+{
+"name": "OldRoad",
+"x": 1005,
+"y": 576
+},
+{
+"name": "FromOld",
+"x": 968,
+"y": 576
+}
+]
+}
