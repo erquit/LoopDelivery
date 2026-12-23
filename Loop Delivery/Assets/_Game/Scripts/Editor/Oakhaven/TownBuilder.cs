@@ -135,13 +135,6 @@ namespace Oakhaven.EditorTools
             player.AddComponent<SortingGroup>();
             player.GetComponent<Rigidbody2D>().collisionDetectionMode = CollisionDetectionMode2D.Continuous;
             host.player = player.GetComponent<PlayerController>();
-            var board = new GameObject("Borrowed board").AddComponent<SpriteRenderer>();
-            board.transform.SetParent(player.transform, false);
-            board.sprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/_Game/Sprites/DistrictMorning/Nico Board.png");
-            board.sortingOrder = -1;
-            board.enabled = false;
-            host.player.SetBoardArt(board, board.sprite,
-                AssetDatabase.LoadAssetAtPath<Sprite>("Assets/_Game/Sprites/DistrictMorning/Nico Board Vertical.png"));
             foreach (var component in player.GetComponents<Component>())
                 if (component && PrefabUtility.IsPartOfPrefabInstance(component))
                     PrefabUtility.RecordPrefabInstancePropertyModifications(component);
