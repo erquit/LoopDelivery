@@ -12,9 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1e2097dc7ab2f74da6a0ca6d7e19f88, type: 3}
   m_Name: Route
   m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.TownSettings
-  walk: 3.5
-  skate: 4.75
-  cycle: 6
+  walk: 5
+  skate: 7
+  cycle: 10
   gameMinutesPerSecond: 1.14
   start: 420
   fire: 450
