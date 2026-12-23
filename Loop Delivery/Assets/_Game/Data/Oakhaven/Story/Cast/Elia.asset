@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Elia
   portrait: {fileID: -1972246320, guid: 182d449b35c32974a8a8c99389c58db3, type: 3}
+  portraitOffset: {x: 0, y: 3.5}

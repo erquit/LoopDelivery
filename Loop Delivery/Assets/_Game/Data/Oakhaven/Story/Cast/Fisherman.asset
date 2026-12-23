@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Fisherman
   portrait: {fileID: -399884383, guid: ac4703c332390dc418371fccb72fff2d, type: 3}
+  portraitOffset: {x: 0, y: 3.5}

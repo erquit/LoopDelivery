@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Ada
   portrait: {fileID: -593409950, guid: 88b563ef52c24cf4282f4ed699456b67, type: 3}
+  portraitOffset: {x: 0, y: 4}

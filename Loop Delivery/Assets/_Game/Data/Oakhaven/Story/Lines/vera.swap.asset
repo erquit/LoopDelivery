@@ -17,8 +17,8 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 0de022d99284e0b47b1c5f8bad4b0ab1, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Another Oakhaven Express courier? Monday's temp scrambled three deliveries
-      on this lane before he quit.
+    text: Oh, you're new. I watched the last courier go down this lane on Monday.
+      Three doorsteps, three wrong boxes.
     predictionText: Seeds to Elia, paint to Marco, clock tools back to you. Then
       the ledger?
     predictionSkipLines: 2

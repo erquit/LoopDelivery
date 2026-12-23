@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Rosa
   portrait: {fileID: -1102965884, guid: 15f911ebf56a77a4caa87c939ebaf60f, type: 3}
+  portraitOffset: {x: 0, y: 0.5}

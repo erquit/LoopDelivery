@@ -9,6 +9,7 @@ namespace Oakhaven
         bool Available(TownPoint point)
         {
             if (Run.Part == DayPart.Closing) return point.id == "Parcel";
+            if (point.id == "WallOfShame") return true;
             if (point.id == "Bike") return !Game.player.HasBike && (!Run.Wednesday || Knows(Note.Bicycle));
             if (Run.Wednesday)
                 return point.IsExit || point.id is "Counter" or "Rosa" or "Marta" or "Ivo" or "Nico" or
@@ -66,6 +67,7 @@ namespace Oakhaven
         {
             if (Sequencing || BookOpen || !Available(p)) return true;
             if (Run.Part == DayPart.Closing) { Begin(FirstParcel()); return true; }
+            if (p.id == "WallOfShame") { Begin(Say("office.wall")); return true; }
             if (Run.Wednesday)
             {
                 if (p.IsExit) return false;

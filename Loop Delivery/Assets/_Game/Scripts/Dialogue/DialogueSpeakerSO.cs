@@ -7,4 +7,6 @@ public class DialogueSpeakerSO : ScriptableObject
 {
     public string displayName;
     public Sprite portrait;
+    [Tooltip("Offset in sprite pixels that centers the visible artwork inside the dialogue frame.")]
+    public Vector2 portraitOffset;
 }

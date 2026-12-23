@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Arthur
   portrait: {fileID: -1822364728, guid: 42518da049ae62f46941babecdb02e23, type: 3}
+  portraitOffset: {x: 0, y: 5}

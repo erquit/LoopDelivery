@@ -43,6 +43,13 @@
                        "file":  "Shelves.png"
                    },
                    {
+                       "name":  "WallOfShame",
+                       "x":  206,
+                       "y":  22,
+                       "order":  -85,
+                       "file":  "WallOfShame.png"
+                   },
+                   {
                        "name":  "Chair",
                        "x":  187,
                        "y":  71,
@@ -264,6 +271,11 @@
                     {
                         "name":  "Counter",
                         "x":  192,
+                        "y":  125
+                    },
+                    {
+                        "name":  "WallOfShame",
+                        "x":  232,
                         "y":  125
                     },
                     {

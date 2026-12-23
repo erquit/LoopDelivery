@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NotebookEntryDataSO
   entryID: 213
   entryTitle: "Arthur Finch \xB7 Clock Tower"
-  entryDescription: Beppe can release #0000 at the depot. Arthur is waiting for a
-    replacement mainspring.
+  entryDescription: Monday's courier tore Arthur's address off #0000. Pick up his
+    replacement mainspring from Beppe at the depot.
   clues: []
   leadsTo: []

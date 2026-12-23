@@ -17,11 +17,12 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: First-day jitters, new kid? Take a breath. Monday's temp quit before dinner,
-      so expect a few mix-ups out there.
-    predictionText: Four parcels. Valve on top. Bakery past the fountain.
+    text: Easy, kid. The courier before you mixed up three deliveries and tore the
+      address off #0000. All before dinner on Monday.
+    predictionText: Monday's mess, my route. Four parcels. Rosa's valve first.
     predictionSkipLines: 1
-    predictionReply: "Look at you\u2014been practicing in the mirror? Here you go."
+    predictionReply: And here I thought I'd have to give the whole speech. Off you
+      go!
   - speakerProfile: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}

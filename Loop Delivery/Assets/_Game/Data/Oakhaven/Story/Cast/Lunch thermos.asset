@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Lunch thermos
   portrait: {fileID: 21300000, guid: f90c1898ea8574b40a33a7498d682c3d, type: 3}
+  portraitOffset: {x: -0.5, y: 0}

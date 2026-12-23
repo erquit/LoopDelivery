@@ -21,7 +21,7 @@ MonoBehaviour:
       for the morning barge."
     predictionText: Bridge up at {up}, down at {down}. Trouble in Old Town?
     predictionSkipLines: 1
-    predictionReply: Aye. The repairer says the courier mixed up her street.
+    predictionReply: Aye. The repairer says Monday's courier mixed up her street.
   - speakerProfile: {fileID: 11400000, guid: 83d0ec15d92724b4f93f8e58c60c72a9, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}

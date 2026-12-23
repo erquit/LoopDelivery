@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Marta
   portrait: {fileID: 289571996, guid: 07f71ddf1a7ea614894c9d1770e20a20, type: 3}
+  portraitOffset: {x: 0, y: 5}

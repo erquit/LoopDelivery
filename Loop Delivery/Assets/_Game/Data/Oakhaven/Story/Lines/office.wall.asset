@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35cbc7aecc2bd114c9bb363a855a3689, type: 3}
+  m_Name: office.wall
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueDataSO
+  defaultSpeaker: {fileID: 11400000, guid: 99c507cd40b1a4749bc22e791a573137, type: 2}
+  lines:
+  - speakerProfile: {fileID: 11400000, guid: 99c507cd40b1a4749bc22e791a573137, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: "<b>Monday's courier</b> \u2022 Three parcels at the wrong doors. One address
+      torn off. Quit before dinner."
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: b3ffdd6cbcf109e4894f00c41492200b, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: Did he at least deliver the photo?
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  - speakerProfile: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
+    speaker: 
+    portraitOverride: {fileID: 0}
+    text: He did. To the bakery.
+    predictionText: 
+    predictionSkipLines: 0
+    predictionReply: 
+  returnText: 
+  continueCaption: 
+  cancelCaption: 
+  optionalActionLabel: 
+  hidePortrait: 0

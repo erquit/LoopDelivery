@@ -77,19 +77,22 @@ Transportation upgrades increase movement speed along existing roads and enable 
 ## Characters (Prototype, work in progress) ##
 
 1. **The Courier (Player Character):** A summer intern at Oakhaven Express. Retains memories across loops because they held **Parcel #0000** during the initial midnight blast.
-2. **??? (The Depot Boss - Depot):** Hands out daily delivery manifests inside the Depot. Believes every loop is the player's first day on the job.
-3. **Arthur (The Scientist / Watchmaker):** A recluse inside the Hilltop Observatory whose malfunctioning time machine trapped Oakhaven in a loop. Because his memory resets every morning, the player must bring him **Parcel #0000** before 00:00.
+2. **Beppe (Postmaster)** briefs the player each morning. His Wall of Shame hangs behind the post office counter.
+3. **Arthur Finch (Watchmaker)** needs the replacement mainspring in **Parcel #0000** before the Clock Tower test.
+4. **Monday’s courier** left three parcels at the wrong doors in Old Town and tore the address off **#0000** before quitting. His photo is on the Wall of Shame.
 
 ---
 
 ## Story ##
 
 ### Backstory & Premise ###
-Oakhaven’s eccentric scientist, Arthur, built an experimental temporal device inside the Hilltop Observatory. However, the machine was activated without its core **Chronos Stabilizer**—a high-tech component stuck in transit inside an unclaimed box (**Parcel #0000**) at the Oakhaven Express Depot with a faded label. At 00:00, the machine malfunctioned, releasing a lethal fog that resets the town to 07:00 AM every day. Because the player was holding **Parcel #0000** when the shockwave hit, they are the only person in town who remembers previous loops.
+On Monday, the previous courier caught the address label of **Parcel #0000** in his bag zipper. He returned the parcel to Oakhaven Express with only the sender’s mark intact. When the player starts on Tuesday, Beppe explains what happened. Finding the intended recipient is still up to the player.
+
+The parcel contains the replacement mainspring that keeps the tower clock from winding backwards at midnight. Without it, the clock resets Oakhaven to 07:00 on Tuesday. The player remembers each loop because they were holding **#0000** at the first reset.
 
 ### The Two Endings ###
 * **Ending 1 — Normal Ending ("Clocking Out Early"):** Using the unlocked Bicycle and shortcuts, the player completes all standard daily deliveries across the town in a single loop and clocks out at the Depot before 00:00. The player leaves town early and survives, while Oakhaven resets behind them.
-* **Ending 2 — True Ending ("The Final Delivery"):** Across multiple loops, the player uncovers ??? hidden clues that decode the faded address label on **Parcel #0000**. On the final "Perfect Day" run, the player unlocks Locker #0000, mounts the Bicycle, opens the shortcuts, and delivers the Chronos Stabilizer to Arthur at the Observatory before 00:00, fixing the machine and stopping the loop permanently.
+* **Ending 2 — True Ending ("The Final Delivery")** follows the player’s repair of Monday’s route. After the three Old Town parcels reach their owners, Vera checks the Meridian House ledger and identifies Arthur Finch as the recipient of **#0000**. Beppe rewrites the label. The player brings Arthur the mainspring before the clock test and flips the stabilizer switch, allowing Wednesday to arrive.
 
 ---
 

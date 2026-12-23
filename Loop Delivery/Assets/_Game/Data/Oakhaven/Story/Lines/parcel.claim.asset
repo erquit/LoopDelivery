@@ -25,7 +25,8 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Clock Tower, eh? Give me a second to write his name on it. All yours, kid.
+    text: Arthur Finch. There, I've put back the name Monday's courier tore off.
+      You got this one right, kid.
     predictionText: 
     predictionSkipLines: 0
     predictionReply: 

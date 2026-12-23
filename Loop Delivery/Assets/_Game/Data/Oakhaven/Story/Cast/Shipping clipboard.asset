@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Shipping clipboard
   portrait: {fileID: 21300000, guid: e6e36a635f9a59f4a9d3feeb6116fbe6, type: 3}
+  portraitOffset: {x: 0.5, y: -0.5}

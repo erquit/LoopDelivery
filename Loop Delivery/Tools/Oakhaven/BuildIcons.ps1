@@ -200,9 +200,10 @@ public static class OakhavenIcons {
         L('y',6,6,17,21,8);L('w',2,6,15,13,11);
         for(int i=0;i<3;i++){L('b',3,7+5*i,15-3*i,11+5*i,21-3*i);L('p',1,6+5*i,15-3*i,10+5*i,21-3*i);}
         Save("Roll");
+        // Front idle cell of ExpressCourier, from cap to chin.
         using(Bitmap player=new Bitmap(courier)){
             for(int y=0;y<16;y++)for(int x=0;x<16;x++){
-                Color pixel=player.GetPixel(8+x,2+y);
+                Color pixel=player.GetPixel(10+x,11+y);
                 for(int j=0;j<2;j++)for(int i=0;i<2;i++)im.SetPixel(2*x+i,2*y+j,pixel);
             }
         }
@@ -228,7 +229,7 @@ public static class OakhavenIcons {
 }
 '@
 }
-[OakhavenIcons]::Build($target, "$game/Assets/_Game/Sprites/FigmaImports/Courier_SpriteSheet.png")
+[OakhavenIcons]::Build($target, "$game/Assets/_Game/Sprites/ExpressCourier.png")
 if ($PreviewPath) {
     $out = [IO.Path]::GetFullPath($PreviewPath)
     [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($out))

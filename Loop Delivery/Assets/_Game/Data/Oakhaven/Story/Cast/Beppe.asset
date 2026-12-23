@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Beppe
   portrait: {fileID: 1730883146, guid: d4a85615764b9ae44be85428743e0a05, type: 3}
+  portraitOffset: {x: 0, y: 2.5}

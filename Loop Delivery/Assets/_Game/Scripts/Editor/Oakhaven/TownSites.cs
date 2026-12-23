@@ -187,6 +187,9 @@ namespace Oakhaven.EditorTools
                     named["Chair"].SetParent(counter,true);
                     Person("Beppe",interactive:false,map:false);
                     Stop("Counter","Beppe · Counter","Talk to Beppe",2.3f);
+                    named["WallOfShame"].SetParent(counter,true);
+                    points["WallOfShame"].transform.SetParent(counter,true);
+                    Stop("WallOfShame","Wall of Shame","Read the Wall of Shame",1.65f,false).promptHeight = 3.2f;
                     named["Parcel"].SetParent(Site("Parcel shelf","LeftStand","Parcel"),true);
                     named["Board"].SetParent(Site("Lost property","RightStand","Board"),true);
                     Stop("Parcel","Unclaimed parcel","Examine parcel #0000");

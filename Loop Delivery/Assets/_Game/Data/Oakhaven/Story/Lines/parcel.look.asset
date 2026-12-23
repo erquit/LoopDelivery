@@ -24,8 +24,8 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: 4496ce5ed1f67ab468a765c51dc277dd, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: Been sitting there since yesterday afternoon. Can't send it out until someone
-      figures out whose it is.
+    text: Monday's courier caught the label in his bag zipper. He brought the box
+      back. Never did find the other half.
     predictionText: 
     predictionSkipLines: 0
     predictionReply: 

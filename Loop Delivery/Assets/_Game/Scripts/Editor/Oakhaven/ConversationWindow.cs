@@ -352,6 +352,7 @@ namespace Oakhaven.EditorTools
         {
             "opening" => "At closing time, the courier examines the torn label.",
             "briefing" => "Beppe hands out the morning deliveries.",
+            "office.wall" => "Read the Wall of Shame at the right side of the post office counter after dawn.",
             "wake.first" => "The first morning after closing up.",
             "wake.fire" => "At dawn after the bakery fire.",
             "wake.roll" => "At dawn after saving the oven.",

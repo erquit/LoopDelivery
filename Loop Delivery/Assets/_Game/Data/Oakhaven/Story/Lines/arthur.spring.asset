@@ -25,7 +25,8 @@ MonoBehaviour:
   - speakerProfile: {fileID: 11400000, guid: b3ffdd6cbcf109e4894f00c41492200b, type: 2}
     speaker: 
     portraitOverride: {fileID: 0}
-    text: So that's what's been resetting Tuesday.
+    text: So when Monday's courier tore off your address, the spring never got here.
+      That's why Tuesday kept starting over.
     predictionText: 
     predictionSkipLines: 0
     predictionReply: 
@@ -37,5 +38,8 @@ MonoBehaviour:
     predictionText: 
     predictionSkipLines: 0
     predictionReply: 
+  returnText: 
+  continueCaption: 
+  cancelCaption: 
   optionalActionLabel: 
   hidePortrait: 0

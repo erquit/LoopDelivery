@@ -168,6 +168,7 @@ MonoBehaviour:
   verb: Leave for Fountain Square
   radius: 1.8
   interactable: 1
+  promptHeight: 0
   leadsTo: Main
   arrival: DepotArrival
   showOnMap: 1
@@ -606,6 +607,97 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!1 &142939087
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 142939088}
+  - component: {fileID: 142939089}
+  m_Layer: 0
+  m_Name: WallOfShame
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &142939088
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142939087}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.40625, y: 5.1875, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 917284675}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &142939089
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 142939087}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: -1085
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 21300000, guid: e6206494ee693c04198fa0c17f8d40c8, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 3.0625, y: 2.5}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!1 &229554027
 GameObject:
   m_ObjectHideFlags: 0
@@ -871,6 +963,7 @@ MonoBehaviour:
   verb: 
   radius: 1.65
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -1801,6 +1894,7 @@ MonoBehaviour:
   verb: Examine parcel #0000
   radius: 1.65
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 1
@@ -2047,6 +2141,7 @@ MonoBehaviour:
   verb: 
   radius: 1.78
   interactable: 0
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 0
@@ -2085,6 +2180,8 @@ Transform:
   - {fileID: 868494684}
   - {fileID: 429965898}
   - {fileID: 142486280}
+  - {fileID: 142939088}
+  - {fileID: 1824187263}
   m_Father: {fileID: 743141966}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1025643154
@@ -2114,7 +2211,7 @@ Transform:
   m_GameObject: {fileID: 1025643154}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 6.375, y: -4.5, z: 0}
+  m_LocalPosition: {x: 6.52, y: -4.48, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2948,6 +3045,7 @@ MonoBehaviour:
   verb: Check lost property
   radius: 1.65
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 1
@@ -3375,6 +3473,7 @@ MonoBehaviour:
   - {fileID: 233770134}
   - {fileID: 1025643155}
   - {fileID: 1590315650}
+  - {fileID: 142939088}
   boardwalks: []
 --- !u!4 &1537711240
 Transform:
@@ -3845,6 +3944,60 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.8125, y: 1.125}
   m_EdgeRadius: 0
+--- !u!1 &1824187262
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1824187263}
+  - component: {fileID: 1824187264}
+  m_Layer: 0
+  m_Name: Wall of Shame
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1824187263
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1824187262}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.5, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 917284675}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1824187264
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1824187262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11bc9e0c40e1b9a4dbac402806a5e3ad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Oakhaven.TownPoint
+  id: WallOfShame
+  label: Wall of Shame
+  verb: Read the Wall of Shame
+  radius: 1.65
+  interactable: 1
+  promptHeight: 3.2
+  leadsTo: 
+  arrival: 
+  showOnMap: 0
+  hidden: 0
 --- !u!1 &1826302997
 GameObject:
   m_ObjectHideFlags: 0
@@ -4281,6 +4434,7 @@ MonoBehaviour:
   verb: Talk to Beppe
   radius: 2.3
   interactable: 1
+  promptHeight: 0
   leadsTo: 
   arrival: 
   showOnMap: 1

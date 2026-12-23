@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Teo
   portrait: {fileID: 1512889632, guid: b71c36648af5fde4f94977b022c7908f, type: 3}
+  portraitOffset: {x: 0, y: 4.5}

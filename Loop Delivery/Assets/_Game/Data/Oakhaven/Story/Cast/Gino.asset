@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Gino
   portrait: {fileID: -2063538813, guid: 20b08ef577ed9c345b0a18e5f3792e54, type: 3}
+  portraitOffset: {x: 0, y: 4.5}

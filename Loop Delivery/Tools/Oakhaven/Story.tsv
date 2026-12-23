@@ -2,10 +2,13 @@ id	speaker	text	prediction	reply	skip
 opening	You	Who were you meant for?
 opening	Torn label	#0000 — … House. A sun rising over three waves in the top-left corner.
 wake.first	You	Seven? Wait—I was just closing up.
-briefing	Beppe	First-day jitters, new kid? Take a breath. Monday's temp quit before dinner, so expect a few mix-ups out there.	Four parcels. Valve on top. Bakery past the fountain.	Look at you—been practicing in the mirror? Here you go.	1
+briefing	Beppe	Easy, kid. The courier before you mixed up three deliveries and tore the address off #0000. All before dinner on Monday.	Monday's mess, my route. Four parcels. Rosa's valve first.	And here I thought I'd have to give the whole speech. Off you go!	1
 briefing	Beppe	Four parcels for the square. Get that valve to Rosa <b>before {fire}</b>. Her bakery's <b>past the fountain, on the left</b>. The fishing reel's for Gino at Canal Docks.
 parcel.look	You	The whole name's ripped off. Just this sun mark in the corner.
-parcel.look	Beppe	Been sitting there since yesterday afternoon. Can't send it out until someone figures out whose it is.
+parcel.look	Beppe	Monday's courier caught the label in his bag zipper. He brought the box back. Never did find the other half.
+office.wall	Wall of Shame	<b>Monday's courier</b> • Three parcels at the wrong doors. One address torn off. Quit before dinner.
+office.wall	You	Did he at least deliver the photo?
+office.wall	Beppe	He did. To the bakery.
 board.unknown	Beppe	The blue skateboard? Monday's temp left the tag blank. Bring me the owner's name and a description.
 board.borrow	Beppe	That blue board? I'll need the owner's name and a description.	Nico's. Blue, three scratches, crooked sun.	Right you are. He says couriers can borrow it.	2
 board.borrow	You	It's Nico's board. Blue deck, three scratches near the tail and a crooked sun sticker.
@@ -39,7 +42,7 @@ wake.tower	You	Meridian House sent it. Grab #0000, beat the drawbridge and reach
 office.again	Beppe	Checking in? Four signatures from the square and I can stamp your shift card.
 parcel.again	Beppe	Still looking at that sun? Try asking around the square. Someone's bound to know it.
 parcel.claim	You	Found the recipient—Arthur Finch at the Clock Tower. Meridian House checked Monday's outgoing book.
-parcel.claim	Beppe	Clock Tower, eh? Give me a second to write his name on it. All yours, kid.
+parcel.claim	Beppe	Arthur Finch. There, I've put back the name Monday's courier tore off. You got this one right, kid.
 parcel.held	Beppe	It's in your bag, kid. Give my regards to Arthur.
 board.hint	Beppe	Still no name? Try the fountain. There's usually a kid there doing tricks.
 board.held	You	I've got Nico's board. I can ride it with C.
@@ -74,7 +77,7 @@ ada.gelato	Ada	Oh, bless him—and bless you! Take this <b>lemon gelato</b> back
 ada.wait	Ada	Back for a spoon? Here. Teo's at the coffee stall.
 ada.thanks	Ada	Thanks again! That sun you drew is on the cargo boxes at Canal Docks. We get our lemons there.
 fountain	You	There's a penny sitting right on the spout. Someone's wish is getting a good wash.
-fisherman	Fisherman	Mind the bell, kid—the drawbridge lifts from <b>{up} to {down}</b> for the morning barge.	Bridge up at {up}, down at {down}. Trouble in Old Town?	Aye. The repairer says the courier mixed up her street.	1
+fisherman	Fisherman	Mind the bell, kid—the drawbridge lifts from <b>{up} to {down}</b> for the morning barge.	Bridge up at {up}, down at {down}. Trouble in Old Town?	Aye. The repairer says Monday's courier mixed up her street.	1
 fisherman	Fisherman	The repairer from Old Town looked frantic today. Said yesterday's courier mixed up her whole street.
 fisherman.again	Fisherman	Back already? Bridge goes up at {up}, down at {down}. Fish keep their own hours.
 bridge	Bridge notice	Morning barge crossing. Drawbridge raised from <b>{up} to {down}</b>.
@@ -100,7 +103,7 @@ simo.sign	Simo	He'll know who it's from. That sun over three waves you're asking
 simo.signed	Simo	Thanks again for lunch. Give Gino that photo back, will you?
 clipboard	Shipping clipboard	Sun over three waves — <b>Meridian House</b>, Old Town.
 clipboard.again	You	Same sun, same three waves. Meridian House in Old Town.
-vera.swap	Vera	Another Oakhaven Express courier? Monday's temp scrambled three deliveries on this lane before he quit.	Seeds to Elia, paint to Marco, clock tools back to you. Then the ledger?	Exactly. Here are the seeds.	2
+vera.swap	Vera	Oh, you're new. I watched the last courier go down this lane on Monday. Three doorsteps, three wrong boxes.	Seeds to Elia, paint to Marco, clock tools back to you. Then the ledger?	Exactly. Here are the seeds.	2
 vera.swap	Vera	I've got Elia's <b>flower seeds</b> and my clock tools are missing. Marco's looking for his paint cans, too.
 vera.swap	Vera	Here, take the seeds. Get all three boxes to the right people and I'll check my ledger for your torn parcel.
 vera.wait	Vera	Still sorting it out? Elia needs seeds, Marco needs paint and I need my clock tools.
@@ -131,7 +134,7 @@ arthur.wait	Arthur	Oakhaven Express? I'm expecting a mainspring from Meridian Ho
 arthur.hint	Arthur	Back empty-handed? Ask your postmaster for the parcel. Arthur Finch, Clock Tower. I lock up at {cutoff}.
 arthur.deliver	Arthur	There you are! Thank goodness—come inside for just a second.
 arthur.spring	Arthur	There. This tiny mainspring is the only thing that keeps the tower clock from winding itself backwards at midnight.
-arthur.spring	You	So that's what's been resetting Tuesday.
+arthur.spring	You	So when Monday's courier tore off your address, the spring never got here. That's why Tuesday kept starting over.
 arthur.spring	Arthur	See that downward curve on the blue console? Flip the <b>stabilizer switch</b> for me—you earned it.
 arthur.switch	Arthur	Go on. The switch on the blue console. I'll watch the hands.
 console	Signed receipt	Received — #0000 — Arthur Finch, watchmaker.

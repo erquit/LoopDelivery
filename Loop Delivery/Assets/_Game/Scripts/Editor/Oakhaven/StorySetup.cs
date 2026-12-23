@@ -17,6 +17,45 @@ namespace Oakhaven.EditorTools
     {
         const string Root = Data + "Story/";
 
+        [MenuItem("Tools/Loop Delivery/Center dialogue portraits")]
+        public static void CenterPortraits()
+        {
+            CheckClean();
+            foreach (string guid in AssetDatabase.FindAssets("t:DialogueSpeakerSO", new[] { Root + "Cast" }))
+            {
+                var speaker = AssetDatabase.LoadAssetAtPath<DialogueSpeakerSO>(AssetDatabase.GUIDToAssetPath(guid));
+                var offset = PortraitOffset(speaker.portrait);
+                if (offset == speaker.portraitOffset) continue;
+                speaker.portraitOffset = offset;
+                EditorUtility.SetDirty(speaker);
+                AssetDatabase.SaveAssetIfDirty(speaker);
+            }
+        }
+
+        // Measure the PNG once in the editor. Runtime sprite sheets can stay non-readable.
+        static Vector2 PortraitOffset(Sprite sprite)
+        {
+            if (!sprite) return Vector2.zero;
+            var image = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+            try
+            {
+                string path = AssetDatabase.GetAssetPath(sprite);
+                if (!image.LoadImage(File.ReadAllBytes(path)))
+                    throw new InvalidDataException("Cannot read portrait " + path);
+                Rect frame = sprite.rect;
+                Vector2 min = frame.max, max = frame.min;
+                for (int y = (int)frame.yMin; y < frame.yMax; y++)
+                for (int x = (int)frame.xMin; x < frame.xMax; x++)
+                {
+                    if (image.GetPixel(x, y).a == 0) continue;
+                    min = Vector2.Min(min, new Vector2(x, y));
+                    max = Vector2.Max(max, new Vector2(x + 1, y + 1));
+                }
+                return frame.center - (min + max) * .5f;
+            }
+            finally { UnityEngine.Object.DestroyImmediate(image); }
+        }
+
         public static string Install()
         {
             CheckClean();
@@ -91,12 +130,14 @@ namespace Oakhaven.EditorTools
                 string file = "Cast/" + name;
                 if (File.Exists(Art + file + ".png")) profile.portrait = ArtLibrary.Frames(file)[0];
                 else if (name == "You") profile.portrait = ArtLibrary.Sprite("Icons/Courier");
+                else if (name == "Wall of Shame") profile.portrait = ArtLibrary.Sprite("Rooms/Office/MondayCourier");
                 else profile.portrait = ArtLibrary.Sprite("Icons/" + (name switch
                 {
                     "Torn label" => "Mystery", "Bridge photo" or "Back of photo" => "Photo",
                     "Bike tag" => "Bike", "Lunch thermos" => "Thermos", "Shipping clipboard" => "Sun",
                     "Signed receipt" => "Check", _ => "Letter"
                 }));
+                profile.portraitOffset = PortraitOffset(profile.portrait);
                 EditorUtility.SetDirty(profile);
                 cast.Add(name, profile);
                 return profile;
@@ -146,12 +187,12 @@ namespace Oakhaven.EditorTools
                 Fact(Note.Board,"Board","Board","Nico's board","Blue deck, three scratches, crooked sun. Borrow it at Lost & Found. C to ride."),
                 Fact(Note.Twins,"Gelato","DocksRoad","The twins recognized it","That same little sun is on cargo boxes at Canal Docks. Take the northwest road."),
                 Fact(Note.Crossing,"Clock","Bridge","Morning barge","The drawbridge lifts at {up} and closes again at {down}. Cross early."),
-                Fact(Note.Gossip,"Seeds","Vera","Pier gossip","A repairer in Old Town is looking for a box that went to the wrong house."),
+                Fact(Note.Gossip,"Seeds","Vera","Pier gossip","Monday's courier mixed up the deliveries in Old Town. The repairer is still looking for her box."),
                 Fact(Note.Photo,"Photo","Simo","Opening day","Two brothers, one photograph. Simo works beside the yellow freight truck."),
                 Fact(Note.Meridian,"Sun","MeridianDoor","Meridian House","The same sun and waves appear on the shipping clipboard. Try Old Town."),
                 Fact(Note.Bicycle,"Bike","Bike","Gino's bike  ·  {bike}","Use the saved code outside the post office each morning. Space to ride or park."),
                 Fact(Note.Sender,"Sun","Ledger","The return address","Meridian House sent #0000. Every ordinary parcel has a sender stamp in that corner."),
-                Fact(Note.Address,"Mystery","Parcel","Arthur Finch · Clock Tower","Beppe can release #0000 at the depot. Arthur is waiting for a replacement mainspring."),
+                Fact(Note.Address,"Mystery","Parcel","Arthur Finch · Clock Tower","Monday's courier tore Arthur's address off #0000. Pick up his replacement mainspring from Beppe at the depot."),
                 Fact(Note.Gate,"Keypad","Gate","Ivy gate  ·  {gate}","The green arch east of Meridian House leads uphill. Press E to enter the saved code."),
                 Fact(Note.Deadline,"Clock","TowerDoor","Clock test at {cutoff}","Deliver to Arthur before {cutoff}. After that, the next collection is Wednesday.")
             };

@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Simo
   portrait: {fileID: -449372387, guid: 12af42443060ec644bde1c32c081cb22, type: 3}
+  portraitOffset: {x: 0, y: 3}

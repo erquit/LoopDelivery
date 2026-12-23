@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Marco
   portrait: {fileID: 1356474168, guid: a03b6f68b2c55574a9207a35c096b43e, type: 3}
+  portraitOffset: {x: 0, y: 3}

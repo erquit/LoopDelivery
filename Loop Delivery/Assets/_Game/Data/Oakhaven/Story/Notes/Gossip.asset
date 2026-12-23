@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NotebookEntryDataSO
   entryID: 208
   entryTitle: Pier gossip
-  entryDescription: A repairer in Old Town is looking for a box that went to the
-    wrong house.
+  entryDescription: Monday's courier mixed up the deliveries in Old Town. The repairer
+    is still looking for her box.
   clues: []
   leadsTo: []

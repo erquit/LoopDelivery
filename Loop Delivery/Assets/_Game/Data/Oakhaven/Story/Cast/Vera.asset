@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DialogueSpeakerSO
   displayName: Vera
   portrait: {fileID: -85712802, guid: 5eae3c253db70bd4e952fcb7b2be4ba5, type: 3}
+  portraitOffset: {x: 0, y: 4}

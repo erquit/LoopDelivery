@@ -83,6 +83,12 @@ function Add-Shell {
 function Add-Office {
     Add-Art Postboxes -87 $recipe[1].items
     Add-Art Shelves -86 $recipe[2].items
+    # Keep the separately painted noticeboard intact when rebuilding the room.
+    $plan.layers += [ordered]@{name='WallOfShame';x=206;y=22;order=-85;file='WallOfShame.png'}
+    if ($Preview) {
+        $wall=[Drawing.Bitmap]::FromFile("$dest/WallOfShame.png")
+        try { $screen.DrawImageUnscaled($wall,206,22) } finally { $wall.Dispose() }
+    }
     $desk=$recipe[3].items
     Add-Art Chair -85 $desk[0] 15
     Add-Art Desk 0 $desk[1..11] 15
@@ -117,6 +123,7 @@ function Add-Office {
     Add-Solid 347 213 17 17
     Add-Anchor Beppe 192 92
     Add-Anchor Counter 192 125
+    Add-Anchor WallOfShame 232 125
     Add-Anchor Parcel 46 149
     Add-Anchor Board 339 149
 }

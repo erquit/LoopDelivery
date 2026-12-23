@@ -34,8 +34,8 @@ namespace Oakhaven
             ui.Label(ribbon, "Caption", 0, -1, 178, 26, "FROM MEMORY", 22, Ink, true, TextAlignmentOptions.Center);
             forecast = ribbon.gameObject;
             Strip(paper, "Portrait border", 20, 54, 91, 91, Rule);
-            Strip(paper, "Portrait inset", 22, 56, 87, 87, new Color32(232,215,169,255));
-            portrait = Paint(Box(paper,"Portrait",25,55,81,87), Color.white);
+            var inset = Strip(paper, "Portrait inset", 22, 56, 87, 87, new Color32(232,215,169,255));
+            portrait = Paint(Box(inset, "Portrait", 0, 0, 81, 81, Mid), Color.white);
             portrait.preserveAspect = true;
             words = ui.Label(paper, "Letter", 134, 47, 810, 100, "", 23, Ink, false, TextAlignmentOptions.MidlineLeft, true);
             words.enableAutoSizing = true;
@@ -77,6 +77,11 @@ namespace Oakhaven
             words.text = theme.Format(line);
             count.text = total > 1 ? $"{index} / {total}" : "";
             portrait.sprite = profile.portrait;
+            // PreserveAspect fits the entire frame, including empty rows above NPCs.
+            var rect = portrait.rectTransform;
+            var size = portrait.sprite ? portrait.sprite.rect.size : Vector2.one;
+            rect.anchoredPosition = profile.portraitOffset *
+                Mathf.Min(rect.rect.width / size.x, rect.rect.height / size.y);
             forecast.SetActive(prediction);
             SetKey(cancel, "Esc",back);
             SetKey(alternate, "Enter",other);
