@@ -115,7 +115,16 @@ partial class Town {
         for(double x=start;x<end;x+=2.95) Prop(Pick("3:Flower_Bush_4","3:Flower_Bush_5"),x,y,2.68,.54);
     }
     void Cafe(double x,double y) {
-        Prop("10:Street_Food_Table_2",x,y,1,.6);
-        Pair("10:Street_Food_Chair_1",x,y,1.12,.7,.53);
+        // The pack supplies separate left and right ends. Keep the existing
+        // asset key so every table in the square retains its sprite reference.
+        const string table = "10:Street_Food_Table_2";
+        if (!files.ContainsKey(table)) {
+            var top = new Bitmap(32,32);
+            Blit(top,Art(table),0,0);
+            Blit(top,Art("10:Street_Food_Table_8"),16,0);
+            Register(table,top);
+        }
+        Prop(table,x,y,30.0/16,.6);
+        Pair("10:Street_Food_Chair_1",x,y,26.0/16,.7,.53);
     }
 }
